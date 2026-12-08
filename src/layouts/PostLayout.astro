@@ -2,9 +2,7 @@
 import { absoluteUrl, url } from '../lib/url';
 import type { MarkdownHeading } from 'astro';
 import { getImage, Picture } from 'astro:assets';
-import type { CollectionEntry } from 'astro:content';
 import AdSlot from '../components/AdSlot.astro';
-import AuthorBox from '../components/AuthorBox.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Disclaimer from '../components/Disclaimer.astro';
 import PostMeta from '../components/PostMeta.astro';
@@ -16,14 +14,13 @@ import BaseLayout from './BaseLayout.astro';
 
 export interface Props {
   post: Post;
-  author: CollectionEntry<'authors'>;
   headings: MarkdownHeading[];
   related: Post[];
   newer?: Post;
   older?: Post;
 }
 
-const { post, author, headings, related, newer, older } = Astro.props;
+const { post, headings, related, newer, older } = Astro.props;
 const { title, description, category, tags, pubDate, updatedDate, heroImage, heroAlt, faq, sources } = post.data;
 const categoryInfo = getCategory(category)!;
 const pageUrl = new URL(postUrl(post), SITE.url).href;
@@ -44,7 +41,7 @@ const jsonLd: Record<string, unknown>[] = [
     image: [imageUrl],
     datePublished: pubDate.toISOString(),
     dateModified: (updatedDate ?? pubDate).toISOString(),
-    author: { '@type': 'Person', name: author.data.name, url: abs(`/authors/${author.id}/`) },
+    author: { '@type': 'Organization', name: SITE.byline, url: absoluteUrl('/') },
     publisher: { '@type': 'Organization', name: SITE.name, url: absoluteUrl('/'), logo: { '@type': 'ImageObject', url: abs('/logo.png') } },
     mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
     articleSection: categoryInfo.name,
@@ -94,12 +91,7 @@ if (faq?.length) {
       <h1 class="text-3xl leading-tight font-bold tracking-tight text-balance sm:text-4xl">{title}</h1>
       <p class="mt-4 text-lg text-muted">{description}</p>
       <div class="mt-4" data-pagefind-ignore>
-        <PostMeta
-          pubDate={pubDate}
-          updatedDate={updatedDate}
-          minutes={readingTime(post.body)}
-          author={{ name: author.data.name, href: url(`/authors/${author.id}/`) }}
-        />
+        <PostMeta pubDate={pubDate} updatedDate={updatedDate} minutes={readingTime(post.body)} />
       </div>
     </header>
 
@@ -179,13 +171,8 @@ if (faq?.length) {
     {/* 8. Disclaimer */}
     <Disclaimer />
 
-    {/* Ad before the author box */}
+    {/* Closing ad */}
     <AdSlot slot={ADSENSE.slots.display} />
-
-    {/* 9. Author box */}
-    <div data-pagefind-ignore>
-      <AuthorBox author={author} />
-    </div>
   </article>
 
   <div class="mx-auto max-w-3xl px-4 sm:px-6">

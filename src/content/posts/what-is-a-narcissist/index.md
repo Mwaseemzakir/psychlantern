@@ -3,7 +3,6 @@ title: "What Is a Narcissist? Narcissistic Traits vs the Personality Disorder"
 description: "Narcissism is a trait everyone has to some degree. Narcissistic personality disorder is a diagnosis. How they differ, the two types, and how common each is."
 category: personality
 tags: ["narcissism", "personality traits"]
-author: sania-samreen
 pubDate: 2026-10-07
 faq:
   - question: "What are the two types of narcissism?"

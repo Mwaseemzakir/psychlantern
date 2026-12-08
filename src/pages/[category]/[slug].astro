@@ -1,6 +1,6 @@
 ---
 import type { GetStaticPaths } from 'astro';
-import { getEntry, render } from 'astro:content';
+import { render } from 'astro:content';
 import PostLayout from '../../layouts/PostLayout.astro';
 import { getPosts, relatedPosts, type Post } from '../../lib/posts';
 
@@ -20,11 +20,9 @@ interface Props {
 }
 
 const { post, newer, older, related } = Astro.props;
-const author = await getEntry(post.data.author);
-if (!author) throw new Error(`Post "${post.id}" names an author that does not exist: ${post.data.author.id}`);
 const { Content, headings } = await render(post);
 ---
 
-<PostLayout post={post} author={author} headings={headings} related={related} newer={newer} older={older}>
+<PostLayout post={post} headings={headings} related={related} newer={newer} older={older}>
   <Content />
 </PostLayout>

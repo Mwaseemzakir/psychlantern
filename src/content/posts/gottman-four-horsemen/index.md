@@ -3,7 +3,6 @@ title: "The Four Horsemen: Gottman's Warning Signs in Relationship Conflict"
 description: "Criticism, contempt, defensiveness and stonewalling: what Gottman's four horsemen are, the antidote to each, and how much the divorce-prediction research shows."
 category: relationships
 tags: ["relationships", "conflict", "communication"]
-author: sania-samreen
 pubDate: 2026-11-04
 faq:
   - question: "Which of the four horsemen is the worst?"

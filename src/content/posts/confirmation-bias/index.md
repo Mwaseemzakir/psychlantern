@@ -3,7 +3,6 @@ title: "Confirmation Bias: Why We See What We Expect, and How to Catch It"
 description: "Confirmation bias is the tendency to favor evidence that supports what we already believe. The classic experiments behind it and a fix shown to work."
 category: brain-and-behavior
 tags: ["cognitive biases", "decision making", "self-awareness"]
-author: sania-samreen
 pubDate: 2026-08-30
 faq:
   - question: "What is an example of confirmation bias?"

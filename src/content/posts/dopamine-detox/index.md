@@ -3,7 +3,6 @@ title: "Does a Dopamine Detox Work? What Dopamine Actually Does"
 description: "You cannot fast from dopamine, and a dopamine detox does not lower it. What dopamine really does in the brain, what the trend gets wrong, and what does help."
 category: habits
 tags: ["habits", "dopamine", "technology"]
-author: sania-samreen
 pubDate: 2026-11-20
 faq:
   - question: "Does a dopamine detox reset your brain?"

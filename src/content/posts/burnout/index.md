@@ -3,7 +3,6 @@ title: "Burnout: The Signs, the Causes and What Actually Helps"
 description: "Burnout is chronic work stress that has not been managed: exhaustion, cynicism and feeling ineffective. How WHO defines it, its six causes, and what helps."
 category: work-and-money
 tags: ["burnout", "stress", "work"]
-author: sania-samreen
 pubDate: 2026-09-07
 faq:
   - question: "Is burnout a medical diagnosis?"

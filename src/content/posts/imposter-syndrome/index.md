@@ -3,7 +3,6 @@ title: "Imposter Syndrome: What It Is, Who Gets It and What Helps"
 description: "Imposter syndrome is the persistent feeling that you are a fraud despite real success. Where the idea came from, how common it is, and how to handle it."
 category: work-and-money
 tags: ["imposter syndrome", "self-awareness", "work"]
-author: sania-samreen
 pubDate: 2026-10-04
 featured: true
 faq:

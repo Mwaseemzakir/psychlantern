@@ -3,7 +3,6 @@ title: "Highly Sensitive Person (HSP): What the Research Actually Says"
 description: "About a third of people score high on sensory processing sensitivity. What being a highly sensitive person means, how it differs from introversion, and more."
 category: personality
 tags: ["personality traits", "sensitivity"]
-author: sania-samreen
 pubDate: 2026-10-29
 faq:
   - question: "Is being a highly sensitive person a disorder?"
@@ -46,6 +45,14 @@ The authors concluded that sensitivity is a **continuous, normally distributed t
 
 The highly sensitive group also scored higher on **neuroticism** (the tendency to feel negative emotions strongly), lower on **extraversion**, and showed stronger emotional reactions when researchers put them in a good mood.
 
+## What a questionnaire score can and cannot tell you
+
+If you have taken an online HSP test, it helps to know how much weight the result can carry. The HSP Scale is a research questionnaire. A score shows roughly where you sit on the sensitivity continuum. It is not a diagnosis.
+
+Two cautions come straight from the research above. Lionetti and colleagues described the cut-off scores they provided for the three groups as **preliminary**, so any percentage of "highly sensitive people" depends on where the line is drawn. And Greven and colleagues concluded that the field still needs **more reliable and objective ways to measure** sensitivity.
+
+So treat a result from a free online quiz as a starting point for thinking about how you respond to your surroundings, not as a label. If your answers mostly describe feeling overwhelmed, anxious or low, rather than being strongly affected by your environment, a professional can help you work out which it is.
+
 ## Sensitive to the bad and the good
 
 The most interesting idea in this research is that sensitivity works in **both directions**. Greven and colleagues concluded that high sensitivity:
@@ -70,6 +77,6 @@ Because sensitivity makes your environment matter more, much of what helps is ab
 - **Build in recovery time** after busy or demanding days.
 - **Reduce avoidable overload,** for example with headphones, quieter workspaces or fewer back-to-back commitments.
 - **Invest in supportive relationships and settings.** The research suggests sensitive people gain more than most from them.
-- **Notice when sensitivity turns into constant worry.** If you feel anxious, low or overwhelmed most of the time, that is worth talking to a professional about. Our article on [stress vs anxiety](post:stress-vs-anxiety) can help you think it through.
+- **Notice when sensitivity turns into constant worry.** If you feel anxious, low or overwhelmed most of the time, that is worth talking to a professional about. Our article on [stress vs anxiety](post:stress-vs-anxiety) can help you think it through, and if you ever feel unable to cope, our [crisis resources](/disclaimer/#crisis) list helplines.
 
 Being highly sensitive is not something to fix. It is a trait to understand, so you can put yourself in conditions where it works for you.

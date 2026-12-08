@@ -3,7 +3,6 @@ title: "Attachment Styles Explained: What the Research Actually Says"
 description: "Secure, anxious, avoidant and fearful: what each attachment style means, where the idea came from, how common each one is, and whether your style can change."
 category: relationships
 tags: ["attachment", "relationships"]
-author: sania-samreen
 pubDate: 2026-08-21
 faq:
   - question: "What is the most common attachment style?"

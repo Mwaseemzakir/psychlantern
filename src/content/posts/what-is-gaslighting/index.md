@@ -3,7 +3,6 @@ title: "What Is Gaslighting? Meaning, Common Tactics and What It Is Not"
 description: "Gaslighting is manipulation that makes you doubt your own memory. Where the word comes from, the common tactics, and how it differs from a disagreement."
 category: relationships
 tags: ["manipulation", "emotional abuse"]
-author: sania-samreen
 pubDate: 2026-09-15
 featured: true
 faq:

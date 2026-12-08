@@ -18,7 +18,7 @@ The site earns from AdSense and depends on search traffic, so every article must
 
 ## Ad rules
 
-- Writers never put ad code in Markdown. `src/plugins/ad-slots.ts` inserts in-article units; `AdSlot.astro` places the unit before the author box.
+- Writers never put ad code in Markdown. `src/plugins/ad-slots.ts` inserts in-article units; `AdSlot.astro` places the closing unit after the disclaimer.
 - No ads on legal pages, Contact, Search, tag pages, 404, or any `noindex` page (AdSense policy). Pass `ads={false}` or `noindex` to the layout for new pages of that kind.
 - Do not place ads where they could be mistaken for navigation or content, or right next to buttons and links.
 - Every ad slot reserves its height (CSS in `global.css`) to keep CLS near zero.

@@ -3,7 +3,6 @@ title: "Why Do I Procrastinate? The Emotional Reason We Put Things Off"
 description: "Procrastination is less about laziness or poor time management than about avoiding bad feelings. What research shows about why we delay, and how to get started."
 category: work-and-money
 tags: ["motivation", "productivity", "emotions"]
-author: sania-samreen
 pubDate: 2026-08-16
 faq:
   - question: "Is procrastination the same as laziness?"

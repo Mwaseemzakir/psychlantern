@@ -1,4 +1,4 @@
-import { defineCollection, reference } from 'astro:content';
+import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { CATEGORY_SLUGS } from './config';
@@ -17,7 +17,6 @@ const posts = defineCollection({
         description: z.string().min(120).max(160),
         category: z.enum(CATEGORY_SLUGS),
         tags: z.array(z.string()).default([]),
-        author: reference('authors'),
         pubDate: z.coerce.date(),
         updatedDate: z.coerce.date().optional(),
         heroImage: image().optional(),
@@ -33,17 +32,4 @@ const posts = defineCollection({
       }),
 });
 
-const authors = defineCollection({
-  // One JSON file per author: src/content/authors/<id>.json. The file name is the URL slug.
-  loader: glob({ pattern: '*.json', base: './src/content/authors' }),
-  schema: ({ image }) =>
-    z.object({
-      name: z.string(),
-      role: z.string(),
-      bio: z.string(),
-      avatar: image(),
-      links: z.array(z.object({ label: z.string(), url: z.url() })).optional(),
-    }),
-});
-
-export const collections = { posts, authors };
+export const collections = { posts };

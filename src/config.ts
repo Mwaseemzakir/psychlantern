@@ -10,6 +10,8 @@ export const BASE = (env.BASE_PATH ?? '').replace(/\/+$/, '').replace(/^(?=[^/])
 
 export const SITE = {
   name: 'PsychLantern',
+  // Byline shown on every article. Articles have no individual author.
+  byline: 'PsychLantern Editorial',
   // Origin only, no path. Use absoluteUrl() from src/lib/url.ts to build full URLs.
   url: env.SITE_URL || 'https://psychlantern.com',
   tagline: 'Shining light on how the mind works',

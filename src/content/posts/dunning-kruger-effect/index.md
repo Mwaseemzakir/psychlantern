@@ -3,7 +3,6 @@ title: "The Dunning-Kruger Effect: What It Really Shows (and What It Doesn't)"
 description: "People with low skill tend to overrate themselves. What the 1999 Dunning-Kruger study found, why the famous graph is wrong, and whether the effect is real."
 category: brain-and-behavior
 tags: ["cognitive biases", "self-awareness"]
-author: sania-samreen
 pubDate: 2026-11-12
 faq:
   - question: "Does the Dunning-Kruger effect mean stupid people think they are smart?"

@@ -1,26 +1,18 @@
 ---
+import { SITE } from '../config';
 import { formatDate } from '../lib/posts';
 
 export interface Props {
   pubDate: Date;
   updatedDate?: Date;
   minutes: number;
-  author?: { name: string; href: string };
 }
-const { pubDate, updatedDate, minutes, author } = Astro.props;
+const { pubDate, updatedDate, minutes } = Astro.props;
 ---
 
 <p class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted">
-  {
-    author && (
-      <>
-        <span>
-          By <a href={author.href}>{author.name}</a>
-        </span>
-        <span aria-hidden="true">&middot;</span>
-      </>
-    )
-  }
+  <span>By {SITE.byline}</span>
+  <span aria-hidden="true">&middot;</span>
   <time datetime={pubDate.toISOString()}>{formatDate(pubDate)}</time>
   {
     updatedDate && (

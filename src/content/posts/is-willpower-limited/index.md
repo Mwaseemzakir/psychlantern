@@ -3,7 +3,6 @@ title: "Is Willpower a Limited Resource? What Happened to Ego Depletion"
 description: "The idea that willpower runs out like fuel was hugely influential, but large replications found little effect. What the evidence shows and what works instead."
 category: habits
 tags: ["self-control", "motivation", "habits"]
-author: sania-samreen
 pubDate: 2026-10-21
 faq:
   - question: "Does willpower run out?"

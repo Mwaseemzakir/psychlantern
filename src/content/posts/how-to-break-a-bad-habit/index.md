@@ -3,7 +3,6 @@ title: "How to Break a Bad Habit: What Actually Works, According to Research"
 description: "Willpower rarely breaks a habit, because habits are triggered by cues, not decisions. Research-backed ways to change the cues and stop the habit for good."
 category: habits
 tags: ["habits", "behavior change", "self-control"]
-author: sania-samreen
 pubDate: 2026-09-29
 featured: true
 faq:

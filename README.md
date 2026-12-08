@@ -25,7 +25,6 @@ Node 24 is used (see `.nvmrc`).
    description: "120 to 160 characters. This is the meta description shown in Google results, so make it a clear summary."
    category: habits                         # relationships | habits | personality | emotions | brain-and-behavior | work-and-money
    tags: ["procrastination", "motivation"]
-   author: sania-samreen                    # file name in src/content/authors/, without .json
    pubDate: 2026-12-01                      # always a past date; when adding many posts, spread them over earlier weeks
    heroImage: ./hero.jpg
    heroAlt: "Describe what the image shows"
@@ -52,23 +51,6 @@ The build checks the front matter. A title that is too long, a description outsi
 **Ads:** never paste ad code into a post. In-article ads are inserted automatically (after the 2nd paragraph, and before the section heading nearest the middle of longer posts).
 
 **Table of contents:** added automatically to posts over 1,200 words.
-
-## Add an author
-
-1. Add a square photo to `src/content/authors/`, for example `jane-doe.jpg` (at least 256px).
-2. Create `src/content/authors/jane-doe.json`:
-
-   ```json
-   {
-     "name": "Jane Doe",
-     "role": "Writer",
-     "bio": "One or two honest sentences about who Jane is and what background she brings.",
-     "avatar": "./jane-doe.jpg",
-     "links": [{ "label": "LinkedIn", "url": "https://www.linkedin.com/in/janedoe" }]
-   }
-   ```
-
-3. Use `author: jane-doe` in a post. Her page is at `/authors/jane-doe/`.
 
 ## Site settings and AdSense
 
@@ -113,9 +95,8 @@ In code, wrap every root-relative link in `url()` from `src/lib/url.ts` (or `abs
 
 ```
 src/config.ts               site settings, categories, AdSense
-src/content.config.ts       post and author schemas
+src/content.config.ts       post schema
 src/content/posts/          one folder per post
-src/content/authors/        one JSON file per author
 src/components/             BaseHead, Header, Footer, PostCard, AdSlot, ...
 src/layouts/                BaseLayout, PostLayout, PageLayout
 src/pages/                  routes (posts live at /{category}/{slug}/)

@@ -3,7 +3,6 @@ title: "Does Money Buy Happiness? What the $75,000 Study Got Wrong"
 description: "A famous study said happiness stops rising at $75,000 a year. Newer research, including a joint study by former rivals, tells a different story."
 category: work-and-money
 tags: ["money", "happiness", "well-being"]
-author: sania-samreen
 pubDate: 2026-10-26
 faq:
   - question: "Is there an income where happiness stops increasing?"

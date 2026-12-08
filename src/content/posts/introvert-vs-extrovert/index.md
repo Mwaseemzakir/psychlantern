@@ -3,7 +3,6 @@ title: "Introvert vs Extrovert (and Ambivert): What the Difference Really Is"
 description: "Introversion and extraversion are two ends of one scale, and most people fall in between. What each means, whether ambiverts are real, and what helps."
 category: personality
 tags: ["personality traits", "introversion", "extraversion"]
-author: sania-samreen
 pubDate: 2026-09-12
 faq:
   - question: "What is an ambivert?"

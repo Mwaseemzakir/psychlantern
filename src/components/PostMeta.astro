@@ -1,6 +1,7 @@
 ---
 import { SITE } from '../config';
 import { formatDate } from '../lib/posts';
+import { url } from '../lib/url';
 
 export interface Props {
   pubDate: Date;
@@ -11,7 +12,7 @@ const { pubDate, updatedDate, minutes } = Astro.props;
 ---
 
 <p class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted">
-  <span>By {SITE.byline}</span>
+  <span>By <a href={url('/about/#author')} rel="author" class="text-muted hover:text-fg">{SITE.byline}</a></span>
   <span aria-hidden="true">&middot;</span>
   <time datetime={pubDate.toISOString()}>{formatDate(pubDate)}</time>
   {

@@ -64,6 +64,14 @@ They also explained why the 2010 study overstated the plateau. Its questions wer
 
 One possible reading: more money keeps helping most people feel better, but for the least happy, extra income eventually stops making much difference, perhaps because what makes them unhappy is not something money can fix.
 
+## The three studies at a glance
+
+| | Kahneman and Deaton (2010) | Killingsworth (2021) | Killingsworth, Kahneman and Mellers (2023) |
+|---|---|---|---|
+| **Data** | More than 450,000 responses to a daily Gallup survey | Over 1.7 million reports from more than 33,000 employed US adults | Killingsworth's data, reanalyzed jointly |
+| **How happiness was measured** | Yes-or-no questions about the previous day | How people felt at random moments, reported in the moment | The same in-the-moment reports, analyzed across happier and less happy people |
+| **Main finding** | Life evaluation kept rising with income. Emotional well-being stopped improving above about $75,000 | Both kinds of well-being kept rising with income, with no plateau | For most people happiness keeps rising. Only the least happy group levels off |
+
 ## How you spend matters too
 
 Income is only part of the story. Research also shows that *how* you spend money affects how much happiness you get from it.

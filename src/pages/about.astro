@@ -30,13 +30,16 @@ import PageLayout from '../layouts/PageLayout.astro';
     <a href="https://x.com/mwaseemzakir" rel="noopener">X</a>.
   </p>
 
-  <h2>Who writes the articles</h2>
+  <h2 id="author">Who writes the articles</h2>
+  <p>{SITE.author.bio}</p>
   <p>
-    Articles on {SITE.name} are published by the {SITE.byline} team.
+    You can find her on <a href={SITE.author.profiles[0]} rel="noopener">Medium</a> and
+    <a href={SITE.author.profiles[1]} rel="noopener">LinkedIn</a>.
   </p>
   <p>
     Every article is built on published sources that are listed at the end. Articles explain psychology for general
-    education; nothing here is medical advice.
+    education; nothing here is medical advice. Our <a href={url('/editorial-policy/')}>Editorial Policy</a> explains how
+    articles are researched, checked and corrected.
   </p>
 
   <h2>What we cover</h2>

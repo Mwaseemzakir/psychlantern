@@ -2,7 +2,8 @@
 // Shared body of a category hub (page 1) and its later pages.
 import { getCategory } from '../config';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { listPageHref, type Post } from '../lib/posts';
+import { breadcrumbJsonLd, collectionJsonLd } from '../lib/jsonld';
+import { listPageHref, postUrl, type Post } from '../lib/posts';
 import Breadcrumbs from './Breadcrumbs.astro';
 import Pagination from './Pagination.astro';
 import PostGrid from './PostGrid.astro';
@@ -17,15 +18,18 @@ const { category, posts, page, lastPage } = Astro.props;
 const info = getCategory(category)!;
 const base = `/${category}/`;
 const title = page === 1 ? `${info.name} Psychology Articles` : `${info.name} Psychology Articles, Page ${page}`;
+const description = page === 1 ? info.intro : `${info.intro} Page ${page}.`;
+const path = listPageHref(base, page);
+const crumbs =
+  page === 1
+    ? [{ label: 'Home', href: '/' }, { label: info.name }]
+    : [{ label: 'Home', href: '/' }, { label: info.name, href: base }, { label: `Page ${page}` }];
+const jsonLd = [collectionJsonLd({ name: title, description, path, urls: posts.map(postUrl) }), breadcrumbJsonLd(crumbs, path)];
 ---
 
-<BaseLayout title={title} description={page === 1 ? info.intro : `${info.intro} Page ${page}.`}>
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
   <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
-    <Breadcrumbs
-      items={page === 1
-        ? [{ label: 'Home', href: '/' }, { label: info.name }]
-        : [{ label: 'Home', href: '/' }, { label: info.name, href: base }, { label: `Page ${page}` }]}
-    />
+    <Breadcrumbs items={crumbs} />
     <header class="mt-6 max-w-3xl">
       <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">{info.name}</h1>
       <p class="mt-4 text-lg text-muted">{info.intro}</p>

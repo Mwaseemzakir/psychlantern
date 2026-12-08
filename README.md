@@ -25,7 +25,7 @@ Node 24 is used (see `.nvmrc`).
    description: "120 to 160 characters. This is the meta description shown in Google results, so make it a clear summary."
    category: habits                         # relationships | habits | personality | emotions | brain-and-behavior | work-and-money
    tags: ["procrastination", "motivation"]
-   pubDate: 2026-12-01                      # always a past date; when adding many posts, spread them over earlier weeks
+   pubDate: 2026-12-01                      # a past date publishes now; a future date schedules the post (see below)
    heroImage: ./hero.jpg
    heroAlt: "Describe what the image shows"
    draft: true                              # set to false to publish
@@ -46,7 +46,9 @@ Node 24 is used (see `.nvmrc`).
 
 The build checks the front matter. A title that is too long, a description outside 120 to 160 characters, an unknown category or a missing `heroAlt` stops the build with a clear message.
 
-**Linking to another post:** write `[link text](post:folder-name)`. The build turns it into the full URL, and fails if the post does not exist or if a published post links to a draft. Anchors work too: `post:folder-name#section-id`.
+**Scheduling a post:** give it a future `pubDate` and `draft: false`, then push. Builds leave it out until that date (midnight UTC). The deploy workflow runs every day at 00:15 UTC, so the post appears that morning without another commit. For Cloudflare Pages, add a deploy hook as the `CLOUDFLARE_DEPLOY_HOOK` repository secret (see the comment in `.github/workflows/deploy.yml`). In `npm run dev` scheduled posts show with a SCHEDULED label.
+
+**Linking to another post:** write `[link text](post:folder-name)`. The build turns it into the full URL, and fails if the post does not exist, or if it links to a draft or to a post scheduled after its own date. Anchors work too: `post:folder-name#section-id`.
 
 **Ads:** never paste ad code into a post. In-article ads are inserted automatically (after the 2nd paragraph, and before the section heading nearest the middle of longer posts).
 

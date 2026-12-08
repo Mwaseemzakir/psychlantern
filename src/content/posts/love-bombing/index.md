@@ -68,6 +68,18 @@ The difference is usually not *how much* affection there is, but **what happens 
 - **Is it consistent?** Watch whether warmth switches off suddenly when you disagree or spend time with others.
 - **What do people who know you think?** Friends can offer an outside view of how fast things are moving.
 
+Put side by side, the differences look like this:
+
+| | Genuine enthusiasm | Possible love bombing |
+|---|---|---|
+| **When you ask to slow down** | Met with patience | Met with sulking, guilt or more pressure |
+| **Your boundaries** | A "no" is respected | Affection carries on over your "no" |
+| **Gifts and gestures** | Feel like gifts | Feel like a debt, or are later used against you |
+| **When you disagree or see friends** | Warmth stays steady | Warmth switches off, or there is moodiness about your time apart |
+| **Overall feel** | Secure and steady | Overwhelming and urgent |
+
+No single row proves anything. It is the pattern that matters. Sources: Psychology Today, The National Domestic Violence Hotline and the Western Australian Department of Communities (listed at the end of this article).
+
 ## Why people love bomb
 
 The 2017 study suggests narcissism and low self-esteem are part of the picture, and Psychology Today notes that the behavior is often attributed to people high in narcissism, to people who commit domestic violence, and to cults. Our article on [what a narcissist is](post:what-is-a-narcissist) explains the difference between narcissistic traits and the clinical disorder.

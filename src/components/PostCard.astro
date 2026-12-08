@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import { getCategory } from '../config';
-import { formatDate, postUrl, readingTime, type Post } from '../lib/posts';
+import { formatDate, isScheduled, postUrl, readingTime, type Post } from '../lib/posts';
 
 export interface Props {
   post: Post;
@@ -37,6 +37,7 @@ const href = postUrl(post);
     <p class="mt-auto pt-4 text-xs text-muted">
       <time datetime={pubDate.toISOString()}>{formatDate(pubDate)}</time> &middot; {readingTime(post.body)} min read
       {import.meta.env.DEV && post.data.draft && <strong class="ml-1 text-accent">DRAFT</strong>}
+      {import.meta.env.DEV && !post.data.draft && isScheduled(post.data) && <strong class="ml-1 text-accent">SCHEDULED</strong>}
     </p>
   </div>
 </article>

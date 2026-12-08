@@ -13,7 +13,8 @@ The site earns from AdSense and depends on search traffic, so every article must
 - Fewer strong articles beat many average ones. No thin pages, near-duplicate topics, or articles built from one template with the nouns swapped. AdSense rejects sites for "low value content".
 - Answer the search intent early, then add depth. No padding or word-count targets. Include FAQs only for questions readers really ask. Vary the structure to fit the topic.
 - Never copy text from other sites.
-- `pubDate` must always be in the past, never today or a future date. When adding articles in bulk, spread their `pubDate` values across earlier weeks and months (roughly one every 3 to 6 days, irregular gaps, mixing categories) so the archive does not show many articles on one day. Check the latest existing `pubDate` first and keep the new dates before today.
+- `pubDate` is either in the past (published on the next build) or a future date (scheduled). Scheduled posts stay out of builds, the sitemap, RSS and search until their date; the daily run of `.github/workflows/deploy.yml` publishes them, so a visitor never sees a future date. Never give several posts the same date. When backfilling posts into the past, spread their dates across earlier weeks (irregular gaps, mixing categories) and keep them after the latest existing `pubDate`. When scheduling, use one post per day unless the owner asks otherwise, and mix categories.
+- An internal `post:` link may only point to a post that is already live or that goes live on or before the linking post's date (the build enforces this), so a scheduled post can only link to posts scheduled before it.
 - Never use the em dash character anywhere (content, UI copy, comments, docs). Use a comma, colon, parentheses or two sentences instead.
 
 ## Ad rules
@@ -27,5 +28,5 @@ The site earns from AdSense and depends on search traffic, so every article must
 ## Technical notes
 
 - Astro 7 uses the Sätteri Markdown processor. Plugins in `src/plugins/` are Sätteri plugins, not remark/rehype plugins. Astro caches rendered Markdown and re-renders only when the Astro config digest changes, which is why each plugin's `name` embeds the data its output depends on. Keep that pattern for any new plugin whose output depends on something outside the file being rendered.
-- Drafts render in `npm run dev` and are excluded from builds, the sitemap, RSS and search.
+- Drafts and scheduled posts render in `npm run dev` (marked DRAFT or SCHEDULED) and are excluded from builds, the sitemap, RSS and search. `isScheduled()` in `src/lib/posts.ts` and `liveAt()` in `src/plugins/post-links.ts` decide this; keep them in step.
 - Ask before adding dependencies.

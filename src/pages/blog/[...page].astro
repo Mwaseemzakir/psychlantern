@@ -5,7 +5,8 @@ import Pagination from '../../components/Pagination.astro';
 import PostGrid from '../../components/PostGrid.astro';
 import { SITE } from '../../config';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getPosts, type Post } from '../../lib/posts';
+import { breadcrumbJsonLd, collectionJsonLd } from '../../lib/jsonld';
+import { getPosts, postUrl, type Post } from '../../lib/posts';
 
 export const getStaticPaths = (async ({ paginate }) => {
   return paginate(await getPosts(), { pageSize: SITE.postsPerPage });
@@ -16,15 +17,17 @@ const title = page.currentPage === 1 ? 'All Articles' : `All Articles, Page ${pa
 const description =
   `Browse every ${SITE.name} article, newest first: clear, practical explanations of everyday psychology.` +
   (page.currentPage > 1 ? ` Page ${page.currentPage}.` : '');
+const path = page.currentPage === 1 ? '/blog/' : `/blog/${page.currentPage}/`;
+const crumbs =
+  page.currentPage === 1
+    ? [{ label: 'Home', href: '/' }, { label: 'All articles' }]
+    : [{ label: 'Home', href: '/' }, { label: 'All articles', href: '/blog/' }, { label: `Page ${page.currentPage}` }];
+const jsonLd = [collectionJsonLd({ name: title, description, path, urls: page.data.map(postUrl) }), breadcrumbJsonLd(crumbs, path)];
 ---
 
-<BaseLayout title={title} description={description}>
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
   <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
-    <Breadcrumbs
-      items={page.currentPage === 1
-        ? [{ label: 'Home', href: '/' }, { label: 'All articles' }]
-        : [{ label: 'Home', href: '/' }, { label: 'All articles', href: '/blog/' }, { label: `Page ${page.currentPage}` }]}
-    />
+    <Breadcrumbs items={crumbs} />
     <h1 class="mt-6 text-3xl font-bold tracking-tight sm:text-4xl">All articles</h1>
     <div class="mt-10">
       <PostGrid posts={page.data} headingLevel={2} />

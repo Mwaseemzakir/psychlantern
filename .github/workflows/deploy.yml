@@ -1,4 +1,5 @@
-# Builds the site and publishes it to GitHub Pages on every push to main.
+# Builds the site and publishes it to GitHub Pages on every push to main, and once a day so that
+# scheduled posts (pubDate in the future) go live on their date without a new commit.
 # The site is served from a subfolder (https://mwaseemzakir.github.io/psychlantern/), so the build
 # gets SITE_URL and BASE_PATH (see src/config.ts). If a custom domain is added later, set
 # SITE_URL to that domain and BASE_PATH to an empty string.
@@ -8,6 +9,9 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  schedule:
+    # 00:15 UTC daily, just after a new pubDate (midnight UTC) arrives. GitHub may start it late.
+    - cron: '15 0 * * *'
   workflow_dispatch:
 
 permissions:
@@ -51,3 +55,22 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Cloudflare Pages builds from Git, so it only sees new commits. On the daily run, this asks it to
+  # rebuild too, so scheduled posts appear there on their date. Create a deploy hook in Cloudflare
+  # (Pages project > Settings > Builds & deployments > Deploy hooks) and save its URL as the
+  # repository secret CLOUDFLARE_DEPLOY_HOOK. Without the secret this job does nothing.
+  cloudflare:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Cloudflare Pages rebuild
+        env:
+          HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "CLOUDFLARE_DEPLOY_HOOK is not set; skipping."
+            exit 0
+          fi
+          curl -fsS -X POST "$HOOK" > /dev/null
+          echo "Cloudflare Pages rebuild requested."

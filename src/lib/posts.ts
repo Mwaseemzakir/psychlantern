@@ -4,11 +4,24 @@ import { url } from './url';
 export type Post = CollectionEntry<'posts'>;
 
 /**
+ * True for a post dated in the future. Scheduled posts are left out of builds until their
+ * `pubDate` (midnight UTC) has passed; the daily rebuild in .github/workflows/deploy.yml then
+ * publishes them on their day.
+ */
+export function isScheduled(data: Post['data'], now = Date.now()): boolean {
+  return data.pubDate.valueOf() > now;
+}
+
+/**
  * All posts that should be live, newest first.
- * Drafts show while running `npm run dev` so you can preview them, and are never part of a build.
+ * Drafts and scheduled posts show while running `npm run dev` so you can preview them, and are
+ * never part of a build before they are due.
  */
 export async function getPosts(): Promise<Post[]> {
-  const posts = await getCollection('posts', ({ data }) => import.meta.env.DEV || !data.draft);
+  const posts = await getCollection(
+    'posts',
+    ({ data }) => import.meta.env.DEV || (!data.draft && !isScheduled(data)),
+  );
   return posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 }
 

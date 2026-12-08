@@ -62,6 +62,15 @@ Because the word has become so common, it is often used for things that are pain
 
 Psychology Today draws the line this way: manipulation is a fairly common tactic that almost anyone can use, while gaslighting, and people who do it, are rarer. Gaslighting involves a pattern of abusive behaviors meant not just to influence someone, but to control them.
 
+| | Ordinary conflict | Gaslighting |
+|---|---|---|
+| **How often** | A one-off disagreement, mistake or lie | A repeated pattern, often starting small and growing over time |
+| **What the argument is about** | What happened | Whether *you* can be trusted to remember or feel things correctly |
+| **The purpose** | None beyond the disagreement: people remember differently, or someone is stubbornly wrong | Controlling you, not just influencing you |
+| **What else is going on** | Usually nothing more | May come with other control, such as over your money, your time or who you see |
+
+Sources: the APA Dictionary of Psychology, Psychology Today and The National Domestic Violence Hotline (listed at the end of this article).
+
 A few questions can help you think about which one you are dealing with:
 
 - Is this a one-off disagreement, or does it happen again and again?

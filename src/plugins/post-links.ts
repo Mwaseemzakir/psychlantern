@@ -7,8 +7,9 @@
 // It also adds the site's base path (see BASE in src/config.ts) to these links and to any other
 // root-relative link such as [crisis resources](/disclaimer/#crisis).
 //
-// The build fails if the target post does not exist, or if a published post links to a draft
-// (that link would be a 404 on the live site).
+// The build fails if the target post does not exist, or if it is not live yet and will go live after
+// the linking post: a draft, or a scheduled post with a later pubDate (that link would be a 404 on the
+// live site for a while). A draft may link to anything.
 
 import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
@@ -21,6 +22,13 @@ const POSTS_DIR = join(process.cwd(), 'src', 'content', 'posts');
 interface PostInfo {
   category: string;
   draft: boolean;
+  /** The pubDate as written (YYYY-MM-DD), or '' if missing. */
+  pubDate: string;
+}
+
+/** When a post goes live: never for a draft, otherwise at its pubDate (midnight UTC). */
+function liveAt(post: PostInfo): number {
+  return post.draft ? Infinity : Date.parse(post.pubDate) || 0;
 }
 
 
@@ -41,6 +49,7 @@ function buildIndex(): Map<string, PostInfo> {
       map.set(slug, {
         category: readFrontmatterField(source, 'category') ?? '',
         draft: readFrontmatterField(source, 'draft') === 'true',
+        pubDate: readFrontmatterField(source, 'pubDate') ?? '',
       });
     }
   }
@@ -54,9 +63,9 @@ function lookup(slug: string): PostInfo | undefined {
   return index.get(slug);
 }
 
-// Astro caches rendered Markdown per file. A link's output depends on *other* posts (their category and
-// draft flag), so a fingerprint of all posts goes into the plugin name, which Astro hashes with its
-// config: when any post's category or draft flag changes, every post is rendered again on the next build.
+// Astro caches rendered Markdown per file. A link's output depends on *other* posts (their category,
+// draft flag and pubDate), so a fingerprint of all posts goes into the plugin name, which Astro hashes
+// with its config: when any of those change, every post is rendered again on the next build.
 // The base path is part of every link too, so it goes into the name as well.
 const fingerprint = createHash('sha1').update(JSON.stringify([...index])).digest('hex').slice(0, 12);
 
@@ -70,14 +79,18 @@ export const postLinks: MdastPluginDefinition = {
     if (!node.url.startsWith('post:')) return;
     const sourcePath = ctx.fileURL ? decodeURIComponent(ctx.fileURL.pathname) : '';
     const sourceSlug = /\/src\/content\/posts\/([^/]+)\//.exec(sourcePath)?.[1];
-    const sourceIsDraft = sourceSlug ? (lookup(sourceSlug)?.draft ?? false) : false;
+    const source = sourceSlug ? lookup(sourceSlug) : undefined;
     const [slug, hash] = node.url.slice('post:'.length).split('#');
     const target = lookup(slug);
     if (!target) {
       throw new Error(`Internal link "${node.url}" in ${sourcePath}: no post folder named "${slug}".`);
     }
-    if (target.draft && !sourceIsDraft) {
-      throw new Error(`Internal link "${node.url}" in ${sourcePath}: "${slug}" is still a draft.`);
+    // Fine if the target is already live. Otherwise it must not go live after the linking post.
+    if (source && liveAt(target) > Date.now() && liveAt(target) > liveAt(source)) {
+      const reason = target.draft
+        ? 'is still a draft'
+        : `is scheduled for ${target.pubDate}, after this post (${source.pubDate})`;
+      throw new Error(`Internal link "${node.url}" in ${sourcePath}: "${slug}" ${reason}.`);
     }
     ctx.setField(node, 'url', `${BASE}/${target.category}/${slug}/${hash ? `#${hash}` : ''}`);
   },

@@ -67,6 +67,15 @@ In 2020, Gilles Gignac and Marcin Zajenkowski tested the idea with 929 adults wh
 
 David Dunning has responded that the critics are only arguing about the cause of a pattern that is still there. In a 2022 article for the British Psychological Society's magazine *The Psychologist*, he pointed to studies that sorted people by one measure (such as grade point average) and tested their self-assessment with a different one, which avoids the regression problem. In those studies, he wrote, the effect "survived quite well". His summary: "the effect is still real; the quarrel is merely over what produces it."
 
+### The popular version and the research, side by side
+
+| The popular version | What the research shows |
+|---|---|
+| A curve where confidence peaks at "Mount Stupid", then crashes | That curve is not in the 1999 paper, which compared four groups at one point in time and never tracked anyone's learning |
+| Some people are clueless about everything | The tests covered specific skills: humor, grammar and logical reasoning |
+| Only unskilled people misjudge themselves | Top scorers underestimated their rank, and most people rate themselves above average |
+| The effect is settled science | Researchers still debate how much is psychology and how much comes from regression to the mean |
+
 ### Where that leaves us
 
 A fair reading of the evidence today:

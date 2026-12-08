@@ -10,7 +10,7 @@
 
 import type { Element } from 'hast';
 import type { HastPluginDefinition } from 'satteri';
-import { ADSENSE } from '../config';
+import { ADSENSE, IS_PRODUCTION } from '../config';
 import { adAttributes, adsEnabled, IN_ARTICLE_AD } from '../lib/ads';
 
 /** Articles shorter than this get only the first in-article unit. */
@@ -44,8 +44,8 @@ const isTag = (node: { type: string; tagName?: string }, tag: string) => node.ty
 
 export const adSlots: HastPluginDefinition = {
   // Astro caches rendered Markdown and only re-renders when the Astro config changes. The ad settings
-  // are part of this name, which Astro hashes with the config, so changing them re-renders every post.
-  name: `ad-slots:${JSON.stringify(ADSENSE)}`,
+  // and the production flag are part of this name, which Astro hashes with the config, so changing them re-renders every post.
+  name: `ad-slots:${IS_PRODUCTION}:${JSON.stringify(ADSENSE)}`,
   before(root, ctx) {
     // Only post bodies get ads, and only when a publisher ID is set.
     if (!adsEnabled || !ctx.fileURL?.pathname.includes('/src/content/posts/')) return;

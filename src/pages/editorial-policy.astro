@@ -1,0 +1,64 @@
+---
+import { url } from '../lib/url';
+import { SITE } from '../config';
+import PageLayout from '../layouts/PageLayout.astro';
+---
+
+<PageLayout
+  title="Editorial Policy"
+  description={`How ${SITE.name} chooses topics, uses sources, handles health topics, corrects mistakes and keeps advertising separate from what we write.`}
+  ads={false}
+  updated={SITE.legalUpdated}
+>
+  <p>
+    {SITE.name} explains everyday psychology for general readers. This page sets out the rules every article follows, so
+    you can judge how far to rely on what you read here.
+  </p>
+
+  <h2>Who writes and publishes</h2>
+  <p>
+    Articles are written by {SITE.author.name}. The site is run by {SITE.owner.name}. You can read more about both on the
+    <a href={url('/about/')}>About page</a>.
+  </p>
+
+  <h2>Sources</h2>
+  <ul>
+    <li>Every factual claim must come from a published, checkable source: peer-reviewed research, textbooks, or bodies such as the World Health Organization.</li>
+    <li>Sources are listed at the end of each article so you can read them yourself.</li>
+    <li>We do not invent statistics, studies, quotes or personal stories. If a claim cannot be checked, it is left out.</li>
+    <li>When research is limited, disputed or has failed to replicate, the article says so plainly.</li>
+  </ul>
+
+  <h2>Health topics</h2>
+  <p>
+    Psychology touches on mental health, so we are careful about what we claim. Articles explain ideas in general terms.
+    They do not diagnose conditions, recommend treatments or replace a doctor or therapist. Where a topic could affect
+    someone's safety, the article points to professional help and to our
+    <a href={url('/disclaimer/#crisis')}>crisis resources</a>. The full <a href={url('/disclaimer/')}>Disclaimer</a> applies to
+    every article.
+  </p>
+
+  <h2>Choosing topics</h2>
+  <p>
+    We write about questions people actually ask about how the mind works, and we aim to answer the question early in the
+    article in plain language. We would rather publish fewer, stronger articles than many thin ones.
+  </p>
+
+  <h2>Dates and updates</h2>
+  <p>
+    Each article shows the date it was published. When an article is changed in a meaningful way, for example because the
+    evidence has changed or a mistake was fixed, it also shows the date of that update.
+  </p>
+
+  <h2>Corrections</h2>
+  <p>
+    If you find a mistake or an outdated statement, please <a href={url('/contact/')}>contact us</a>. We review every report,
+    check it against the sources, and fix confirmed errors.
+  </p>
+
+  <h2>Advertising and independence</h2>
+  <p>
+    {SITE.name} is free to read and is supported by ads from Google AdSense. Advertisers have no say in what we write or which
+    topics we cover, and an ad is never an endorsement. Ads are kept visually separate from article text and navigation.
+  </p>
+</PageLayout>

@@ -1,17 +1,29 @@
 // Site-wide settings. Change the name, URL or AdSense ID here and the whole site follows.
 
-// Where the built site is served. The defaults are the real domain at its root. A build for a
-// subpath host such as GitHub Pages sets both at build time (see .github/workflows/deploy.yml):
-//   SITE_URL=https://mwaseemzakir.github.io BASE_PATH=/psychlantern npm run build
+// Where the built site is served. The defaults are the real domain at its root. A preview build
+// for another host can set both at build time:
+//   SITE_URL=https://preview.example.com BASE_PATH=/psychlantern npm run build
+// Any build whose SITE_URL is not PRODUCTION_URL is marked noindex and carries no ads, so a
+// preview copy can never compete with the real site in search.
 const env: Record<string, string | undefined> = globalThis.process?.env ?? {};
 
 /** The path the site lives under, without a trailing slash: '' at a domain root, or e.g. '/psychlantern'. */
 export const BASE = (env.BASE_PATH ?? '').replace(/\/+$/, '').replace(/^(?=[^/])/, '/');
 
+/** The one real address of the site. Canonical URLs always point here. */
+export const PRODUCTION_URL = 'https://psychlantern.com';
+
 export const SITE = {
   name: 'PsychLantern',
-  // Byline shown on every article. Articles have no individual author.
-  byline: 'PsychLantern Editorial',
+  // Byline shown on every article.
+  byline: 'Sania Samreen',
+  // The writer named in the byline. Shown on the About page and as the Article author in
+  // structured data. Keep the bio to plain facts; never add credentials she does not hold.
+  author: {
+    name: 'Sania Samreen',
+    bio: 'Sania Samreen writes the articles on PsychLantern, explaining everyday psychology in plain language with every article built on published sources.',
+    profiles: ['https://medium.com/@iamsaniasamreenzakir', 'https://www.linkedin.com/in/iamsaniasamreen'],
+  },
   // Origin only, no path. Use absoluteUrl() from src/lib/url.ts to build full URLs.
   url: env.SITE_URL || 'https://psychlantern.com',
   tagline: 'Shining light on how the mind works',
@@ -34,6 +46,18 @@ export const SITE = {
   postsPerPage: 12,
   // Date shown at the top of the legal pages. Update it whenever you change them.
   legalUpdated: '2026-12-08',
+} as const;
+
+/** True for the real site, false for any preview build. */
+export const IS_PRODUCTION = SITE.url.replace(/\/+$/, '') === PRODUCTION_URL;
+
+// Optional site tools. Each renders nothing while its value is empty.
+export const TOOLS = {
+  // Cloudflare Web Analytics token (Cloudflare dashboard > Analytics & Logs > Web Analytics).
+  // Cookieless, so it needs no consent banner.
+  cloudflareAnalyticsToken: '',
+  // Content of the google-site-verification meta tag, if Search Console is not verified by DNS.
+  googleSiteVerification: '',
 } as const;
 
 // Google AdSense. This is the same account that serves the owner's other approved sites.
@@ -108,6 +132,7 @@ export const NAV = [
 
 export const FOOTER_LINKS = [
   { href: `${BASE}/about/`, label: 'About' },
+  { href: `${BASE}/editorial-policy/`, label: 'Editorial Policy' },
   { href: `${BASE}/contact/`, label: 'Contact' },
   { href: `${BASE}/privacy-policy/`, label: 'Privacy Policy' },
   { href: `${BASE}/terms/`, label: 'Terms' },

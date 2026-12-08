@@ -1,7 +1,10 @@
-import { ADSENSE } from '../config';
+import { ADSENSE, IS_PRODUCTION } from '../config';
 
-/** True when a publisher ID is set. With no ID, no ad script, slot or consent code is rendered anywhere. */
-export const adsEnabled = ADSENSE.publisherId.trim().length > 0;
+/**
+ * True when a publisher ID is set and this is a build of the real domain. Otherwise no ad script,
+ * slot or consent code is rendered anywhere (AdSense serves only the approved domain anyway).
+ */
+export const adsEnabled = IS_PRODUCTION && ADSENSE.publisherId.trim().length > 0;
 
 export interface AdUnitOptions {
   /** Ad unit ID from the AdSense dashboard. */

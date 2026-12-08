@@ -1,6 +1,8 @@
 ---
 // Plain text pages: About, Contact and the legal pages.
 import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { BASE } from '../config';
+import { breadcrumbJsonLd } from '../lib/jsonld';
 import { formatDate } from '../lib/posts';
 import BaseLayout from './BaseLayout.astro';
 
@@ -12,11 +14,16 @@ export interface Props {
   updated?: string;
 }
 const { title, description, ads = true, updated } = Astro.props;
+const crumbs = [{ label: 'Home', href: '/' }, { label: title }];
+// Path without the base path: absoluteUrl() inside breadcrumbJsonLd adds it back.
+const pathname = Astro.url.pathname;
+const path = BASE && pathname.startsWith(`${BASE}/`) ? pathname.slice(BASE.length) : pathname;
+const jsonLd = [breadcrumbJsonLd(crumbs, path)];
 ---
 
-<BaseLayout title={title} description={description} ads={ads}>
+<BaseLayout title={title} description={description} ads={ads} jsonLd={jsonLd}>
   <div class="mx-auto max-w-3xl px-4 py-10 sm:px-6">
-    <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: title }]} />
+    <Breadcrumbs items={crumbs} />
     <h1 class="mt-6 text-3xl font-bold tracking-tight sm:text-4xl">{title}</h1>
     {updated && <p class="mt-2 text-sm text-muted">Last updated {formatDate(new Date(updated))}</p>}
     <div class="article-body prose mt-8">

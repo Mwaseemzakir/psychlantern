@@ -1,0 +1,67 @@
+---
+import { url } from '../lib/url';
+import { CATEGORIES, SITE } from '../config';
+import PageLayout from '../layouts/PageLayout.astro';
+---
+
+<PageLayout
+  title={`About ${SITE.name}`}
+  description={`Who runs ${SITE.name}, why it exists, and how we research, write and correct our articles on everyday psychology.`}
+>
+  <p>
+    {SITE.name} explains how the mind works in plain, everyday language. We write about the psychology behind the things
+    people deal with every day: relationships, habits, personality, emotions, decision making, work and money.
+  </p>
+
+  <h2>Who runs this site</h2>
+  <p>
+    {SITE.name} is run by <a href={SITE.owner.url} rel="noopener">{SITE.owner.name}</a>, a software engineer from {SITE.owner.country}. For more than six years he has built
+    production backend systems across government platforms, fintech integrations and SaaS products. He works as a Technical
+    Lead, founded <a href="https://pakexam.com/" rel="noopener">PakExam</a>, an exam preparation platform for Pakistani
+    students, and writes a weekly newsletter that teaches developers.
+  </p>
+  <p>
+    Teaching people has shown him how much clear explanations matter. {SITE.name} applies the same idea to psychology:
+    take what research says about how people think, feel and behave, and explain it in plain language you can use.
+  </p>
+  <p>
+    You can find more of his work on <a href={SITE.owner.url} rel="noopener">his website</a>,
+    <a href="https://linkedin.com/in/mwaseemzakir/" rel="noopener">LinkedIn</a> and
+    <a href="https://x.com/mwaseemzakir" rel="noopener">X</a>.
+  </p>
+
+  <h2>Who writes the articles</h2>
+  <p>
+    Articles on {SITE.name} are written by <a href={url('/authors/sania-samreen/')}>Sania Samreen</a>. You can also find
+    Sania's writing on <a href="https://medium.com/@iamsaniasamreenzakir" rel="noopener">Medium</a> and
+    <a href="https://www.linkedin.com/in/iamsaniasamreen" rel="noopener">LinkedIn</a>.
+  </p>
+  <p>
+    Every article is built on published sources that are listed at the end. Articles explain psychology for general
+    education; nothing here is medical advice.
+  </p>
+
+  <h2>What we cover</h2>
+  <ul>
+    {CATEGORIES.map((c) => <li><a href={url(`/${c.slug}/`)}>{c.name}</a>: {c.intro}</li>)}
+  </ul>
+
+  <h2>How we write our articles</h2>
+  <ul>
+    <li>We explain ideas simply, without jargon, and we say clearly when research is limited or disputed.</li>
+    <li>We base articles on published research and reputable sources, and we list them at the end of each article.</li>
+    <li>We update articles when the evidence changes and show the date of the last update.</li>
+    <li>We do not give medical advice, diagnose conditions or recommend treatments.</li>
+  </ul>
+
+  <h2>Corrections</h2>
+  <p>
+    If you find a mistake, please <a href={url('/contact/')}>tell us</a>. We review every report and fix confirmed errors quickly.
+  </p>
+
+  <h2>How the site is funded</h2>
+  <p>
+    {SITE.name} is free to read and is supported by ads from Google AdSense. Advertisers have no say in what we write. You can
+    read more in our <a href={url('/privacy-policy/')}>Privacy Policy</a> and <a href={url('/disclaimer/')}>Disclaimer</a>.
+  </p>
+</PageLayout>

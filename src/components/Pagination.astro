@@ -1,0 +1,21 @@
+---
+export interface Props {
+  current: number;
+  last: number;
+  prevUrl?: string;
+  nextUrl?: string;
+}
+const { current, last, prevUrl, nextUrl } = Astro.props;
+---
+
+{
+  last > 1 && (
+    <nav aria-label="Pagination" class="mt-12 flex items-center justify-between text-sm">
+      {prevUrl ? <a href={prevUrl} rel="prev">&larr; Newer articles</a> : <span />}
+      <span class="text-muted">
+        Page {current} of {last}
+      </span>
+      {nextUrl ? <a href={nextUrl} rel="next">Older articles &rarr;</a> : <span />}
+    </nav>
+  )
+}

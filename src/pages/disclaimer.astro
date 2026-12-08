@@ -1,0 +1,53 @@
+---
+import { SITE } from '../config';
+import PageLayout from '../layouts/PageLayout.astro';
+---
+
+<PageLayout
+  title="Disclaimer"
+  description={`${SITE.name} publishes educational content about everyday psychology. It is not professional advice. Find crisis resources here if you need urgent help.`}
+  ads={false}
+  updated={SITE.legalUpdated}
+>
+  <h2>Educational content, not professional advice</h2>
+  <p>
+    {SITE.name} explains everyday psychology in plain language for general education. Our articles are not medical,
+    psychological, psychiatric or therapeutic advice, and they are not a substitute for diagnosis or treatment by a
+    qualified professional. We do not diagnose conditions or recommend treatments.
+  </p>
+  <p>
+    Never ignore professional advice or delay seeking it because of something you read here. If you have questions about
+    your mental or physical health, talk to a doctor, psychologist or other licensed professional.
+  </p>
+
+  <h2>No professional relationship</h2>
+  <p>
+    Reading this site, or emailing us, does not create a doctor-patient, therapist-client or any other professional
+    relationship. We cannot answer personal health questions.
+  </p>
+
+  <h2>Accuracy and sources</h2>
+  <p>
+    We cite our sources and update articles when we learn of errors, but psychology research changes and we cannot guarantee
+    that every article is complete or current. Use the information at your own risk.
+  </p>
+
+  <h2>Advertising and external links</h2>
+  <p>
+    {SITE.name} is supported by ads served by Google AdSense. Advertisers do not influence what we write, and an ad is not an
+    endorsement. Links to other websites are provided for convenience; we are not responsible for their content.
+  </p>
+
+  <h2 id="crisis">If you need help now</h2>
+  <p>
+    If you are in immediate danger or thinking about harming yourself, please contact emergency services or a crisis line
+    right away. These services are free and confidential.
+  </p>
+  <ul>
+    <li><strong>United States:</strong> call or text <a href="tel:988">988</a> (988 Suicide &amp; Crisis Lifeline). In an emergency, call 911.</li>
+    <li><strong>United Kingdom and Ireland:</strong> call Samaritans on <a href="tel:116123">116 123</a>. In an emergency, call 999 (UK) or 112.</li>
+    <li><strong>Canada:</strong> call or text <a href="tel:988">9-8-8</a>. In an emergency, call 911.</li>
+    <li><strong>Australia:</strong> call Lifeline on <a href="tel:131114">13 11 14</a>. In an emergency, call 000.</li>
+    <li><strong>Anywhere else:</strong> find a free helpline in your country at <a href="https://findahelpline.com/" rel="noopener">findahelpline.com</a>.</li>
+  </ul>
+</PageLayout>

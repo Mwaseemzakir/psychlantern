@@ -1,0 +1,23 @@
+---
+// Page 2 onward of a category hub: /{category}/page/{n}/
+import type { GetStaticPaths } from 'astro';
+import CategoryPage from '../../../components/CategoryPage.astro';
+import { CATEGORIES, SITE } from '../../../config';
+import { chunk, getPosts } from '../../../lib/posts';
+
+export const getStaticPaths = (async () => {
+  const posts = await getPosts();
+  return CATEGORIES.flatMap((c) => {
+    const pages = chunk(posts.filter((p) => p.data.category === c.slug), SITE.postsPerPage);
+    return pages.slice(1).map((pagePosts, i) => ({
+      params: { category: c.slug, page: String(i + 2) },
+      props: { posts: pagePosts, lastPage: pages.length },
+    }));
+  });
+}) satisfies GetStaticPaths;
+
+const { category, page } = Astro.params;
+const { posts, lastPage } = Astro.props;
+---
+
+<CategoryPage category={category} posts={posts} page={Number(page)} lastPage={lastPage} />

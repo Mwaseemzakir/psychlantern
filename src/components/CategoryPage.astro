@@ -1,0 +1,39 @@
+---
+// Shared body of a category hub (page 1) and its later pages.
+import { getCategory } from '../config';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import type { Post } from '../lib/posts';
+import Breadcrumbs from './Breadcrumbs.astro';
+import Pagination from './Pagination.astro';
+import PostGrid from './PostGrid.astro';
+
+export interface Props {
+  category: string;
+  posts: Post[];
+  page: number;
+  lastPage: number;
+}
+const { category, posts, page, lastPage } = Astro.props;
+const info = getCategory(category)!;
+const pageUrl = (n: number) => (n === 1 ? `/${category}/` : `/${category}/page/${n}/`);
+const title = page === 1 ? `${info.name} Psychology Articles` : `${info.name} Psychology Articles, Page ${page}`;
+---
+
+<BaseLayout title={title} description={page === 1 ? info.intro : `${info.intro} Page ${page}.`}>
+  <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+    <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: info.name }]} />
+    <header class="mt-6 max-w-3xl">
+      <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">{info.name}</h1>
+      <p class="mt-4 text-lg text-muted">{info.intro}</p>
+    </header>
+    <div class="mt-10">
+      <PostGrid posts={posts} headingLevel={2} />
+    </div>
+    <Pagination
+      current={page}
+      last={lastPage}
+      prevUrl={page > 1 ? pageUrl(page - 1) : undefined}
+      nextUrl={page < lastPage ? pageUrl(page + 1) : undefined}
+    />
+  </div>
+</BaseLayout>

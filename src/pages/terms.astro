@@ -1,0 +1,67 @@
+---
+import { url } from '../lib/url';
+import { SITE } from '../config';
+import PageLayout from '../layouts/PageLayout.astro';
+---
+
+<PageLayout
+  title="Terms of Use"
+  description={`The terms that apply when you read or share content from ${SITE.name}, including copyright, links, advertising and the limits of our liability.`}
+  ads={false}
+  updated={SITE.legalUpdated}
+>
+  <p>
+    These terms apply to your use of {SITE.name} ({SITE.url.replace('https://', '')}), run by <a href={SITE.owner.url} rel="author">{SITE.owner.name}</a>.
+    By using the site you agree to them. If you do not agree, please do not use the site.
+  </p>
+
+  <h2>Educational content only</h2>
+  <p>
+    Everything on {SITE.name} is general information about psychology, written for education. It is not medical,
+    psychological or professional advice, and reading it does not create a client or patient relationship with anyone.
+    Please read our full <a href={url('/disclaimer/')}>Disclaimer</a>.
+  </p>
+
+  <h2>Using our content</h2>
+  <p>
+    The articles, images and design of this site are owned by {SITE.name} unless stated otherwise, and are protected by
+    copyright. You may read, share links to and quote short passages from our articles with a link back to the original.
+    You may not republish whole articles, or use our content to train or build commercial products, without written
+    permission.
+  </p>
+
+  <h2>Acceptable use</h2>
+  <p>
+    Do not try to disrupt the site, access it in ways that put an unreasonable load on it, or copy it in bulk with automated
+    tools.
+  </p>
+
+  <h2>Links and advertising</h2>
+  <p>
+    The site contains links to other websites and shows ads from third parties, including Google AdSense. We do not
+    control and are not responsible for the content, products or practices of those websites or advertisers. An ad is not an
+    endorsement. See our <a href={url('/privacy-policy/')}>Privacy Policy</a> for how advertising uses cookies.
+  </p>
+
+  <h2>Accuracy</h2>
+  <p>
+    We work to keep articles accurate and up to date, and we correct errors when we find them. Even so, we cannot promise
+    that every article is complete, current or free of mistakes. If you spot an error, please tell us through the
+    <a href={url('/contact/')}>Contact</a> page.
+  </p>
+
+  <h2>No warranty and limitation of liability</h2>
+  <p>
+    The site is provided "as is" without warranties of any kind. To the fullest extent allowed by law, {SITE.name} and its
+    owner are not liable for any loss or damage arising from your use of the site or your reliance on its content.
+  </p>
+
+  <h2>Changes</h2>
+  <p>We may update these terms. The date at the top of this page shows when they last changed.</p>
+
+  <h2>Governing law</h2>
+  <p>These terms are governed by the laws of {SITE.owner.country}.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about these terms: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+</PageLayout>

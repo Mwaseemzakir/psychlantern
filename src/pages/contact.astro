@@ -1,0 +1,30 @@
+---
+import { url } from '../lib/url';
+import { SITE } from '../config';
+import PageLayout from '../layouts/PageLayout.astro';
+---
+
+<PageLayout
+  title="Contact"
+  description={`Get in touch with ${SITE.name} to report an error, suggest a topic, ask about the site or send a privacy request. We read every message.`}
+  ads={false}
+>
+  <p>
+    The best way to reach us is by email: <a href={`mailto:${SITE.email}`}><strong>{SITE.email}</strong></a>
+  </p>
+
+  <h2>Good reasons to write</h2>
+  <ul>
+    <li>You found an error or an outdated statement in an article.</li>
+    <li>You have a topic you would like us to explain.</li>
+    <li>You have a question about the site, our sources or advertising.</li>
+    <li>You want to make a privacy request (see our <a href={url('/privacy-policy/')}>Privacy Policy</a>).</li>
+  </ul>
+  <p>We read every message and aim to reply within a few working days.</p>
+
+  <h2>What we cannot help with</h2>
+  <p>
+    We are not able to give personal advice about mental or physical health. If you need support, please talk to a doctor or
+    licensed therapist. If you are in crisis, see our <a href={url('/disclaimer/#crisis')}>list of crisis resources</a>.
+  </p>
+</PageLayout>

@@ -1,0 +1,53 @@
+# Builds the site and publishes it to GitHub Pages on every push to main.
+# The site is served from a subfolder (https://mwaseemzakir.github.io/psychlantern/), so the build
+# gets SITE_URL and BASE_PATH (see src/config.ts). If a custom domain is added later, set
+# SITE_URL to that domain and BASE_PATH to an empty string.
+
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      - name: Build
+        run: npm run build
+        env:
+          SITE_URL: https://mwaseemzakir.github.io
+          BASE_PATH: /psychlantern
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

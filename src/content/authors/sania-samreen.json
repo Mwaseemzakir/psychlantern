@@ -1,0 +1,10 @@
+{
+  "name": "Sania Samreen",
+  "role": "Writer",
+  "bio": "Sania Samreen writes the articles on PsychLantern, explaining everyday psychology in plain language with every article built on published sources.",
+  "avatar": "./sania-samreen.png",
+  "links": [
+    { "label": "Medium", "url": "https://medium.com/@iamsaniasamreenzakir" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/iamsaniasamreen" }
+  ]
+}

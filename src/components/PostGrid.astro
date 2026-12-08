@@ -1,0 +1,26 @@
+---
+import type { Post } from '../lib/posts';
+import PostCard from './PostCard.astro';
+
+export interface Props {
+  posts: Post[];
+  headingLevel?: 2 | 3;
+}
+const { posts, headingLevel } = Astro.props;
+---
+
+{
+  posts.length > 0 ? (
+    <ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      {posts.map((post) => (
+        <li class="flex">
+          <PostCard post={post} headingLevel={headingLevel} />
+        </li>
+      ))}
+    </ul>
+  ) : (
+    <p class="rounded-xl border border-dashed border-border p-8 text-center text-muted">
+      New articles are on the way. Please check back soon.
+    </p>
+  )
+}

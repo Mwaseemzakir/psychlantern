@@ -1,0 +1,29 @@
+# PsychLantern: notes for AI assistants
+
+Static Astro 7 site (Tailwind 4, Markdown/MDX content collections, Pagefind search), hosted on Cloudflare Pages and monetized with Google AdSense. `PLAN.md` is the original build plan; `README.md` covers day-to-day tasks.
+
+## Content rules (AdSense and search)
+
+The site earns from AdSense and depends on search traffic, so every article must be genuinely useful. These rules come from the owner's already-approved AdSense sites.
+
+- Psychology is a sensitive topic for Google (it touches health). Never invent facts, statistics, studies, quotes or experiences. Every factual claim needs a real, checkable source listed in `sources`. If a claim cannot be verified this session, flag it for the owner instead of writing it.
+- No diagnosis or treatment advice. Explain everyday psychology in plain language and point to professionals and to `/disclaimer/#crisis` where relevant.
+- Before writing, name what the article gives a reader that the top results do not. If there is no honest answer, propose a different angle or skip the topic.
+- Fewer strong articles beat many average ones. No thin pages, near-duplicate topics, or articles built from one template with the nouns swapped. AdSense rejects sites for "low value content".
+- Answer the search intent early, then add depth. No padding or word-count targets. Include FAQs only for questions readers really ask. Vary the structure to fit the topic.
+- Never copy text from other sites.
+- Never use the em dash character anywhere (content, UI copy, comments, docs). Use a comma, colon, parentheses or two sentences instead.
+
+## Ad rules
+
+- Writers never put ad code in Markdown. `src/plugins/ad-slots.ts` inserts in-article units; `AdSlot.astro` places the unit before the author box.
+- No ads on legal pages, Contact, Search, tag pages, 404, or any `noindex` page (AdSense policy). Pass `ads={false}` or `noindex` to the layout for new pages of that kind.
+- Do not place ads where they could be mistaken for navigation or content, or right next to buttons and links.
+- Every ad slot reserves its height (CSS in `global.css`) to keep CLS near zero.
+- With `ADSENSE.publisherId` empty, no ad or consent code may render anywhere.
+
+## Technical notes
+
+- Astro 7 uses the Sätteri Markdown processor. Plugins in `src/plugins/` are Sätteri plugins, not remark/rehype plugins. Astro caches rendered Markdown and re-renders only when the Astro config digest changes, which is why each plugin's `name` embeds the data its output depends on. Keep that pattern for any new plugin whose output depends on something outside the file being rendered.
+- Drafts render in `npm run dev` and are excluded from builds, the sitemap, RSS and search.
+- Ask before adding dependencies.

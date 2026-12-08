@@ -1,0 +1,43 @@
+---
+import { url } from '../lib/url';
+// Pagefind builds the search index after `astro build` (see the build script in package.json),
+// so search only works on a built site: `npm run build && npm run preview`.
+// Only post bodies are indexed (they carry data-pagefind-body), so drafts never show up.
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { SITE } from '../config';
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Search" description={`Search every article on ${SITE.name}.`} noindex ads={false}>
+  <Fragment slot="head">
+    <link href={url('/pagefind/pagefind-component-ui.css')} rel="stylesheet" />
+    <script is:inline type="module" src={url('/pagefind/pagefind-component-ui.js')}></script>
+  </Fragment>
+  <div class="mx-auto max-w-3xl px-4 py-10 sm:px-6">
+    <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Search' }]} />
+    <h1 class="mt-6 text-3xl font-bold tracking-tight sm:text-4xl">Search</h1>
+    <div class="search mt-8 space-y-4">
+      <pagefind-input placeholder="Search articles" autofocus></pagefind-input>
+      <pagefind-summary></pagefind-summary>
+      <pagefind-results></pagefind-results>
+      <noscript>
+        <p class="text-muted">Search needs JavaScript. You can also browse <a href={url('/blog/')}>all articles</a>.</p>
+      </noscript>
+    </div>
+  </div>
+</BaseLayout>
+
+<style is:global>
+  .search {
+    --pf-font: inherit;
+    --pf-text: var(--fg);
+    --pf-text-secondary: var(--muted);
+    --pf-text-muted: var(--muted);
+    --pf-background: var(--surface);
+    --pf-border: var(--border);
+    --pf-border-focus: var(--accent);
+    --pf-outline-focus: var(--accent);
+    --pf-hover: var(--bg);
+    --pf-mark: var(--accent-soft);
+  }
+</style>

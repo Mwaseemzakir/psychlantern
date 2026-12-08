@@ -1,0 +1,217 @@
+---
+import { absoluteUrl, url } from '../lib/url';
+import type { MarkdownHeading } from 'astro';
+import { getImage, Picture } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import AdSlot from '../components/AdSlot.astro';
+import AuthorBox from '../components/AuthorBox.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Disclaimer from '../components/Disclaimer.astro';
+import PostMeta from '../components/PostMeta.astro';
+import RelatedPosts from '../components/RelatedPosts.astro';
+import TableOfContents from '../components/TableOfContents.astro';
+import { ADSENSE, getCategory, SITE } from '../config';
+import { postUrl, readingTime, slugify, wordCount, type Post } from '../lib/posts';
+import BaseLayout from './BaseLayout.astro';
+
+export interface Props {
+  post: Post;
+  author: CollectionEntry<'authors'>;
+  headings: MarkdownHeading[];
+  related: Post[];
+  newer?: Post;
+  older?: Post;
+}
+
+const { post, author, headings, related, newer, older } = Astro.props;
+const { title, description, category, tags, pubDate, updatedDate, heroImage, heroAlt, faq, sources } = post.data;
+const categoryInfo = getCategory(category)!;
+const pageUrl = new URL(postUrl(post), SITE.url).href;
+const showToc = wordCount(post.body) > 1200;
+
+const abs = absoluteUrl;
+const imageUrl = heroImage
+  ? // getImage() URLs already include the base path, so only the origin is added here.
+    new URL((await getImage({ src: heroImage, width: 1200, format: 'jpg' })).src, SITE.url).href
+  : abs(SITE.ogImage);
+
+const jsonLd: Record<string, unknown>[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: title,
+    description,
+    image: [imageUrl],
+    datePublished: pubDate.toISOString(),
+    dateModified: (updatedDate ?? pubDate).toISOString(),
+    author: { '@type': 'Person', name: author.data.name, url: abs(`/authors/${author.id}/`) },
+    publisher: { '@type': 'Organization', name: SITE.name, url: absoluteUrl('/'), logo: { '@type': 'ImageObject', url: abs('/logo.png') } },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
+    articleSection: categoryInfo.name,
+    keywords: tags.join(', '),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: abs('/') },
+      { '@type': 'ListItem', position: 2, name: categoryInfo.name, item: abs(`/${category}/`) },
+      { '@type': 'ListItem', position: 3, name: title, item: pageUrl },
+    ],
+  },
+];
+if (faq?.length) {
+  jsonLd.push({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
+  });
+}
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  image={heroImage}
+  imageAlt={heroAlt}
+  type="article"
+  publishedTime={pubDate}
+  modifiedTime={updatedDate}
+  jsonLd={jsonLd}
+>
+  <article class="mx-auto max-w-3xl px-4 py-8 sm:px-6 sm:py-12" data-pagefind-body>
+    {/* 1. Breadcrumbs */}
+    <div data-pagefind-ignore>
+      <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: categoryInfo.name, href: `/${category}/` }, { label: title }]} />
+    </div>
+
+    {/* 2. Title and meta */}
+    <header class="mt-6">
+      <h1 class="text-3xl leading-tight font-bold tracking-tight text-balance sm:text-4xl">{title}</h1>
+      <p class="mt-4 text-lg text-muted">{description}</p>
+      <div class="mt-4" data-pagefind-ignore>
+        <PostMeta
+          pubDate={pubDate}
+          updatedDate={updatedDate}
+          minutes={readingTime(post.body)}
+          author={{ name: author.data.name, href: url(`/authors/${author.id}/`) }}
+        />
+      </div>
+    </header>
+
+    {/* 3. Hero image: the only eagerly loaded image on the page */}
+    {
+      heroImage && (
+        <Picture
+          src={heroImage}
+          alt={heroAlt ?? ''}
+          formats={['avif', 'webp']}
+          widths={[480, 768, 1200]}
+          sizes="(min-width: 768px) 720px, 100vw"
+          loading="eager"
+          fetchpriority="high"
+          class="mt-8 aspect-[16/9] w-full rounded-xl object-cover"
+        />
+      )
+    }
+
+    {/* 4. Table of contents, long posts only */}
+    {showToc && <TableOfContents headings={headings} />}
+
+    {/* 5. Article body. In-article ads are inserted by src/plugins/ad-slots.ts */}
+    <div class="article-body prose mt-8">
+      <slot />
+    </div>
+
+    {/* 6. FAQ */}
+    {
+      faq?.length ? (
+        <section aria-labelledby="faq-title" class="article-body prose mt-12">
+          <h2 id="faq-title">Frequently asked questions</h2>
+          {faq.map((item) => (
+            <>
+              <h3>{item.question}</h3>
+              <p>{item.answer}</p>
+            </>
+          ))}
+        </section>
+      ) : null
+    }
+
+    {/* 7. Sources */}
+    {
+      sources?.length ? (
+        <section aria-labelledby="sources-title" class="mt-12" data-pagefind-ignore>
+          <h2 id="sources-title" class="text-xl font-bold">
+            Sources
+          </h2>
+          <ol class="mt-4 list-decimal space-y-2 pl-5 text-sm text-muted">
+            {sources.map((s) => (
+              <li>
+                <a href={s.url} rel="noopener">
+                  {s.title}
+                </a>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ) : null
+    }
+
+    {
+      tags.length > 0 && (
+        <ul class="mt-8 flex flex-wrap gap-2" aria-label="Tags" data-pagefind-ignore>
+          {tags.map((tag) => (
+            <li>
+              <a href={url(`/tags/${slugify(tag)}/`)} class="block rounded-full border border-border px-3 py-1 text-sm text-muted no-underline hover:text-fg">
+                #{tag}
+              </a>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+
+    {/* 8. Disclaimer */}
+    <Disclaimer />
+
+    {/* Ad before the author box */}
+    <AdSlot slot={ADSENSE.slots.display} />
+
+    {/* 9. Author box */}
+    <div data-pagefind-ignore>
+      <AuthorBox author={author} />
+    </div>
+  </article>
+
+  <div class="mx-auto max-w-3xl px-4 sm:px-6">
+    {/* 10. Related posts */}
+    <RelatedPosts posts={related} />
+
+    {/* 11. Previous and next */}
+    {
+      (older || newer) && (
+        <nav aria-label="More articles" class="mt-12 grid gap-4 border-t border-border pt-8 sm:grid-cols-2">
+          {older ? (
+            <a href={postUrl(older)} rel="prev" class="block rounded-xl border border-border bg-surface p-4 no-underline">
+              <span class="block text-xs text-muted">&larr; Previous article</span>
+              <span class="mt-1 block font-semibold text-fg">{older.data.title}</span>
+            </a>
+          ) : (
+            <span />
+          )}
+          {newer && (
+            <a href={postUrl(newer)} rel="next" class="block rounded-xl border border-border bg-surface p-4 text-right no-underline">
+              <span class="block text-xs text-muted">Next article &rarr;</span>
+              <span class="mt-1 block font-semibold text-fg">{newer.data.title}</span>
+            </a>
+          )}
+        </nav>
+      )
+    }
+  </div>
+</BaseLayout>

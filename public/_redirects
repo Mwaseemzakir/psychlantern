@@ -1,0 +1,10 @@
+# Cloudflare Pages redirects. https://developers.cloudflare.com/pages/configuration/redirects/
+#
+# www to apex: _redirects only matches paths, not hostnames, so this cannot be done here.
+# In the Cloudflare dashboard, add www.psychlantern.com as a custom domain, then create a
+# Redirect Rule (Rules > Redirect Rules > "Redirect from WWW to root" template):
+#   when hostname equals www.psychlantern.com
+#   redirect to https://psychlantern.com${uri.path} with status 301, preserving the query string.
+#
+# Path redirects go below, one per line: /old-path/ /new-path/ 301
+/feed/ /rss.xml 301

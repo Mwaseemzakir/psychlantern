@@ -1,0 +1,42 @@
+---
+import { Image } from 'astro:assets';
+import { getCategory } from '../config';
+import { formatDate, postUrl, readingTime, type Post } from '../lib/posts';
+
+export interface Props {
+  post: Post;
+  /** Heading level for the title, so the page outline stays in order. */
+  headingLevel?: 2 | 3;
+}
+const { post, headingLevel = 3 } = Astro.props;
+const { title, description, category, heroImage, heroAlt, pubDate } = post.data;
+const Heading = `h${headingLevel}` as 'h2' | 'h3';
+const href = postUrl(post);
+---
+
+<article class="group flex flex-col overflow-hidden rounded-xl border border-border bg-surface">
+  {
+    heroImage && (
+      <a href={href} tabindex="-1" aria-hidden="true">
+        <Image
+          src={heroImage}
+          alt={heroAlt ?? ''}
+          widths={[400, 800]}
+          sizes="(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw"
+          class="aspect-[16/9] w-full object-cover"
+        />
+      </a>
+    )
+  }
+  <div class="flex flex-1 flex-col p-5">
+    <p class="text-xs font-semibold tracking-wide text-accent uppercase">{getCategory(category)?.name}</p>
+    <Heading class="mt-2 text-lg leading-snug font-semibold">
+      <a href={href} class="text-fg no-underline group-hover:underline">{title}</a>
+    </Heading>
+    <p class="mt-2 line-clamp-3 text-sm text-muted">{description}</p>
+    <p class="mt-auto pt-4 text-xs text-muted">
+      <time datetime={pubDate.toISOString()}>{formatDate(pubDate)}</time> &middot; {readingTime(post.body)} min read
+      {import.meta.env.DEV && post.data.draft && <strong class="ml-1 text-accent">DRAFT</strong>}
+    </p>
+  </div>
+</article>

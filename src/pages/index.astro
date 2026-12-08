@@ -1,0 +1,95 @@
+---
+import { absoluteUrl, url } from '../lib/url';
+import PostGrid from '../components/PostGrid.astro';
+import { CATEGORIES, SITE } from '../config';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getPosts } from '../lib/posts';
+
+const posts = await getPosts();
+const featured = [...posts.filter((p) => p.data.featured), ...posts.filter((p) => !p.data.featured)].slice(0, 3);
+const featuredIds = new Set(featured.map((p) => p.id));
+const latest = posts.filter((p) => !featuredIds.has(p.id)).slice(0, 9);
+const rows = CATEGORIES.map((c) => ({ ...c, posts: posts.filter((p) => p.data.category === c.slug).slice(0, 3) })).filter(
+  (row) => row.posts.length > 0,
+);
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: SITE.name,
+    url: absoluteUrl('/'),
+    logo: absoluteUrl('/logo.png'),
+    email: SITE.email,
+    founder: { '@type': 'Person', name: SITE.owner.name, url: SITE.owner.url },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: SITE.name,
+    url: absoluteUrl('/'),
+    description: SITE.description,
+    inLanguage: SITE.lang,
+  },
+];
+---
+
+<BaseLayout description={SITE.description} jsonLd={jsonLd}>
+  <section class="border-b border-border bg-surface">
+    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
+      <h1 class="max-w-3xl text-4xl font-bold tracking-tight text-balance sm:text-5xl">{SITE.tagline}</h1>
+      <p class="mt-5 max-w-2xl text-lg text-muted">{SITE.description}</p>
+      <p class="mt-8 flex flex-wrap gap-3">
+        <a href={url('/blog/')} class="rounded-lg bg-accent px-5 py-3 font-semibold text-on-accent no-underline hover:bg-accent-strong hover:text-on-accent">
+          Read the latest articles
+        </a>
+        <a href={url('/about/')} class="rounded-lg border border-border px-5 py-3 font-semibold text-fg no-underline hover:bg-bg">
+          About {SITE.name}
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <div class="mx-auto max-w-6xl space-y-16 px-4 py-12 sm:px-6">
+    <section aria-labelledby="featured-title">
+      <h2 id="featured-title" class="text-2xl font-bold">Featured</h2>
+      <div class="mt-6"><PostGrid posts={featured} /></div>
+    </section>
+
+    {
+      latest.length > 0 && (
+        <section aria-labelledby="latest-title">
+          <div class="flex items-baseline justify-between gap-4">
+            <h2 id="latest-title" class="text-2xl font-bold">
+              Latest articles
+            </h2>
+            <a href={url('/blog/')} class="text-sm font-medium">
+              View all
+            </a>
+          </div>
+          <div class="mt-6">
+            <PostGrid posts={latest} />
+          </div>
+        </section>
+      )
+    }
+
+    {
+      rows.map((row) => (
+        <section aria-labelledby={`cat-${row.slug}`}>
+          <div class="flex items-baseline justify-between gap-4">
+            <h2 id={`cat-${row.slug}`} class="text-2xl font-bold">
+              {row.name}
+            </h2>
+            <a href={url(`/${row.slug}/`)} class="text-sm font-medium">
+              More in {row.name}
+            </a>
+          </div>
+          <div class="mt-6">
+            <PostGrid posts={row.posts} />
+          </div>
+        </section>
+      ))
+    }
+  </div>
+</BaseLayout>

@@ -1,0 +1,19 @@
+---
+import type { GetStaticPaths } from 'astro';
+import CategoryPage from '../../components/CategoryPage.astro';
+import { CATEGORIES, SITE } from '../../config';
+import { chunk, getPosts } from '../../lib/posts';
+
+export const getStaticPaths = (async () => {
+  const posts = await getPosts();
+  return CATEGORIES.map((c) => {
+    const pages = chunk(posts.filter((p) => p.data.category === c.slug), SITE.postsPerPage);
+    return { params: { category: c.slug }, props: { posts: pages[0], lastPage: pages.length } };
+  });
+}) satisfies GetStaticPaths;
+
+const { category } = Astro.params;
+const { posts, lastPage } = Astro.props;
+---
+
+<CategoryPage category={category} posts={posts} page={1} lastPage={lastPage} />

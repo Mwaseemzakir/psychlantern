@@ -1,0 +1,30 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getEntry, render } from 'astro:content';
+import PostLayout from '../../layouts/PostLayout.astro';
+import { getPosts, relatedPosts, type Post } from '../../lib/posts';
+
+export const getStaticPaths = (async () => {
+  const posts = await getPosts();
+  return posts.map((post, i) => ({
+    params: { category: post.data.category, slug: post.id },
+    props: { post, newer: posts[i - 1], older: posts[i + 1], related: relatedPosts(post, posts) },
+  }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  post: Post;
+  newer?: Post;
+  older?: Post;
+  related: Post[];
+}
+
+const { post, newer, older, related } = Astro.props;
+const author = await getEntry(post.data.author);
+if (!author) throw new Error(`Post "${post.id}" names an author that does not exist: ${post.data.author.id}`);
+const { Content, headings } = await render(post);
+---
+
+<PostLayout post={post} author={author} headings={headings} related={related} newer={newer} older={older}>
+  <Content />
+</PostLayout>

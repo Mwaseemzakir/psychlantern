@@ -1,0 +1,30 @@
+---
+import type { GetStaticPaths, Page } from 'astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Pagination from '../../components/Pagination.astro';
+import PostGrid from '../../components/PostGrid.astro';
+import { SITE } from '../../config';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getPosts, type Post } from '../../lib/posts';
+
+export const getStaticPaths = (async ({ paginate }) => {
+  return paginate(await getPosts(), { pageSize: SITE.postsPerPage });
+}) satisfies GetStaticPaths;
+
+const { page } = Astro.props as { page: Page<Post> };
+const title = page.currentPage === 1 ? 'All Articles' : `All Articles, Page ${page.currentPage}`;
+const description =
+  `Browse every ${SITE.name} article, newest first: clear, practical explanations of everyday psychology.` +
+  (page.currentPage > 1 ? ` Page ${page.currentPage}.` : '');
+---
+
+<BaseLayout title={title} description={description}>
+  <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+    <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'All articles' }]} />
+    <h1 class="mt-6 text-3xl font-bold tracking-tight sm:text-4xl">All articles</h1>
+    <div class="mt-10">
+      <PostGrid posts={page.data} headingLevel={2} />
+    </div>
+    <Pagination current={page.currentPage} last={page.lastPage} prevUrl={page.url.prev} nextUrl={page.url.next} />
+  </div>
+</BaseLayout>

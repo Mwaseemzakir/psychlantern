@@ -1,7 +1,5 @@
-// Generates placeholder images: the default social image, the logo and one
-// hero image per sample post. Run with: node scripts/make-placeholder-images.mjs
-// Replace these with real images before launch.
-import { readdirSync } from 'node:fs';
+// Generates the brand images: the default social image (public/og-default.png) and the logo
+// (public/logo.png). Run with: node scripts/make-brand-images.mjs
 import sharp from 'sharp';
 
 const BG = '#1c1917';
@@ -41,20 +39,3 @@ await svgTo(
   </svg>`,
 );
 
-// One soft abstract hero per sample post folder.
-const hues = ['#b45309', '#0f766e', '#7c3aed', '#be123c', '#1d4ed8', '#4d7c0f'];
-const posts = readdirSync('src/content/posts');
-for (const [i, slug] of posts.entries()) {
-  const hue = hues[i % hues.length];
-  await svgTo(
-    `src/content/posts/${slug}/hero.jpg`,
-    `<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900">
-      <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${hue}"/><stop offset="1" stop-color="${BG}"/></linearGradient></defs>
-      <rect width="1600" height="900" fill="url(#g)"/>
-      <circle cx="${400 + i * 150}" cy="${300 + (i % 3) * 80}" r="320" fill="${LIGHT}" opacity="0.07"/>
-      <circle cx="${1200 - i * 90}" cy="620" r="220" fill="${ACCENT}" opacity="0.10"/>
-      ${lantern(720, 330, 5)}
-    </svg>`,
-    'jpeg',
-  );
-}

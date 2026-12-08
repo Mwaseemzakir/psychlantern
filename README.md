@@ -83,7 +83,7 @@ Owner details (name, website, country, email) are in `SITE.owner` and `SITE.emai
 
 ### Getting this site approved in AdSense
 
-1. Publish enough real, original articles first. Google does not publish a minimum, but a site with a handful of thin posts is the most common reason for a "low value content" rejection. The six sample posts are drafts and never go live.
+1. Publish enough real, original articles first. Google does not publish a minimum, but a site with a handful of thin posts is the most common reason for a "low value content" rejection.
 2. Deploy, then in AdSense go to **Sites > Add site** and enter the domain. The AdSense script and `ads.txt` are already in place.
 3. In AdSense go to **Privacy & messaging** and publish a **European regulations** message for this site (Google's own consent banner, required for visitors from the EEA, the UK and Switzerland). Optionally add a **US state regulations** message. The Consent Mode defaults in `src/components/BaseHead.astro` match the setup on the other approved sites.
 4. Request review. Keep publishing while you wait.
@@ -121,5 +121,5 @@ src/layouts/                BaseLayout, PostLayout, PageLayout
 src/pages/                  routes (posts live at /{category}/{slug}/)
 src/plugins/ad-slots.ts     inserts in-article ads into post bodies
 src/plugins/post-links.ts   resolves [text](post:slug) links
-scripts/make-placeholder-images.mjs   regenerates the placeholder images
+scripts/make-brand-images.mjs   regenerates the logo and default social image
 ```

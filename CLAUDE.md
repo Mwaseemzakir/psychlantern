@@ -8,6 +8,7 @@ The site earns from AdSense and depends on search traffic, so every article must
 
 - Psychology is a sensitive topic for Google (it touches health). Never invent facts, statistics, studies, quotes or experiences. Every factual claim needs a real, checkable source listed in `sources`. If a claim cannot be verified this session, flag it for the owner instead of writing it.
 - No diagnosis or treatment advice. Explain everyday psychology in plain language and point to professionals and to `/disclaimer/#crisis` where relevant.
+- Choose topics by search demand. Before adding any new article, work out what people actually search (the query wording, related questions, how big the term is) and the search intent, and state it. Pick the topic and angle from that, not from what seems interesting.
 - Before writing, name what the article gives a reader that the top results do not. If there is no honest answer, propose a different angle or skip the topic.
 - Fewer strong articles beat many average ones. No thin pages, near-duplicate topics, or articles built from one template with the nouns swapped. AdSense rejects sites for "low value content".
 - Answer the search intent early, then add depth. No padding or word-count targets. Include FAQs only for questions readers really ask. Vary the structure to fit the topic.

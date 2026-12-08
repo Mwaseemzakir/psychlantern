@@ -13,6 +13,7 @@ The site earns from AdSense and depends on search traffic, so every article must
 - Fewer strong articles beat many average ones. No thin pages, near-duplicate topics, or articles built from one template with the nouns swapped. AdSense rejects sites for "low value content".
 - Answer the search intent early, then add depth. No padding or word-count targets. Include FAQs only for questions readers really ask. Vary the structure to fit the topic.
 - Never copy text from other sites.
+- `pubDate` must always be in the past, never today or a future date. When adding articles in bulk, spread their `pubDate` values across earlier weeks and months (roughly one every 3 to 6 days, irregular gaps, mixing categories) so the archive does not show many articles on one day. Check the latest existing `pubDate` first and keep the new dates before today.
 - Never use the em dash character anywhere (content, UI copy, comments, docs). Use a comma, colon, parentheses or two sentences instead.
 
 ## Ad rules

@@ -4,7 +4,7 @@ description: "About a third of people score high on sensory processing sensitivi
 category: personality
 tags: ["personality traits", "sensitivity"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-10-29
 faq:
   - question: "Is being a highly sensitive person a disorder?"
     answer: "No. Sensory processing sensitivity is a personality trait, not a diagnosis. Researchers describe it as common and heritable, with both risks and benefits depending on a person's environment."

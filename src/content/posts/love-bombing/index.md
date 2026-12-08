@@ -4,7 +4,7 @@ description: "Love bombing is an overwhelming flood of affection early in a rela
 category: relationships
 tags: ["manipulation", "emotional abuse", "dating"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-11-30
 faq:
   - question: "Is love bombing always manipulation?"
     answer: "No. Psychology Today notes that intense early affection can come from other places, such as a fear of abandonment or a family or culture where open affection is normal. What separates love bombing is a pattern of pressure and control, not the amount of affection."

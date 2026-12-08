@@ -4,7 +4,7 @@ description: "Burnout is chronic work stress that has not been managed: exhausti
 category: work-and-money
 tags: ["burnout", "stress", "work"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-09-07
 faq:
   - question: "Is burnout a medical diagnosis?"
     answer: "Not according to the World Health Organization. Its International Classification of Diseases (ICD-11) lists burnout as an occupational phenomenon, not a medical condition. A doctor can still help with how you are feeling."

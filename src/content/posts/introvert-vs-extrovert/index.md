@@ -4,7 +4,7 @@ description: "Introversion and extraversion are two ends of one scale, and most 
 category: personality
 tags: ["personality traits", "introversion", "extraversion"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-09-12
 faq:
   - question: "What is an ambivert?"
     answer: "Someone near the middle of the introversion-extraversion scale rather than at either end. Because extraversion is a continuum, many people fall in this middle range."

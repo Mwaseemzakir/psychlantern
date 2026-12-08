@@ -4,7 +4,7 @@ description: "Not 21 days. In the best-known study, habits took about 66 days on
 category: habits
 tags: ["habits", "motivation", "behavior change"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-09-03
 featured: true
 faq:
   - question: "Is it 21 days or 66 days to form a habit?"

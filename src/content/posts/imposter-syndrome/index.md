@@ -4,7 +4,7 @@ description: "Imposter syndrome is the persistent feeling that you are a fraud d
 category: work-and-money
 tags: ["imposter syndrome", "self-awareness", "work"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-10-04
 featured: true
 faq:
   - question: "Is imposter syndrome a mental illness?"

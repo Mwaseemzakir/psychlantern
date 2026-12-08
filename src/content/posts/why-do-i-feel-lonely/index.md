@@ -4,7 +4,7 @@ description: "Loneliness is the gap between the connection you want and the conn
 category: emotions
 tags: ["loneliness", "relationships", "emotions"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-10-13
 faq:
   - question: "Why do I feel lonely even when I am around people?"
     answer: "Because loneliness is about the quality of connection, not the number of people nearby. Psychologists define it as the gap between the relationships you want and the ones you have, so you can feel lonely in a crowd, at work or even in a relationship."

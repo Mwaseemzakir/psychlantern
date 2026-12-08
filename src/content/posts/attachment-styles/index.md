@@ -4,7 +4,7 @@ description: "Secure, anxious, avoidant and fearful: what each attachment style 
 category: relationships
 tags: ["attachment", "relationships"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-08-21
 faq:
   - question: "What is the most common attachment style?"
     answer: "Secure. In a nationally representative US survey, 59% of adults described themselves as secure, 25% as avoidant and 11% as anxious."

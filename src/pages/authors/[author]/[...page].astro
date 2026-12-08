@@ -1,0 +1,95 @@
+---
+// An author's profile and articles: /authors/{author}/, then /authors/{author}/page/{n}/.
+// Later pages skip the full bio so they do not repeat page 1, and are left out of the sitemap.
+import type { GetStaticPaths } from 'astro';
+import { Image } from 'astro:assets';
+import { getCollection, type CollectionEntry } from 'astro:content';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import Pagination from '../../../components/Pagination.astro';
+import PostGrid from '../../../components/PostGrid.astro';
+import { SITE } from '../../../config';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getPosts, listPageHref, listPages, type ListPage } from '../../../lib/posts';
+import { absoluteUrl } from '../../../lib/url';
+
+export const getStaticPaths = (async () => {
+  const [authors, posts] = await Promise.all([getCollection('authors'), getPosts()]);
+  return authors.flatMap((author) =>
+    listPages(
+      posts.filter((p) => p.data.author.id === author.id),
+      SITE.postsPerPage,
+    ).map(({ page, props }) => ({ params: { author: author.id, page }, props: { ...props, author } })),
+  );
+}) satisfies GetStaticPaths;
+
+const { author, posts, page, lastPage } = Astro.props as ListPage & { author: CollectionEntry<'authors'> };
+const { name, role, bio, avatar, links } = author.data;
+const base = `/authors/${author.id}/`;
+const isFirst = page === 1;
+
+const title = isFirst ? `${name}, ${role}` : `Articles by ${name}, Page ${page}`;
+const description = isFirst
+  ? bio.length > 157
+    ? `${bio.slice(0, 157)}...`
+    : bio
+  : `Psychology articles written by ${name}, ${role} at ${SITE.name}. Page ${page} of ${lastPage}.`;
+
+const jsonLd = isFirst
+  ? [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'ProfilePage',
+        url: absoluteUrl(base),
+        mainEntity: { '@type': 'Person', name, jobTitle: role, description: bio, sameAs: links?.map((l) => l.url) },
+      },
+    ]
+  : [];
+---
+
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
+  <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+    <Breadcrumbs
+      items={isFirst ? [{ label: 'Home', href: '/' }, { label: name }] : [{ label: 'Home', href: '/' }, { label: name, href: base }, { label: `Page ${page}` }]}
+    />
+    {
+      isFirst ? (
+        <header class="mt-6 flex max-w-3xl flex-col gap-6 sm:flex-row sm:items-center">
+          <Image src={avatar} alt={`Portrait of ${name}`} width={112} height={112} loading="eager" class="h-28 w-28 rounded-full object-cover" />
+          <div>
+            <h1 class="text-3xl font-bold tracking-tight">{name}</h1>
+            <p class="text-muted">
+              {role} at {SITE.name}
+            </p>
+            <p class="mt-3">{bio}</p>
+            {links?.length ? (
+              <ul class="mt-3 flex flex-wrap gap-4 text-sm">
+                {links.map((l) => (
+                  <li>
+                    <a href={l.url} rel="me noopener">
+                      {l.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+          </div>
+        </header>
+      ) : (
+        <header class="mt-6 flex items-center gap-4">
+          <Image src={avatar} alt="" width={56} height={56} loading="eager" class="h-14 w-14 rounded-full object-cover" />
+          <div>
+            <h1 class="text-2xl font-bold tracking-tight sm:text-3xl">Articles by {name}</h1>
+            <p class="text-muted">
+              Page {page} of {lastPage}
+            </p>
+          </div>
+        </header>
+      )
+    }
+    {isFirst && <h2 class="mt-12 text-2xl font-bold">Articles by {name}</h2>}
+    <div class={isFirst ? 'mt-6' : 'mt-10'}>
+      <PostGrid posts={posts} headingLevel={isFirst ? 3 : 2} />
+    </div>
+    <Pagination current={page} last={lastPage} href={(n) => listPageHref(base, n)} />
+  </div>
+</BaseLayout>

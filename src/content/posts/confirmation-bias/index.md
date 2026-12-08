@@ -4,7 +4,7 @@ description: "Confirmation bias is the tendency to favor evidence that supports 
 category: brain-and-behavior
 tags: ["cognitive biases", "decision making", "self-awareness"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-08-30
 faq:
   - question: "What is an example of confirmation bias?"
     answer: "Believing a coworker dislikes you, then noticing every time they seem short with you while overlooking the times they are friendly. The belief shapes what you notice and how you read it, which makes it feel even more true."

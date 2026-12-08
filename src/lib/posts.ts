@@ -67,3 +67,26 @@ export function chunk<T>(items: T[], size: number): T[][] {
   for (let i = 0; i < items.length; i += size) pages.push(items.slice(i, i + size));
   return pages.length ? pages : [[]];
 }
+
+export interface ListPage {
+  posts: Post[];
+  page: number;
+  lastPage: number;
+}
+
+/**
+ * Splits posts into pages for a `[...page].astro` route: the first page has no `page` param
+ * (served at the list's own URL), later ones use 'page/2', 'page/3' and so on.
+ */
+export function listPages(posts: Post[], size: number): { page: string | undefined; props: ListPage }[] {
+  const pages = chunk(posts, size);
+  return pages.map((pagePosts, i) => ({
+    page: i === 0 ? undefined : `page/${i + 1}`,
+    props: { posts: pagePosts, page: i + 1, lastPage: pages.length },
+  }));
+}
+
+/** Root-relative URL of page n of a list whose first page lives at `base` (with trailing slash). */
+export function listPageHref(base: string, n: number): string {
+  return n === 1 ? base : `${base}page/${n}/`;
+}

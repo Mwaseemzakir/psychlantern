@@ -4,7 +4,7 @@ description: "Procrastination is less about laziness or poor time management tha
 category: work-and-money
 tags: ["motivation", "productivity", "emotions"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-08-16
 faq:
   - question: "Is procrastination the same as laziness?"
     answer: "Not in the way people usually mean. Procrastinators typically intend to do the task and delay anyway. Research describes procrastination as a failure of self-regulation, often driven by the wish to escape unpleasant feelings about the task."

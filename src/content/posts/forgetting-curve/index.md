@@ -4,7 +4,7 @@ description: "Ebbinghaus showed that we forget fastest right after learning. Wha
 category: brain-and-behavior
 tags: ["memory", "learning"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-11-26
 faq:
   - question: "How fast do we forget what we learn?"
     answer: "Fastest right after learning, then more slowly. Exact percentages depend heavily on what you learned and how, so be wary of precise figures. Ebbinghaus measured memory for meaningless syllables, which are much easier to forget than meaningful material."

@@ -26,7 +26,7 @@ Node 24 is used (see `.nvmrc`).
    category: habits                         # relationships | habits | personality | emotions | brain-and-behavior | work-and-money
    tags: ["procrastination", "motivation"]
    author: sania-samreen                    # file name in src/content/authors/, without .json
-   pubDate: 2026-12-10
+   pubDate: 2026-12-01                      # always a past date; when adding many posts, spread them over earlier weeks
    heroImage: ./hero.jpg
    heroAlt: "Describe what the image shows"
    draft: true                              # set to false to publish

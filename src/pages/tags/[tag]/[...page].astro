@@ -1,0 +1,48 @@
+---
+// Tag lists help readers browse, but they repeat content from the category pages,
+// so they are noindex (and therefore ad-free) and left out of the sitemap.
+// /tags/{tag}/, then /tags/{tag}/page/{n}/.
+import type { GetStaticPaths } from 'astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import Pagination from '../../../components/Pagination.astro';
+import PostGrid from '../../../components/PostGrid.astro';
+import { SITE } from '../../../config';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getPosts, listPageHref, listPages, slugify, type ListPage, type Post } from '../../../lib/posts';
+
+export const getStaticPaths = (async () => {
+  const posts = await getPosts();
+  const byTag = new Map<string, { name: string; posts: Post[] }>();
+  for (const post of posts) {
+    for (const name of post.data.tags) {
+      const slug = slugify(name);
+      if (!byTag.has(slug)) byTag.set(slug, { name, posts: [] });
+      byTag.get(slug)!.posts.push(post);
+    }
+  }
+  return [...byTag].flatMap(([tag, value]) =>
+    listPages(value.posts, SITE.postsPerPage).map(({ page, props }) => ({
+      params: { tag, page },
+      props: { ...props, name: value.name },
+    })),
+  );
+}) satisfies GetStaticPaths;
+
+const { tag } = Astro.params;
+const { name, posts, page, lastPage } = Astro.props as ListPage & { name: string };
+const base = `/tags/${tag}/`;
+const suffix = page === 1 ? '' : `, Page ${page}`;
+---
+
+<BaseLayout title={`Articles tagged “${name}”${suffix}`} description={`Every article tagged “${name}”, newest first${suffix}.`} noindex>
+  <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+    <Breadcrumbs
+      items={page === 1
+        ? [{ label: 'Home', href: '/' }, { label: `#${name}` }]
+        : [{ label: 'Home', href: '/' }, { label: `#${name}`, href: base }, { label: `Page ${page}` }]}
+    />
+    <h1 class="mt-6 text-3xl font-bold tracking-tight sm:text-4xl">Tagged “{name}”</h1>
+    <div class="mt-10"><PostGrid posts={posts} headingLevel={2} /></div>
+    <Pagination current={page} last={lastPage} href={(n) => listPageHref(base, n)} />
+  </div>
+</BaseLayout>

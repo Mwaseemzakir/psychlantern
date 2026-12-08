@@ -1,43 +1,576 @@
 ---
-import { url } from '../lib/url';
-// Pagefind builds the search index after `astro build` (see the build script in package.json),
-// so search only works on a built site: `npm run build && npm run preview`.
-// Only post bodies are indexed (they carry data-pagefind-body), so drafts never show up.
+// Search runs on Pagefind in a built site (the index is made after `astro build`, see the build
+// script in package.json). Only post bodies are indexed (they carry data-pagefind-body), so drafts
+// never show up. In `npm run dev` there is no Pagefind index, so the page falls back to a simple
+// search over the titles, descriptions and tags embedded below. Results look the same either way.
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-import { SITE } from '../config';
+import { BASE, CATEGORIES, SITE, getCategory } from '../config';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { formatDate, getPosts, postUrl, readingTime } from '../lib/posts';
+import { url } from '../lib/url';
+
+const posts = await getPosts();
+
+const index = posts.map((post) => ({
+  url: postUrl(post),
+  title: post.data.title,
+  description: post.data.description,
+  category: post.data.category,
+  categoryName: getCategory(post.data.category)?.name ?? '',
+  tags: post.data.tags,
+  date: formatDate(post.data.pubDate),
+  iso: post.data.pubDate.toISOString(),
+  minutes: readingTime(post.body),
+}));
+
+const topics = CATEGORIES.map((c) => ({ ...c, count: posts.filter((p) => p.data.category === c.slug).length })).filter(
+  (c) => c.count > 0,
+);
+
+// The tags used most often, as one-click starting points.
+const tagCounts = new Map<string, number>();
+for (const post of posts) for (const tag of post.data.tags) tagCounts.set(tag, (tagCounts.get(tag) ?? 0) + 1);
+const suggestions = [...tagCounts]
+  .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+  .slice(0, 10)
+  .map(([tag]) => tag);
+
+const latest = index.slice(0, 5);
 ---
 
 <BaseLayout title="Search" description={`Search every article on ${SITE.name}.`} noindex ads={false}>
-  <Fragment slot="head">
-    <link href={url('/pagefind/pagefind-component-ui.css')} rel="stylesheet" />
-    <script is:inline type="module" src={url('/pagefind/pagefind-component-ui.js')}></script>
-  </Fragment>
-  <div class="mx-auto max-w-3xl px-4 py-10 sm:px-6">
-    <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Search' }]} />
-    <h1 class="mt-6 text-3xl font-bold tracking-tight sm:text-4xl">Search</h1>
-    <div class="search mt-8 space-y-4">
-      <pagefind-input placeholder="Search articles" autofocus></pagefind-input>
-      <pagefind-summary></pagefind-summary>
-      <pagefind-results></pagefind-results>
-      <noscript>
-        <p class="text-muted">Search needs JavaScript. You can also browse <a href={url('/blog/')}>all articles</a>.</p>
-      </noscript>
+  <section class="border-b border-border bg-surface">
+    <div class="mx-auto max-w-3xl px-4 pt-8 pb-6 sm:px-6 sm:pt-10">
+      <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Search' }]} />
+      <h1 class="mt-6 text-3xl font-bold tracking-tight sm:text-4xl">Search {SITE.name}</h1>
+      <p class="mt-2 text-muted">Find plain-language explanations across all {posts.length} articles.</p>
+
+      <form role="search" action={url('/search/')} method="get" class="mt-6" id="search-form" data-base={BASE} data-site={SITE.name}>
+        <label for="search-input" class="sr-only">Search articles</label>
+        <div class="relative">
+          <svg
+            class="pointer-events-none absolute top-1/2 left-4 h-5 w-5 -translate-y-1/2 text-muted"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-3.5-3.5"></path>
+          </svg>
+          <input
+            id="search-input"
+            name="q"
+            type="search"
+            autocomplete="off"
+            spellcheck="false"
+            enterkeyhint="search"
+            placeholder="Try “overthinking” or “attachment styles”"
+            class="search-input h-14 w-full rounded-xl border border-border bg-bg pr-24 pl-12 text-base text-fg shadow-sm placeholder:text-muted focus:border-accent focus:outline-none sm:text-lg"
+            autofocus
+          />
+          <button
+            type="button"
+            id="search-clear"
+            class="absolute top-1/2 right-3 hidden -translate-y-1/2 rounded-md px-2 py-1 text-sm font-medium text-muted hover:bg-surface hover:text-fg"
+          >
+            Clear
+          </button>
+          <kbd
+            id="search-kbd"
+            class="pointer-events-none absolute top-1/2 right-4 hidden -translate-y-1/2 rounded border border-border bg-surface px-2 py-0.5 font-sans text-xs text-muted sm:block"
+            aria-hidden="true">/</kbd
+          >
+        </div>
+      </form>
+
+      <div class="mt-4 flex flex-wrap gap-2" role="group" aria-label="Filter by topic" id="search-filters">
+        <button type="button" class="filter-chip" data-category="" data-label="All topics" aria-pressed="true">
+          All <span class="filter-count" data-count-for="">{posts.length}</span>
+        </button>
+        {
+          topics.map((t) => (
+            <button type="button" class="filter-chip" data-category={t.slug} data-label={t.name} aria-pressed="false">
+              {t.name}{' '}
+              <span class="filter-count" data-count-for={t.slug}>
+                {t.count}
+              </span>
+            </button>
+          ))
+        }
+      </div>
     </div>
+  </section>
+
+  <div class="mx-auto max-w-3xl px-4 py-8 sm:px-6">
+    <p id="search-status" class="text-sm text-muted" aria-live="polite" aria-atomic="true"></p>
+
+    <ol id="search-results" class="mt-2 divide-y divide-border" hidden></ol>
+
+    <p id="search-more-wrap" class="mt-6 text-center" hidden>
+      <button
+        type="button"
+        id="search-more"
+        class="rounded-lg border border-border bg-surface px-5 py-2.5 text-sm font-semibold text-fg hover:bg-bg"
+      >
+        Show more results
+      </button>
+    </p>
+
+    <div id="search-none" class="rounded-xl border border-border bg-surface p-6 sm:p-8" hidden>
+      <h2 class="text-xl font-semibold">No articles match <span id="search-none-query" class="text-accent"></span></h2>
+      <ul class="mt-4 list-disc space-y-1 pl-5 text-sm text-muted">
+        <li>Check the spelling, or try a shorter or more general word.</li>
+        <li>Search for the feeling or behavior itself, such as “stress” or “habits”.</li>
+        <li id="search-none-filter" hidden>
+          Search all topics instead of only <span id="search-none-category"></span>.
+          <button type="button" id="search-none-all" class="font-semibold text-accent underline hover:text-accent-strong">
+            Show all topics
+          </button>
+        </li>
+      </ul>
+      <p class="mt-5 text-sm text-muted">
+        Or <a href={url('/blog/')}>browse every article</a>, newest first.
+      </p>
+    </div>
+
+    <div id="search-start" class="space-y-12">
+      <section aria-labelledby="suggest-title">
+        <h2 id="suggest-title" class="font-sans text-sm font-semibold tracking-wide text-muted uppercase">Popular topics</h2>
+        <ul class="mt-4 flex flex-wrap gap-2">
+          {
+            suggestions.map((tag) => (
+              <li>
+                <a
+                  href={`${url('/search/')}?q=${encodeURIComponent(tag)}`}
+                  data-suggest={tag}
+                  class="inline-flex items-center gap-1.5 rounded-full border border-border bg-surface px-3.5 py-1.5 text-sm text-fg no-underline hover:border-accent hover:text-fg"
+                >
+                  <svg class="h-3.5 w-3.5 text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="m20 20-3.5-3.5" />
+                  </svg>
+                  {tag}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <section aria-labelledby="topics-title">
+        <h2 id="topics-title" class="font-sans text-sm font-semibold tracking-wide text-muted uppercase">Browse by topic</h2>
+        <ul class="mt-4 grid gap-3 sm:grid-cols-2">
+          {
+            topics.map((t) => (
+              <li>
+                <a
+                  href={url(`/${t.slug}/`)}
+                  class="group block h-full rounded-xl border border-border bg-surface p-4 no-underline hover:border-accent"
+                >
+                  <span class="flex items-baseline justify-between gap-3">
+                    <span class="font-semibold text-fg group-hover:underline">{t.name}</span>
+                    <span class="shrink-0 text-xs text-muted">
+                      {t.count} {t.count === 1 ? 'article' : 'articles'}
+                    </span>
+                  </span>
+                  <span class="mt-1 line-clamp-2 block text-sm text-muted">{t.intro}</span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <section aria-labelledby="latest-title">
+        <h2 id="latest-title" class="font-sans text-sm font-semibold tracking-wide text-muted uppercase">Latest articles</h2>
+        <ol class="mt-2 divide-y divide-border">
+          {
+            latest.map((p) => (
+              <li class="py-4">
+                <p class="text-xs font-semibold tracking-wide text-accent uppercase">{p.categoryName}</p>
+                <a href={p.url} class="mt-1 block text-lg leading-snug font-semibold text-fg no-underline hover:underline">
+                  {p.title}
+                </a>
+                <p class="mt-1 text-xs text-muted">
+                  <time datetime={p.iso}>{p.date}</time> &middot; {p.minutes} min read
+                </p>
+              </li>
+            ))
+          }
+        </ol>
+        <p class="mt-4 text-sm">
+          <a href={url('/blog/')} class="font-semibold">See all articles</a>
+        </p>
+      </section>
+    </div>
+
+    <noscript>
+      <p class="mt-8 text-muted">
+        Search needs JavaScript. You can also browse <a href={url('/blog/')}>all articles</a>.
+      </p>
+    </noscript>
   </div>
+
+  <script type="application/json" id="search-data" set:html={JSON.stringify(index).replace(/</g, '\\u003c')} />
+  <template id="search-result">
+    <li class="py-5">
+      <p class="flex flex-wrap items-center gap-x-2 text-xs text-muted">
+        <span class="font-semibold tracking-wide text-accent uppercase" data-field="category"></span>
+        <span aria-hidden="true">&middot;</span>
+        <time data-field="date"></time>
+        <span aria-hidden="true">&middot;</span>
+        <span data-field="minutes"></span>
+      </p>
+      <h2 class="mt-1.5 text-xl leading-snug font-semibold">
+        <a class="text-fg no-underline hover:underline" data-field="link"></a>
+      </h2>
+      <p class="search-excerpt mt-1.5 text-sm leading-relaxed text-muted" data-field="excerpt"></p>
+      <p class="mt-2 truncate text-xs text-muted" data-field="path"></p>
+    </li>
+  </template>
 </BaseLayout>
 
+<script>
+  interface Entry {
+    url: string;
+    title: string;
+    description: string;
+    category: string;
+    categoryName: string;
+    tags: string[];
+    date: string;
+    iso: string;
+    minutes: number;
+  }
+  interface Hit {
+    entry: Entry;
+    excerpt: string; // Safe HTML: text escaped, matches wrapped in <mark>.
+  }
+  interface PagefindApi {
+    options(o: Record<string, unknown>): Promise<void>;
+    init(): Promise<void>;
+    debouncedSearch(q: string, o?: unknown, ms?: number): Promise<{ results: { data(): Promise<PagefindData> }[] } | null>;
+  }
+  interface PagefindData {
+    url: string;
+    excerpt: string;
+  }
+
+  const PAGE_SIZE = 10;
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const form = $<HTMLFormElement>('search-form');
+  const base = form.dataset.base ?? '';
+  const siteName = form.dataset.site ?? '';
+  const searchPath = location.pathname;
+  const input = $<HTMLInputElement>('search-input');
+  const clearBtn = $<HTMLButtonElement>('search-clear');
+  const kbd = $('search-kbd');
+  const statusEl = $('search-status');
+  const list = $<HTMLOListElement>('search-results');
+  const moreWrap = $('search-more-wrap');
+  const moreBtn = $<HTMLButtonElement>('search-more');
+  const none = $('search-none');
+  const start = $('search-start');
+  const template = $<HTMLTemplateElement>('search-result');
+  const chips = [...document.querySelectorAll<HTMLButtonElement>('.filter-chip')];
+
+  const entries: Entry[] = JSON.parse($('search-data').textContent ?? '[]');
+  const byPath = new Map(entries.map((e) => [e.url, e]));
+  const totals = new Map<string, number>();
+  for (const e of entries) totals.set(e.category, (totals.get(e.category) ?? 0) + 1);
+
+  let category = '';
+  let hits: Hit[] = [];
+  let shown = 0;
+  let runId = 0;
+
+  // ---- Pagefind (built site only) -------------------------------------------------------------
+  let pagefind: PagefindApi | null | undefined;
+  async function loadPagefind(): Promise<PagefindApi | null> {
+    if (pagefind !== undefined) return pagefind;
+    try {
+      const path = `${base}/pagefind/pagefind.js`;
+      const mod = (await import(/* @vite-ignore */ path)) as PagefindApi;
+      await mod.options({ baseUrl: `${base}/`, excerptLength: 30 });
+      await mod.init();
+      pagefind = mod;
+    } catch {
+      pagefind = null; // `npm run dev`, or the index is missing: use the local fallback.
+    }
+    return pagefind;
+  }
+
+  // ---- Local fallback search ------------------------------------------------------------------
+  const escapeHtml = (s: string) =>
+    s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+  const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const tokenize = (q: string) =>
+    q
+      .toLowerCase()
+      .split(/[^\p{L}\p{N}']+/u)
+      .filter((t) => t.length > 1);
+
+  /** Escapes the text and wraps each word start that matches a search term in <mark>. */
+  function highlight(text: string, tokens: string[]): string {
+    if (!tokens.length) return escapeHtml(text);
+    const re = new RegExp(`(?<![\\p{L}\\p{N}])(?:${tokens.map(escapeRe).join('|')})`, 'giu');
+    let out = '';
+    let last = 0;
+    for (const m of text.matchAll(re)) {
+      out += escapeHtml(text.slice(last, m.index)) + `<mark>${escapeHtml(m[0])}</mark>`;
+      last = m.index + m[0].length;
+    }
+    return out + escapeHtml(text.slice(last));
+  }
+
+  function localSearch(q: string): Hit[] {
+    const tokens = tokenize(q);
+    if (!tokens.length) return [];
+    const phrase = q.trim().toLowerCase();
+    const wordsOf = (s: string) => s.toLowerCase().split(/[^\p{L}\p{N}']+/u);
+    const hasPrefix = (words: string[], t: string) => words.some((w) => w.startsWith(t));
+
+    return entries
+      .map((entry) => {
+        const title = wordsOf(entry.title);
+        const tags = wordsOf(entry.tags.join(' '));
+        const cat = wordsOf(entry.categoryName);
+        const desc = wordsOf(entry.description);
+        let score = 0;
+        for (const t of tokens) {
+          const s =
+            (hasPrefix(title, t) ? 10 : 0) + (hasPrefix(tags, t) ? 6 : 0) + (hasPrefix(cat, t) ? 4 : 0) + (hasPrefix(desc, t) ? 3 : 0);
+          if (!s) return null; // Every word has to match somewhere.
+          score += s;
+        }
+        if (entry.title.toLowerCase().includes(phrase)) score += 20;
+        return { entry, score };
+      })
+      .filter((r): r is { entry: Entry; score: number } => r !== null)
+      .sort((a, b) => b.score - a.score || b.entry.iso.localeCompare(a.entry.iso))
+      .map(({ entry }) => ({ entry, excerpt: highlight(entry.description, tokens) }));
+  }
+
+  async function search(q: string): Promise<Hit[]> {
+    const pf = await loadPagefind();
+    if (!pf) return localSearch(q);
+    const res = await pf.debouncedSearch(q, {}, 120);
+    if (!res) return []; // Superseded by a newer query.
+    const data = await Promise.all(res.results.slice(0, 50).map((r) => r.data()));
+    return data.flatMap((d) => {
+      const entry = byPath.get(new URL(d.url, location.origin).pathname);
+      return entry ? [{ entry, excerpt: d.excerpt }] : [];
+    });
+  }
+
+  // ---- Rendering --------------------------------------------------------------------------------
+  function renderItem(hit: Hit): DocumentFragment {
+    const node = template.content.cloneNode(true) as DocumentFragment;
+    const field = (name: string) => node.querySelector<HTMLElement>(`[data-field="${name}"]`)!;
+    const { entry } = hit;
+    field('category').textContent = entry.categoryName;
+    const time = field('date') as HTMLTimeElement;
+    time.dateTime = entry.iso;
+    time.textContent = entry.date;
+    field('minutes').textContent = `${entry.minutes} min read`;
+    const link = field('link') as HTMLAnchorElement;
+    link.href = entry.url;
+    link.textContent = entry.title;
+    field('excerpt').innerHTML = hit.excerpt;
+    field('path').textContent = [location.host, ...entry.url.split('/').filter(Boolean)].join(' › ');
+    return node;
+  }
+
+  function filtered(): Hit[] {
+    return category ? hits.filter((h) => h.entry.category === category) : hits;
+  }
+
+  function updateCounts(q: string) {
+    for (const el of document.querySelectorAll<HTMLElement>('[data-count-for]')) {
+      const slug = el.dataset.countFor!;
+      el.textContent = String(
+        q ? hits.filter((h) => !slug || h.entry.category === slug).length : slug ? (totals.get(slug) ?? 0) : entries.length,
+      );
+    }
+    for (const chip of chips) chip.setAttribute('aria-pressed', String(chip.dataset.category === category));
+  }
+
+  function showMore() {
+    const items = filtered();
+    const next = items.slice(shown, shown + PAGE_SIZE);
+    const frag = document.createDocumentFragment();
+    next.forEach((h) => frag.append(renderItem(h)));
+    list.append(frag);
+    shown += next.length;
+    moreWrap.hidden = shown >= items.length;
+  }
+
+  function render(q: string) {
+    const items = filtered();
+    const label = chips.find((c) => c.dataset.category === category)?.dataset.label ?? '';
+    updateCounts(q);
+    list.replaceChildren();
+    shown = 0;
+
+    start.hidden = Boolean(q);
+    none.hidden = !q || items.length > 0;
+    list.hidden = !q || items.length === 0;
+    moreWrap.hidden = true;
+
+    if (!q) {
+      statusEl.textContent = '';
+      return;
+    }
+    if (!items.length) {
+      statusEl.textContent = '';
+      $('search-none-query').textContent = `“${q}”`;
+      $('search-none-filter').hidden = !category;
+      $('search-none-category').textContent = label;
+      return;
+    }
+    const n = items.length;
+    statusEl.textContent = `${n} ${n === 1 ? 'result' : 'results'} for “${q}”${category ? ` in ${label}` : ''}`;
+    showMore();
+  }
+
+  // ---- State and URL ------------------------------------------------------------------------------
+  function syncUrl(q: string, replace: boolean) {
+    const params = new URLSearchParams();
+    if (q) params.set('q', q);
+    if (category) params.set('topic', category);
+    const query = params.toString();
+    const next = `${searchPath}${query ? `?${query}` : ''}`;
+    if (next === `${location.pathname}${location.search}`) return;
+    history[replace ? 'replaceState' : 'pushState'](null, '', next);
+  }
+
+  async function run(opts: { push?: boolean } = {}) {
+    const q = input.value.trim();
+    clearBtn.classList.toggle('hidden', !input.value);
+    kbd.classList.toggle('sm:block', !input.value);
+    document.title = q ? `${q}: search results | ${siteName}` : `Search | ${siteName}`;
+    syncUrl(q, !opts.push);
+
+    const id = ++runId;
+    if (!q) {
+      hits = [];
+      render('');
+      return;
+    }
+    if (pagefind === undefined) statusEl.textContent = 'Searching…';
+    const result = await search(q);
+    if (id !== runId) return; // A newer search finished first.
+    hits = result;
+    render(q);
+  }
+
+  function readUrl() {
+    const params = new URLSearchParams(location.search);
+    input.value = params.get('q') ?? '';
+    const topic = params.get('topic') ?? '';
+    category = chips.some((c) => c.dataset.category === topic) ? topic : '';
+  }
+
+  input.addEventListener('input', () => run());
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    run({ push: true });
+    input.blur(); // Closes the keyboard on phones so the results are visible.
+  });
+  input.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && input.value) {
+      e.preventDefault();
+      input.value = '';
+      run();
+    }
+  });
+  clearBtn.addEventListener('click', () => {
+    input.value = '';
+    run();
+    input.focus();
+  });
+  moreBtn.addEventListener('click', () => {
+    const first = shown;
+    showMore();
+    list.children[first]?.querySelector('a')?.focus();
+  });
+  for (const chip of chips) {
+    chip.addEventListener('click', () => {
+      category = chip.dataset.category ?? '';
+      syncUrl(input.value.trim(), false);
+      render(input.value.trim());
+    });
+  }
+  $('search-none-all').addEventListener('click', () => {
+    category = '';
+    syncUrl(input.value.trim(), false);
+    render(input.value.trim());
+  });
+  for (const a of document.querySelectorAll<HTMLAnchorElement>('[data-suggest]')) {
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      input.value = a.dataset.suggest ?? '';
+      run({ push: true });
+      input.focus();
+    });
+  }
+  // "/" focuses the search box, like most sites with search.
+  document.addEventListener('keydown', (e) => {
+    const target = e.target as HTMLElement;
+    if (e.key !== '/' || target.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName)) return;
+    e.preventDefault();
+    input.focus();
+    input.select();
+  });
+  window.addEventListener('popstate', () => {
+    readUrl();
+    run();
+  });
+
+  readUrl();
+  if (input.value || category) run();
+  void loadPagefind(); // Warm up the index while the reader types.
+</script>
+
 <style is:global>
-  .search {
-    --pf-font: inherit;
-    --pf-text: var(--fg);
-    --pf-text-secondary: var(--muted);
-    --pf-text-muted: var(--muted);
-    --pf-background: var(--surface);
-    --pf-border: var(--border);
-    --pf-border-focus: var(--accent);
-    --pf-outline-focus: var(--accent);
-    --pf-hover: var(--bg);
-    --pf-mark: var(--accent-soft);
+  .search-input::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+  }
+  .filter-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    border: 1px solid var(--border);
+    border-radius: 9999px;
+    background: var(--surface);
+    padding: 0.35rem 0.85rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--muted);
+    cursor: pointer;
+  }
+  .filter-chip:hover {
+    color: var(--fg);
+    border-color: var(--muted);
+  }
+  .filter-chip[aria-pressed='true'] {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--fg);
+  }
+  .filter-count {
+    font-size: 0.75rem;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .search-excerpt mark,
+  #search-results mark {
+    background: var(--accent-soft);
+    color: var(--fg);
+    border-radius: 2px;
+    padding: 0 0.1em;
   }
 </style>

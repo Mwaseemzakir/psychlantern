@@ -4,7 +4,7 @@ description: "The five levels of Maslow's hierarchy of needs, explained. Plus wh
 category: work-and-money
 tags: ["motivation", "well-being"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-11-17
 faq:
   - question: "What are the 5 levels of Maslow's hierarchy of needs?"
     answer: "Physiological needs, safety needs, love and belonging, esteem, and self-actualization. Maslow described these in his 1943 paper 'A Theory of Human Motivation'."

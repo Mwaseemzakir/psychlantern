@@ -4,7 +4,7 @@ description: "Willpower rarely breaks a habit, because habits are triggered by c
 category: habits
 tags: ["habits", "behavior change", "self-control"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-09-29
 featured: true
 faq:
   - question: "How long does it take to break a bad habit?"

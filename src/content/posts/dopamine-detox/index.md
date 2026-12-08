@@ -4,7 +4,7 @@ description: "You cannot fast from dopamine, and a dopamine detox does not lower
 category: habits
 tags: ["habits", "dopamine", "technology"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-11-20
 faq:
   - question: "Does a dopamine detox reset your brain?"
     answer: "Not in the way the trend suggests. Dopamine does not fall when you avoid stimulating activities, so there is nothing to reset. Taking a break from compulsive habits can still help, for reasons that have nothing to do with lowering dopamine."

@@ -4,7 +4,7 @@ description: "Criticism, contempt, defensiveness and stonewalling: what Gottman'
 category: relationships
 tags: ["relationships", "conflict", "communication"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-11-04
 faq:
   - question: "Which of the four horsemen is the worst?"
     answer: "The Gottman Institute calls contempt the single greatest predictor of divorce, because it comes from a position of moral superiority and leaves the other person feeling despised."

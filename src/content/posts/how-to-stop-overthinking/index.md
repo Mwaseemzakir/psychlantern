@@ -4,7 +4,7 @@ description: "Overthinking is repetitive thought that circles instead of solving
 category: emotions
 tags: ["overthinking", "anxiety", "emotions"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-08-24
 faq:
   - question: "Is overthinking a mental illness?"
     answer: "No. Overthinking is a common habit of thought, not a diagnosis. But persistent rumination is linked with depression and anxiety, so if it comes with low mood or constant worry that interferes with daily life, it is worth talking to a professional."

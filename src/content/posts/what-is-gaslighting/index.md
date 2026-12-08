@@ -4,7 +4,7 @@ description: "Gaslighting is manipulation that makes you doubt your own memory. 
 category: relationships
 tags: ["manipulation", "emotional abuse"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-09-15
 featured: true
 faq:
   - question: "Can someone gaslight you without knowing it?"

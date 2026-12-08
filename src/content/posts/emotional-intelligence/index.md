@@ -4,7 +4,7 @@ description: "Emotional intelligence is the ability to understand and manage emo
 category: emotions
 tags: ["emotional intelligence", "emotions", "self-awareness"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-11-08
 faq:
   - question: "Is emotional intelligence more important than IQ?"
     answer: "That is a popular claim, but the research is more modest. Emotional intelligence is linked to some social and work outcomes, but a large meta-analysis found its link to job performance is inconsistent and depends on the type of job. It is better seen as one useful set of skills, not a replacement for other abilities."

@@ -4,7 +4,7 @@ description: "Stress is a response to a pressure you can name and eases when it 
 category: emotions
 tags: ["stress", "anxiety", "emotions"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-09-21
 featured: true
 sources:
   - title: "National Institute of Mental Health. I'm So Stressed Out! Fact Sheet. NIH Publication No. 20-MH-8125."

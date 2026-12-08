@@ -4,7 +4,7 @@ description: "What each of the Big Five personality traits means, from openness 
 category: personality
 tags: ["personality traits", "self-awareness"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-08-12
 faq:
   - question: "Is the Big Five more accurate than the Myers-Briggs (MBTI)?"
     answer: "They measure overlapping things in different ways. A 1989 study found the MBTI's four scales do relate to four of the Big Five traits, but found no support for the idea that people fall into distinct types. The Big Five treats each trait as a scale, which matches how scores are actually spread out."

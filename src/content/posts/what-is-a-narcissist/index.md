@@ -4,7 +4,7 @@ description: "Narcissism is a trait everyone has to some degree. Narcissistic pe
 category: personality
 tags: ["narcissism", "personality traits"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-10-07
 faq:
   - question: "What are the two types of narcissism?"
     answer: "Researchers distinguish grandiose narcissism (openly immodest, entitled and dominant) from vulnerable narcissism (self-centered but also distrustful, anxious and introverted). Both involve self-focus, but they look very different from the outside."

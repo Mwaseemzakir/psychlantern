@@ -4,7 +4,7 @@ description: "The idea that willpower runs out like fuel was hugely influential,
 category: habits
 tags: ["self-control", "motivation", "habits"]
 author: sania-samreen
-pubDate: 2026-12-08
+pubDate: 2026-10-21
 faq:
   - question: "Does willpower run out?"
     answer: "The strong version of that idea has not held up. Two large preregistered replications, involving thousands of participants across dozens of labs, found the 'ego depletion' effect was close to zero. You can certainly feel tired after hard mental work, but the evidence for a fixed willpower tank is weak."

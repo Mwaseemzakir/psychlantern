@@ -19,7 +19,7 @@ You are building a fast, content-first psychology blog with Astro. The site will
 - Tailwind CSS via `npx astro add tailwind`, plus the Tailwind typography plugin for article bodies
 - Integrations: `npx astro add mdx sitemap`, plus `@astrojs/rss`
 - Images: Astro's built-in `<Image />` and `<Picture />` (WebP or AVIF, explicit width and height)
-- Fonts: system sans-serif stack only. No Google Fonts or other external font requests.
+- Fonts: Inter (body and UI) and Fraunces (headings) through Astro's Fonts API, self-hosted at build time. No runtime requests to Google Fonts or any other font host.
 - Client-side JavaScript: none, except the AdSense script and a small search island (Phase 7)
 - Package manager: npm
 

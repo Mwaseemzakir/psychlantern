@@ -1,5 +1,5 @@
 // @ts-check
-import { defineConfig } from 'astro/config';
+import { defineConfig, fontProviders } from 'astro/config';
 import { satteri } from '@astrojs/markdown-satteri';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
@@ -22,6 +22,29 @@ export default defineConfig({
     sitemap({
       filter: (page) => !EXCLUDE_FROM_SITEMAP.some((pattern) => pattern.test(page)),
     }),
+  ],
+  // Fonts are downloaded at build time and served from this site, so visitors make no
+  // requests to Google or any other font host. Astro also generates metric-matched
+  // fallback faces, which keeps layout shift low while the files load.
+  fonts: [
+    {
+      provider: fontProviders.fontsource(),
+      name: 'Inter',
+      cssVariable: '--font-inter',
+      weights: ['100 900'],
+      styles: ['normal', 'italic'],
+      subsets: ['latin'],
+      fallbacks: ['sans-serif'],
+    },
+    {
+      provider: fontProviders.fontsource(),
+      name: 'Fraunces',
+      cssVariable: '--font-fraunces',
+      weights: ['100 900'],
+      styles: ['normal'],
+      subsets: ['latin'],
+      fallbacks: ['serif'],
+    },
   ],
   markdown: {
     // Sätteri is Astro 7's default Markdown processor. .mdx files inherit these plugins.

@@ -98,6 +98,6 @@ So the effect is real and has been repeated many times, but its size depends on 
 - Unanimity is powerful. The pressure came mainly from everyone agreeing. A group of three agreeing had almost as much pull as a group of 15.
 - One dissenting voice helps others speak up. If you disagree in a meeting, saying so may make it easier for someone else who has the same doubt.
 - People underestimate their own conformity. Participants who yielded did not realize how often they had. Most people would say they would not go along, and Asch's data suggest they cannot be sure.
-- Independence is common too. A quarter of participants never yielded, and most answers were correct. Going along is a pressure, not an inevitability.
+- Independence is common too. A quarter of participants never yielded, and most answers were correct. Going along is a pressure that many people resist.
 
 Asch's work is often taught next to [the Milgram experiment](post:milgram-experiment), which looked at obedience to an authority figure rather than agreement with peers, and to research on [the bystander effect](post:bystander-effect), which looks at how the presence of others affects whether people help.

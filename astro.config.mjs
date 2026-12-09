@@ -9,6 +9,7 @@ import { join } from 'node:path';
 import { BASE, SITE } from './src/config.ts';
 import { postLinks } from './src/plugins/post-links.ts';
 import { adSlots } from './src/plugins/ad-slots.ts';
+import { tableScroll } from './src/plugins/table-scroll.ts';
 
 // Pages kept out of the sitemap: paginated lists after page 1, tag lists, search and 404.
 const EXCLUDE_FROM_SITEMAP = [/\/blog\/\d+\/$/, /\/page\/\d+\/$/, /\/tags\//, /\/search\/$/, /\/404\/?$/];
@@ -73,7 +74,7 @@ export default defineConfig({
     // Sätteri is Astro 7's default Markdown processor. .mdx files inherit these plugins.
     processor: satteri({
       mdastPlugins: [postLinks],
-      hastPlugins: [adSlots],
+      hastPlugins: [adSlots, tableScroll],
     }),
   },
   vite: {

@@ -51,6 +51,8 @@
 }
 
 @theme {
+  /* Small phones end here: below 420px the header shows icons instead of the Search and Topics labels. */
+  --breakpoint-xs: 26.25rem;
   /* Font files and fallbacks come from the `fonts` setting in astro.config.mjs. */
   --font-sans: var(--font-inter), 'Apple Color Emoji', 'Segoe UI Emoji';
   --font-heading: var(--font-fraunces);
@@ -115,9 +117,18 @@
   font-size: 1.125rem;
   line-height: 1.7;
   max-width: 70ch;
+  /* Long URLs and email addresses break instead of overflowing a narrow screen. Ordinary words are
+     never split, and (unlike `anywhere`) this leaves table column sizing alone. */
+  overflow-wrap: break-word;
 }
 .article-body :where(h2, h3) {
   scroll-margin-top: 1.5rem;
+}
+/* Every Markdown table sits in this box (src/plugins/table-scroll.ts). On a phone, a table whose
+   longest words do not fit scrolls sideways here instead of making the whole page scroll. */
+.table-scroll {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
 }
 
 /* Theme switcher (ThemeSwitcher.astro). It needs JavaScript, so it stays hidden until the inline

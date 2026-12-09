@@ -1,15 +1,18 @@
 ---
-import { absoluteUrl, url } from '../lib/url';
+import { absoluteUrl } from '../lib/url';
 import type { MarkdownHeading } from 'astro';
 import { getImage, Picture } from 'astro:assets';
 import AdSlot from '../components/AdSlot.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Disclaimer from '../components/Disclaimer.astro';
+import PostFaq from '../components/PostFaq.astro';
 import PostMeta from '../components/PostMeta.astro';
+import PostSources from '../components/PostSources.astro';
+import PostTags from '../components/PostTags.astro';
 import RelatedPosts from '../components/RelatedPosts.astro';
 import TableOfContents from '../components/TableOfContents.astro';
 import { ADSENSE, getCategory, SITE } from '../config';
-import { postUrl, readingTime, slugify, wordCount, type Post } from '../lib/posts';
+import { postUrl, readingTime, wordCount, type Post } from '../lib/posts';
 import BaseLayout from './BaseLayout.astro';
 
 export interface Props {
@@ -120,53 +123,13 @@ if (faq?.length) {
     </div>
 
     {/* 6. FAQ */}
-    {
-      faq?.length ? (
-        <section aria-labelledby="faq-title" class="article-body prose mt-12">
-          <h2 id="faq-title">Frequently asked questions</h2>
-          {faq.map((item) => (
-            <>
-              <h3>{item.question}</h3>
-              <p>{item.answer}</p>
-            </>
-          ))}
-        </section>
-      ) : null
-    }
+    {faq?.length ? <PostFaq items={faq} /> : null}
 
     {/* 7. Sources */}
-    {
-      sources?.length ? (
-        <section aria-labelledby="sources-title" class="mt-12" data-pagefind-ignore>
-          <h2 id="sources-title" class="text-xl font-bold">
-            Sources
-          </h2>
-          <ol class="mt-4 list-decimal space-y-2 pl-5 text-sm text-muted">
-            {sources.map((s) => (
-              <li>
-                <a href={s.url} rel="noopener">
-                  {s.title}
-                </a>
-              </li>
-            ))}
-          </ol>
-        </section>
-      ) : null
-    }
+    {sources?.length ? <PostSources sources={sources} /> : null}
 
-    {
-      tags.length > 0 && (
-        <ul class="mt-8 flex flex-wrap gap-2" aria-label="Tags" data-pagefind-ignore>
-          {tags.map((tag) => (
-            <li>
-              <a href={url(`/tags/${slugify(tag)}/`)} class="block rounded-full border border-border px-3 py-1 text-sm text-muted no-underline hover:text-fg">
-                #{tag}
-              </a>
-            </li>
-          ))}
-        </ul>
-      )
-    }
+    {/* Topics (tags) */}
+    <PostTags tags={tags} />
 
     {/* 8. Disclaimer */}
     <Disclaimer />

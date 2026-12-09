@@ -101,6 +101,11 @@
   scroll-margin-top: 1.5rem;
 }
 
+/* FAQ accordion (PostFaq.astro): `list-none` hides the marker everywhere except Safari. */
+.faq-summary::-webkit-details-marker {
+  display: none;
+}
+
 /* Ad units. Each reserves its height up front so the page does not shift when the ad loads.
    Unfilled units collapse instead of leaving a blank gap. */
 .ad-slot {

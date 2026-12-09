@@ -2,10 +2,25 @@
 import { url } from '../lib/url';
 ---
 
-<aside class="mt-10 rounded-xl border border-border bg-accent-soft/40 p-5 text-sm text-muted" data-pagefind-ignore>
-  <p>
-    <strong class="text-fg">Educational content, not medical advice.</strong> This article explains everyday psychology
-    in general terms. It is not a diagnosis or a substitute for help from a qualified professional. If you are struggling,
-    please reach out to a doctor or therapist, or see our <a href={url('/disclaimer/#crisis')}>crisis resources</a>.
-  </p>
+{/* The crisis link stays an inline text link: the closing ad unit follows this box, and a
+    button-like element here could sit too close to it (AdSense placement policy). */}
+<aside aria-label="Medical disclaimer" class="mt-12 flex gap-4 rounded-xl border border-border bg-accent-soft/40 p-5" data-pagefind-ignore>
+  <span aria-hidden="true" class="flex size-9 shrink-0 items-center justify-center rounded-full bg-accent-soft text-accent-strong">
+    <svg viewBox="0 0 20 20" fill="currentColor" class="size-5">
+      <path
+        fill-rule="evenodd"
+        d="M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0Zm-7-4a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM9 9a.75.75 0 0 0 0 1.5h.25v2.75a.75.75 0 0 0 1.5 0V9.75A.75.75 0 0 0 10 9H9Z"
+        clip-rule="evenodd"></path>
+    </svg>
+  </span>
+  <div class="min-w-0 text-sm leading-6">
+    <p class="font-semibold text-fg">Educational content, not medical advice</p>
+    <p class="mt-1 text-muted">
+      This article explains everyday psychology in general terms. It is not a diagnosis or a substitute for help from a
+      qualified professional. If you are struggling, please reach out to a doctor or therapist.
+    </p>
+    <p class="mt-2 text-muted">
+      In crisis or worried about your safety? See our <a href={url('/disclaimer/#crisis')} class="font-semibold">crisis resources</a>.
+    </p>
+  </div>
 </aside>

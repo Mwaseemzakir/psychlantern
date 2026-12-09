@@ -1,0 +1,71 @@
+---
+import { url } from '../lib/url';
+
+export interface Props {
+  sources: { title: string; url: string }[];
+}
+const { sources } = Astro.props;
+
+/** Short, recognisable name for where a source link goes. */
+function linkLabel(href: string): string {
+  const { hostname, pathname } = new URL(href);
+  const host = hostname.replace(/^www\./, '');
+  if (host === 'doi.org' || host === 'dx.doi.org') return `DOI ${decodeURIComponent(pathname.slice(1))}`;
+  if (host === 'pubmed.ncbi.nlm.nih.gov') return 'PubMed';
+  if (host === 'pmc.ncbi.nlm.nih.gov') return 'PubMed Central';
+  if (host === 'dictionary.apa.org') return 'APA Dictionary of Psychology';
+  return host;
+}
+
+/** Splits "Authors (Year). Rest" so the authors and year can be emphasised. Other titles stay whole. */
+function splitCitation(title: string): { lead?: string; rest: string } {
+  const match = title.match(/^(.+?\(\d{4}[a-z]?\))\.\s+(.+)$/);
+  return match ? { lead: match[1], rest: match[2] } : { rest: title };
+}
+---
+
+<section aria-labelledby="sources-title" class="mt-12" data-pagefind-ignore>
+  <h2 id="sources-title" class="text-2xl font-bold">Sources</h2>
+  <p class="mt-2 text-sm text-muted">
+    The research and references behind this article. Learn how we choose and check sources in our <a
+      href={url('/editorial-policy/')}>editorial policy</a
+    >.
+  </p>
+  <ol role="list" class="mt-5 space-y-4">
+    {
+      sources.map((source, i) => {
+        const { lead, rest } = splitCitation(source.title);
+        const n = i + 1;
+        return (
+          <li id={`source-${n}`} class="flex gap-3">
+            <span
+              aria-hidden="true"
+              class="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-accent-soft text-xs font-semibold text-accent-strong"
+            >
+              {n}
+            </span>
+            <div class="min-w-0 text-sm leading-6">
+              <p id={`source-${n}-title`}>
+                {lead && <span class="font-semibold">{lead}.</span>} {rest}
+              </p>
+              <a
+                href={source.url}
+                target="_blank"
+                rel="noopener"
+                aria-describedby={`source-${n}-title`}
+                class="mt-0.5 inline-flex max-w-full items-center gap-1 text-xs break-all no-underline hover:underline"
+              >
+                {linkLabel(source.url)}
+                <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" class="size-3.5 shrink-0">
+                  <path d="M11 3a1 1 0 1 0 0 2h2.59l-6.3 6.29a1 1 0 1 0 1.42 1.42L15 6.41V9a1 1 0 1 0 2 0V4a1 1 0 0 0-1-1h-5Z" />
+                  <path d="M5 5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-3a1 1 0 1 0-2 0v3H5V7h3a1 1 0 0 0 0-2H5Z" />
+                </svg>
+                <span class="sr-only">(opens in a new tab)</span>
+              </a>
+            </div>
+          </li>
+        );
+      })
+    }
+  </ol>
+</section>

@@ -1,0 +1,31 @@
+---
+import { slugify } from '../lib/posts';
+import { url } from '../lib/url';
+
+export interface Props {
+  tags: string[];
+}
+const { tags } = Astro.props;
+---
+
+{
+  tags.length > 0 && (
+    <nav aria-labelledby="tags-title" class="mt-10 flex flex-wrap items-center gap-x-3 gap-y-2" data-pagefind-ignore>
+      <h2 id="tags-title" class="font-sans text-sm font-semibold tracking-wide uppercase">
+        Topics
+      </h2>
+      <ul class="flex flex-wrap gap-2">
+        {tags.map((tag) => (
+          <li>
+            <a
+              href={url(`/tags/${slugify(tag)}/`)}
+              class="block rounded-full border border-border bg-surface px-3 py-1 text-sm text-fg no-underline transition-colors hover:border-accent hover:bg-accent-soft hover:text-accent-strong"
+            >
+              {tag}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )
+}

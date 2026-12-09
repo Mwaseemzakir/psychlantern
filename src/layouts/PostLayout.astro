@@ -12,7 +12,7 @@ import PostTags from '../components/PostTags.astro';
 import RelatedPosts from '../components/RelatedPosts.astro';
 import TableOfContents from '../components/TableOfContents.astro';
 import { ADSENSE, getCategory, SITE } from '../config';
-import { postUrl, readingTime, wordCount, type Post } from '../lib/posts';
+import { postUrl, readingTime, type Post } from '../lib/posts';
 import BaseLayout from './BaseLayout.astro';
 
 export interface Props {
@@ -27,7 +27,6 @@ const { post, headings, related, newer, older } = Astro.props;
 const { title, description, category, tags, pubDate, updatedDate, heroImage, heroAlt, faq, sources } = post.data;
 const categoryInfo = getCategory(category)!;
 const pageUrl = new URL(postUrl(post), SITE.url).href;
-const showToc = wordCount(post.body) > 1200;
 
 const abs = absoluteUrl;
 const imageUrl = heroImage
@@ -114,8 +113,8 @@ if (faq?.length) {
       )
     }
 
-    {/* 4. Table of contents, long posts only */}
-    {showToc && <TableOfContents headings={headings} />}
+    {/* 4. Table of contents (collapsed; skipped on posts with few sections) */}
+    <TableOfContents headings={headings} faq={Boolean(faq?.length)} sources={Boolean(sources?.length)} />
 
     {/* 5. Article body. In-article ads are inserted by src/plugins/ad-slots.ts */}
     <div class="article-body prose mt-8">

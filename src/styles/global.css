@@ -121,7 +121,9 @@
      never split, and (unlike `anywhere`) this leaves table column sizing alone. */
   overflow-wrap: break-word;
 }
-.article-body :where(h2, h3) {
+.article-body :where(h2, h3),
+#faq-title,
+#sources-title {
   scroll-margin-top: 1.5rem;
 }
 /* Every Markdown table sits in this box (src/plugins/table-scroll.ts). On a phone, a table whose
@@ -147,8 +149,9 @@
   display: block;
 }
 
-/* FAQ accordion (PostFaq.astro): `list-none` hides the marker everywhere except Safari. */
-.faq-summary::-webkit-details-marker {
+/* FAQ accordion (PostFaq.astro) and table of contents: `list-none` hides the marker everywhere except Safari. */
+.faq-summary::-webkit-details-marker,
+.toc-summary::-webkit-details-marker {
   display: none;
 }
 

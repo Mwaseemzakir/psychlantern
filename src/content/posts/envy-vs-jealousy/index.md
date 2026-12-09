@@ -51,7 +51,7 @@ In everyday English, the two words get mixed up all the time. "I'm so jealous of
 
 In 1993, psychologists Gerrod Parrott and Richard Smith ran two studies to test whether envy and jealousy really are different experiences. In one, people described a time they had felt envy or jealousy. In the other, people read stories in which the situations that cause each emotion were varied separately.
 
-They defined envy as what happens when a person lacks another's superior quality, achievement or possession and either wants it or wishes the other person did not have it. The two emotions turned out to feel different. They also found an interesting overlap: **jealousy is very often mixed with envy of the rival**, but envy does not usually bring jealousy with it. If you fear losing your partner to someone, you may also envy that person's confidence or looks.
+They defined envy as what happens when a person lacks another's superior quality, achievement or possession and either wants it or wishes the other person did not have it. The two emotions turned out to feel different. They also found an interesting overlap: jealousy is very often mixed with envy of the rival, but envy does not usually bring jealousy with it. If you fear losing your partner to someone, you may also envy that person's confidence or looks.
 
 ## Two kinds of envy
 
@@ -59,16 +59,16 @@ Envy has a poor reputation. It is one of the seven deadly sins, after all. But r
 
 In a 2009 study, Niels van de Ven, Marcel Zeelenberg and Rik Pieters of Tilburg University found that people's experiences of envy split into two types:
 
-- **Benign envy** makes you want to **move yourself up**. You want what the other person has, and it motivates you to work for it.
-- **Malicious envy** makes you want to **pull the other person down**. You resent them and may wish they would fail.
+- Benign envy makes you want to move yourself up. You want what the other person has, and it motivates you to work for it.
+- Malicious envy makes you want to pull the other person down. You resent them and may wish they would fail.
 
-What decides which kind you feel? A 2012 study by the same team found that malicious envy was stronger when people felt the other person's advantage was **undeserved**. Benign envy was strongest when the advantage seemed **deserved** and the situation felt **within their control**.
+What decides which kind you feel? A 2012 study by the same team found that malicious envy was stronger when people felt the other person's advantage was undeserved. Benign envy was strongest when the advantage seemed deserved and the situation felt within their control.
 
 ### Envy can beat admiration
 
-In 2011, the same researchers compared benign envy with admiration, which most people would consider the "nicer" feeling. In their experiments, people who felt benign envy were more motivated to study and **performed better on a test of problem-solving** than people who felt admiration or malicious envy.
+In 2011, the same researchers compared benign envy with admiration, which most people would consider the "nicer" feeling. In their experiments, people who felt benign envy were more motivated to study and performed better on a test of problem-solving than people who felt admiration or malicious envy.
 
-There was a catch. Envy only boosted performance when people believed they **could** improve. When improving seemed out of reach, comparing upward led to admiration instead, with no extra effort.
+There was a catch. Envy only boosted performance when people believed they could improve. When improving seemed out of reach, comparing upward led to admiration instead, with no extra effort.
 
 ## What jealousy is telling you
 

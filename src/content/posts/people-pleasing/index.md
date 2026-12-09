@@ -22,7 +22,7 @@ sources:
   - title: "Walker. The 4Fs: A Trauma Typology in Complex PTSD."
     url: "http://www.pete-walker.com/fourFs_TraumaTypologyComplexPTSD.htm"
 ---
-People-pleasing is **a habit of putting other people's wishes ahead of your own needs, usually to be liked, to win approval or to avoid conflict**. It can look like kindness from the outside. From the inside, it often feels like anxiety: saying yes when you mean no, apologizing for things that are not your fault, and feeling responsible for everyone's mood.
+People-pleasing is a habit of putting other people's wishes ahead of your own needs, usually to be liked, to win approval or to avoid conflict. It can look like kindness from the outside. From the inside, it often feels like anxiety: saying yes when you mean no, apologizing for things that are not your fault, and feeling responsible for everyone's mood.
 
 There is nothing wrong with caring about others. The problem starts when pleasing is no longer a choice but something you feel you *must* do, even at real cost to yourself.
 
@@ -55,7 +55,7 @@ People-pleasing is not a diagnosis, and there is no single cause. A few explanat
 
 ### Fear of rejection or failure
 
-Psychology Today describes people-pleasing as driven by **fear of rejection, insecurity and a strong need to be liked**. A people-pleaser may believe that if they stop pleasing, others will abandon them, or that disappointing someone will lead to punishment.
+Psychology Today describes people-pleasing as driven by fear of rejection, insecurity and a strong need to be liked. A people-pleaser may believe that if they stop pleasing, others will abandon them, or that disappointing someone will lead to punishment.
 
 ### Early relationships
 
@@ -63,16 +63,16 @@ The same source suggests these fears may be rooted in early relationships, for e
 
 ### Staying safe around threat
 
-For some people, pleasing started as protection. Psychotherapist Pete Walker described a **fawn response** in people with complex trauma: staying safe by appeasing others and giving up one's own needs. In his model, fawning is linked with codependency. Our article on [fight, flight, freeze and fawn](post:fight-flight-freeze-fawn) explains how this idea fits alongside the better-studied stress responses, and why fawn is a clinical concept rather than a research finding.
+For some people, pleasing started as protection. Psychotherapist Pete Walker described a fawn response in people with complex trauma: staying safe by appeasing others and giving up one's own needs. In his model, fawning is linked with codependency. Our article on [fight, flight, freeze and fawn](post:fight-flight-freeze-fawn) explains how this idea fits alongside the better-studied stress responses, and why fawn is a clinical concept rather than a research finding.
 
 ## What research says: caring vs over-caring
 
-People-pleasing as a label has not been studied much, but a closely related idea has. In 1998, psychologists Vicki Helgeson and Heidi Fritz described **unmitigated communion**: a focus on and involvement with others **to the exclusion of the self**.
+People-pleasing as a label has not been studied much, but a closely related idea has. In 1998, psychologists Vicki Helgeson and Heidi Fritz described unmitigated communion: a focus on and involvement with others to the exclusion of the self.
 
 Their key distinction is useful for anyone who worries that being caring is the problem:
 
-- **Communion**, a healthy focus on others and relationships, was **not** linked to psychological distress.
-- **Unmitigated communion**, caring for others while neglecting yourself, **was** linked to distress, including symptoms of depression.
+- Communion, a healthy focus on others and relationships, was not linked to psychological distress.
+- Unmitigated communion, caring for others while neglecting yourself, was linked to distress, including symptoms of depression.
 
 In other words, the issue is not kindness. It is kindness that leaves no room for your own needs.
 

@@ -32,7 +32,7 @@ The study that made cognitive dissonance famous was published in 1959 by Festing
 
 Male students were given deliberately boring tasks. First they spent half an hour putting 12 spools onto a tray, emptying it, and filling it again. Then they turned 48 square pegs on a board a quarter turn at a time, over and over.
 
-Afterward, students in two of the groups were asked to do a favor: tell the next student, who was waiting outside, that the tasks had been interesting, enjoyable and lots of fun. Some were paid **$1** to say this. Others were paid **$20**, a much larger sum. A control group was not asked to say anything.
+Afterward, students in two of the groups were asked to do a favor: tell the next student, who was waiting outside, that the tasks had been interesting, enjoyable and lots of fun. Some were paid $1 to say this. Others were paid $20, a much larger sum. A control group was not asked to say anything.
 
 Later, everyone rated how enjoyable the tasks had really been, on a scale from -5 to +5:
 
@@ -42,7 +42,7 @@ Later, everyone rated how enjoyable the tasks had really been, on a scale from -
 | Paid $1 to say it was fun | **+1.35** |
 | Paid $20 to say it was fun | -0.05 |
 
-The students paid **$1** ended up rating the boring tasks as more enjoyable than either other group.
+The students paid $1 ended up rating the boring tasks as more enjoyable than either other group.
 
 Festinger's explanation was dissonance. The $20 group had a good reason for saying something untrue: they were well paid. The $1 group did not. They had told someone a boring task was fun for almost nothing, which clashed with seeing themselves as honest people. The easiest way to ease that tension was to decide, quietly, that the task had not been so bad after all.
 
@@ -50,7 +50,7 @@ Festinger's explanation was dissonance. The $20 group had a good reason for sayi
 
 You do not need to lie to feel dissonance. Making any difficult choice can create it.
 
-In a 1956 study, Jack Brehm, then a doctoral student working with Festinger, tested what dissonance theory predicts about choices. The reasoning goes like this: once you have chosen, every good feature of the option you turned down clashes with your decision. So after a choice, people should come to see the chosen option as **more desirable** and the rejected one as **less desirable** than they did before. Brehm also predicted that this would be strongest when the two options were close in appeal, because that is when choosing creates the most tension.
+In a 1956 study, Jack Brehm, then a doctoral student working with Festinger, tested what dissonance theory predicts about choices. The reasoning goes like this: once you have chosen, every good feature of the option you turned down clashes with your decision. So after a choice, people should come to see the chosen option as more desirable and the rejected one as less desirable than they did before. Brehm also predicted that this would be strongest when the two options were close in appeal, because that is when choosing creates the most tension.
 
 If you have ever felt more certain about a decision right after making it, whether buying a car, accepting a job or taking a side in an argument, this is the idea at work.
 
@@ -67,10 +67,10 @@ Once you know what dissonance looks like, it is easy to spot:
 
 According to dissonance theory, people use a few main strategies to ease the discomfort:
 
-1. **Change the behavior** so it matches the belief, for example by quitting smoking.
-2. **Change the belief** so it matches the behavior, for example "smoking isn't that dangerous".
-3. **Add new thoughts** that justify the behavior, for example "it helps me manage stress".
-4. **Downplay the importance** of the conflict, for example "everyone dies of something".
+1. Change the behavior so it matches the belief, for example by quitting smoking.
+2. Change the belief so it matches the behavior, for example "smoking isn't that dangerous".
+3. Add new thoughts that justify the behavior, for example "it helps me manage stress".
+4. Downplay the importance of the conflict, for example "everyone dies of something".
 
 Brehm also predicted that new information supporting a choice would help people reduce dissonance. That is one reason people tend to seek out views that agree with decisions they have already made, which is closely related to [confirmation bias](post:confirmation-bias).
 

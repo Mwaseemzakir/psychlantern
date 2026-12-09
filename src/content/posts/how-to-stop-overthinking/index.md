@@ -26,19 +26,19 @@ sources:
   - title: "McGowan and Behar (2013). A Preliminary Investigation of Stimulus Control Training for Worry: Effects on Anxiety and Insomnia. Behavior Modification, 37(1), 90 to 112."
     url: "https://doi.org/10.1177/0145445512455661"
 ---
-Overthinking is what psychologists call **repetitive thought**: going over the same worry, conversation or decision again and again. When it is about the past ("Why did I say that?") it is usually called **rumination**. When it is about the future ("What if it goes wrong?") it is usually called **worry**.
+Overthinking is what psychologists call repetitive thought: going over the same worry, conversation or decision again and again. When it is about the past ("Why did I say that?") it is usually called rumination. When it is about the future ("What if it goes wrong?") it is usually called worry.
 
 The frustrating thing about overthinking is that it feels productive. It feels like you are working the problem out. The research suggests that, most of the time, you are not, and that there are better ways to use the same mental energy.
 
 ## Why overthinking keeps you stuck
 
-A 2008 review by Susan Nolen-Hoeksema and colleagues, who developed one of the main theories of rumination, summarized the evidence: rumination **makes low mood worse**, **feeds negative thinking**, **impairs problem solving**, gets in the way of taking action, and wears down the support people get from others.
+A 2008 review by Susan Nolen-Hoeksema and colleagues, who developed one of the main theories of rumination, summarized the evidence: rumination makes low mood worse, feeds negative thinking, impairs problem solving, gets in the way of taking action, and wears down the support people get from others.
 
 One classic set of experiments shows the effect clearly. In 1995, Sonja Lyubomirsky and Nolen-Hoeksema asked people who were feeling low either to ruminate (focus on their feelings and themselves) or to distract themselves. Afterward, the ruminators:
 
 - interpreted made-up everyday situations more negatively,
 - were more pessimistic about good things happening in the future, and
-- came up with **less effective solutions** to personal problems.
+- came up with less effective solutions to personal problems.
 
 The people who had been feeling low but distracted themselves solved problems as well as people who were not feeling low at all.
 
@@ -48,12 +48,12 @@ The same review notes that rumination is linked not only with depression but wit
 
 ## Not all repetitive thinking is bad
 
-Thinking things through is not always a mistake. In a 2008 review, the psychologist Edward Watkins found that repetitive thought can be **constructive or unconstructive**. On the helpful side, it is linked with recovering from upsetting events, planning ahead, and taking up healthy behaviors. On the unhelpful side, it is linked with depression, anxiety and poorer physical health.
+Thinking things through is not always a mistake. In a 2008 review, the psychologist Edward Watkins found that repetitive thought can be constructive or unconstructive. On the helpful side, it is linked with recovering from upsetting events, planning ahead, and taking up healthy behaviors. On the unhelpful side, it is linked with depression, anxiety and poorer physical health.
 
-One of the factors that separates the two is the **level** of your thinking:
+One of the factors that separates the two is the level of your thinking:
 
-- **Abstract** thinking asks big "why" questions: *Why am I like this? Why does this always happen? What does it say about me?*
-- **Concrete** thinking asks specific "how" questions: *What exactly happened? What is one thing I could do differently next time?*
+- Abstract thinking asks big "why" questions: *Why am I like this? Why does this always happen? What does it say about me?*
+- Concrete thinking asks specific "how" questions: *What exactly happened? What is one thing I could do differently next time?*
 
 Watkins identified this abstract versus concrete distinction, along with the content of the thoughts and the situation you are in, as key to whether repetitive thought helps or harms. When you notice yourself stuck on "why" questions about yourself, that is a good sign you have drifted into the unhelpful kind.
 
@@ -69,7 +69,7 @@ If you cannot stop thinking about something, steer the thinking toward concrete 
 
 ### 3. Give worry a time and a place
 
-This sounds odd, but it has evidence behind it. In a 2013 study, Sarah McGowan and Evelyn Behar asked 53 people who worried a lot to spend two weeks postponing their worries to a single **30-minute worry period** each day, in the same place. Compared with a control group, they had larger reductions in worry, anxiety, negative mood and insomnia.
+This sounds odd, but it has evidence behind it. In a 2013 study, Sarah McGowan and Evelyn Behar asked 53 people who worried a lot to spend two weeks postponing their worries to a single 30-minute worry period each day, in the same place. Compared with a control group, they had larger reductions in worry, anxiety, negative mood and insomnia.
 
 To try it: when a worry shows up during the day, note it down and tell yourself you will deal with it at, say, 6 p.m. at the kitchen table. When the time comes, go through the list.
 

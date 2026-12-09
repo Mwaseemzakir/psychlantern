@@ -24,21 +24,21 @@ sources:
   - title: "Luhmann, Hofmann, Eid and Lucas (2012). Subjective well-being and adaptation to life events: A meta-analysis. Journal of Personality and Social Psychology, 102(3), 592 to 615."
     url: "https://doi.org/10.1037/a0025948"
 ---
-The hedonic treadmill is **the tendency for people to return to a fairly stable level of happiness after good or bad events**. A raise, a new car or a move to a new city can bring a lift, but over time it fades, and you end up feeling much as you did before. The same adjustment can help people recover after setbacks.
+The hedonic treadmill is the tendency for people to return to a fairly stable level of happiness after good or bad events. A raise, a new car or a move to a new city can bring a lift, but over time it fades, and you end up feeling much as you did before. The same adjustment can help people recover after setbacks.
 
 The idea, also called hedonic adaptation, explains a lot: why the excitement of new things wears off so quickly, and why chasing the next purchase rarely brings lasting satisfaction. But research since the 2000s has shown the treadmill is not as fixed as first thought. Happiness can change for good, and some life events leave lasting marks.
 
 ## The famous lottery study
 
-The best-known evidence comes from a 1978 study by Philip Brickman, Dan Coates and Ronnie Janoff-Bulman. They compared **22 people who had won major lottery prizes** with 22 people from the same area who had not, and with a group of 29 people who had been paralyzed in accidents.
+The best-known evidence comes from a 1978 study by Philip Brickman, Dan Coates and Ronnie Janoff-Bulman. They compared 22 people who had won major lottery prizes with 22 people from the same area who had not, and with a group of 29 people who had been paralyzed in accidents.
 
 Their findings:
 
-- **Lottery winners were not happier** than the comparison group.
-- Winners took **significantly less pleasure in everyday activities**, such as chatting with a friend or eating breakfast.
+- Lottery winners were not happier than the comparison group.
+- Winners took significantly less pleasure in everyday activities, such as chatting with a friend or eating breakfast.
 - A second study suggested these results were not explained by differences between people who do and do not buy lottery tickets.
 
-The authors argued that two processes were at work. **Contrast**: next to the peak of winning, ordinary pleasures seem smaller. **Habituation**: over time, the new pleasures money can buy stop feeling special.
+The authors argued that two processes were at work. Contrast: next to the peak of winning, ordinary pleasures seem smaller. Habituation: over time, the new pleasures money can buy stop feeling special.
 
 The accident survivors showed a contrast effect too, but in a different way. Rather than enjoying small things more, they tended to idealize their past, which did not help their present happiness.
 
@@ -46,16 +46,16 @@ It was a small study, and it is often summarized more dramatically than the data
 
 ## The original theory: everyone has a set point
 
-The treadmill idea grew into what is sometimes called **set-point theory**: the view that each person has a stable level of happiness, partly set by genes and temperament, and that life events only push them away from it for a while.
+The treadmill idea grew into what is sometimes called set-point theory: the view that each person has a stable level of happiness, partly set by genes and temperament, and that life events only push them away from it for a while.
 
-As psychologist Richard Lucas summarized it in 2007, the dominant models suggested that people can **adapt to almost any life event**, and that happiness fluctuates around a set point that rarely changes. If that were fully true, it would mean efforts to make lives happier, whether by individuals or by governments, are mostly doomed to fail.
+As psychologist Richard Lucas summarized it in 2007, the dominant models suggested that people can adapt to almost any life event, and that happiness fluctuates around a set point that rarely changes. If that were fully true, it would mean efforts to make lives happier, whether by individuals or by governments, are mostly doomed to fail.
 
 ## How the theory changed
 
-In 2006, Ed Diener, Richard Lucas and Christie Napa Scollon reviewed the newer evidence in *American Psychologist* and argued that **five revisions** to the treadmill model were needed:
+In 2006, Ed Diener, Richard Lucas and Christie Napa Scollon reviewed the newer evidence in *American Psychologist* and argued that five revisions to the treadmill model were needed:
 
 1. **Set points are not neutral.** Most people's baseline is mildly positive, not emotionally flat.
-2. **People have different set points**, partly depending on temperament.
+2. People have different set points, partly depending on temperament.
 3. **One person can have several set points.** Pleasant feelings, unpleasant feelings and overall life satisfaction can move in different directions.
 4. **Set points can change.** Perhaps most important, well-being can shift lastingly under some conditions.
 5. **People differ in how they adapt.** After the same event, some people's baseline changes and others' does not.
@@ -64,13 +64,13 @@ The authors saw these revisions as hopeful: they mean that reducing misery and i
 
 ## Events that leave lasting marks
 
-Lucas's 2007 review drew on large studies that followed thousands of people over many years. They showed that although some adaptation does occur, events such as **divorce, the death of a spouse, unemployment and disability** were associated with **lasting changes** in well-being. They also showed large differences between people in how much they adapted.
+Lucas's 2007 review drew on large studies that followed thousands of people over many years. They showed that although some adaptation does occur, events such as divorce, the death of a spouse, unemployment and disability were associated with lasting changes in well-being. They also showed large differences between people in how much they adapted.
 
 In 2012, Maike Luhmann and colleagues pooled long-term data from 188 publications covering more than 65,000 people. They looked at how people reacted and adapted to family events (marriage, divorce, bereavement, childbirth) and work events (unemployment, reemployment, retirement, moving). They found that:
 
-- different events have **very different effects** on well-being,
-- events affect how people **judge their lives** differently from how they **feel day to day**,
-- and these effects do **not simply depend on whether an event seems good or bad**.
+- different events have very different effects on well-being,
+- events affect how people judge their lives differently from how they feel day to day,
+- and these effects do not simply depend on whether an event seems good or bad.
 
 ## Where that leaves us
 

@@ -31,25 +31,25 @@ sources:
   - title: "Dunlosky, Rawson, Marsh, Nathan and Willingham (2013). Improving Students' Learning With Effective Learning Techniques. Psychological Science in the Public Interest, 14(1), 4 to 58."
     url: "https://doi.org/10.1177/1529100612453266"
 ---
-The **forgetting curve** describes how memory fades over time: **quickly at first, then more slowly**. It comes from experiments the psychologist Hermann Ebbinghaus ran on himself in the 1880s, and it is one of the oldest findings in psychology that still holds up.
+The forgetting curve describes how memory fades over time: quickly at first, then more slowly. It comes from experiments the psychologist Hermann Ebbinghaus ran on himself in the 1880s, and it is one of the oldest findings in psychology that still holds up.
 
 The curve itself is less useful than what it implies. If forgetting is fastest right after learning, then *when* you review matters as much as *how much* you study.
 
 ## What Ebbinghaus did
 
-Ebbinghaus wanted to measure memory without the influence of meaning, so he memorized lists of meaningless syllables. He then measured forgetting using what he called the **method of savings**: after a delay, he relearned the same list and recorded how much less time it took than the first time. The time saved showed how much memory remained.
+Ebbinghaus wanted to measure memory without the influence of meaning, so he memorized lists of meaningless syllables. He then measured forgetting using what he called the method of savings: after a delay, he relearned the same list and recorded how much less time it took than the first time. The time saved showed how much memory remained.
 
 Plotting the savings against the delay gave the famous curve. Memory dropped steeply in the first hours, then levelled off, with some memory still there days and weeks later.
 
 ## Does it still hold up?
 
-Yes. In 2015, Jaap Murre and Joeri Dros repeated the experiment. One participant spent 70 hours learning lists and relearning them after delays of 20 minutes, 1 hour, 9 hours, 1 day, 2 days and 31 days. The results were **similar to Ebbinghaus's original data**.
+Yes. In 2015, Jaap Murre and Joeri Dros repeated the experiment. One participant spent 70 hours learning lists and relearning them after delays of 20 minutes, 1 hour, 9 hours, 1 day, 2 days and 31 days. The results were similar to Ebbinghaus's original data.
 
-They also noticed something interesting: the curve was not perfectly smooth. It most likely showed a small **jump upward at the 24-hour point**, meaning memory after a day was slightly better than the smooth curve predicts.
+They also noticed something interesting: the curve was not perfectly smooth. It most likely showed a small jump upward at the 24-hour point, meaning memory after a day was slightly better than the smooth curve predicts.
 
 ## A warning about precise numbers
 
-You will often see claims such as "we forget 70% of what we learn within 24 hours." Be careful with figures like these. Ebbinghaus's curve describes **meaningless syllables learned by one dedicated researcher**. Meaningful material, such as a story, a concept you understand or a skill you practice, is remembered very differently.
+You will often see claims such as "we forget 70% of what we learn within 24 hours." Be careful with figures like these. Ebbinghaus's curve describes meaningless syllables learned by one dedicated researcher. Meaningful material, such as a story, a concept you understand or a skill you practice, is remembered very differently.
 
 The shape of the curve is the robust lesson: forgetting is front-loaded. The exact percentages are not a law of nature.
 
@@ -61,27 +61,27 @@ The good news is that memory researchers have tested many ways of studying. In a
 
 Instead of studying something many times in one sitting (cramming), spread the same amount of study across several sessions with gaps between them.
 
-A 2006 meta-analysis by Nicholas Cepeda and colleagues pulled together 839 measurements from 317 experiments. It confirmed the benefit of spacing and found something practical: **the best gap between sessions gets longer the longer you need to remember.** If you need something for a test next week, short gaps work. If you want to remember it for months, space your reviews further apart.
+A 2006 meta-analysis by Nicholas Cepeda and colleagues pulled together 839 measurements from 317 experiments. It confirmed the benefit of spacing and found something practical: the best gap between sessions gets longer the longer you need to remember. If you need something for a test next week, short gaps work. If you want to remember it for months, space your reviews further apart.
 
-**How long should the gap be?** A 2008 study by Cepeda and colleagues tried to answer exactly that. They taught more than 1,350 people a set of facts, gave them a review after a gap of up to 3.5 months, and tested them up to a year later. A gap that was too short and a gap that was too long both did worse than one in between. The best gap grew as the test got further away, but it shrank as a *share* of that time: about **20 to 40% of the delay for a test one week away**, and about **5 to 10% for a test one year away**.
+**How long should the gap be?** A 2008 study by Cepeda and colleagues tried to answer exactly that. They taught more than 1,350 people a set of facts, gave them a review after a gap of up to 3.5 months, and tested them up to a year later. A gap that was too short and a gap that was too long both did worse than one in between. The best gap grew as the test got further away, but it shrank as a *share* of that time: about 20 to 40% of the delay for a test one week away, and about 5 to 10% for a test one year away.
 
 As a rough illustration (this is our arithmetic, not a figure from the paper): for a test a week away, a review a day and a half to three days after first learning would fall in that range. For a test a year away, it would be a review roughly three to five weeks later. The study used a set of facts and one kind of test, so treat these as a guide, not a rule.
 
 ### 2. Practice testing
 
-Testing yourself is not just a way to check what you know. It also strengthens memory, an effect known as the **testing effect**.
+Testing yourself is not just a way to check what you know. It also strengthens memory, an effect known as the testing effect.
 
-In a 2006 study, Henry Roediger and Jeffrey Karpicke had students study short prose passages. Some reread the passage several times. Others read it once and then practiced recalling it. On a test **five minutes later**, the rereaders did better. But on tests **two days and one week later**, the students who had practiced recalling remembered **substantially more**.
+In a 2006 study, Henry Roediger and Jeffrey Karpicke had students study short prose passages. Some reread the passage several times. Others read it once and then practiced recalling it. On a test five minutes later, the rereaders did better. But on tests two days and one week later, the students who had practiced recalling remembered substantially more.
 
-There was a twist: rereading made students **more confident** that they would remember, even though they remembered less. That is a trap many learners fall into.
+There was a twist: rereading made students more confident that they would remember, even though they remembered less. That is a trap many learners fall into.
 
-A second study from the same researchers, published in 2008, asked what happens *after* you can already recall something. Students learned foreign-language vocabulary. In some conditions, once a word had been recalled correctly it was dropped from further testing but kept in study. In others it was dropped from study but kept in testing. **Repeated studying after a successful recall had no effect on later recall, while repeated testing had a large positive effect.** Once again, the students' own predictions of how well they would do were unrelated to how they actually did.
+A second study from the same researchers, published in 2008, asked what happens *after* you can already recall something. Students learned foreign-language vocabulary. In some conditions, once a word had been recalled correctly it was dropped from further testing but kept in study. In others it was dropped from study but kept in testing. Repeated studying after a successful recall had no effect on later recall, while repeated testing had a large positive effect. Once again, the students' own predictions of how well they would do were unrelated to how they actually did.
 
 In practice, that means a flashcard you answered correctly once is not finished. Keep it in your pile and test it again later, instead of just rereading it.
 
 ### What does not work as well
 
-The same 2013 review rated **highlighting** and **rereading** as low-utility techniques. Most students rely on them, but they do not consistently boost performance. The authors suggest using practice testing in their place.
+The same 2013 review rated highlighting and rereading as low-utility techniques. Most students rely on them, but they do not consistently boost performance. The authors suggest using practice testing in their place.
 
 ## A simple plan
 
@@ -89,7 +89,7 @@ The same 2013 review rated **highlighting** and **rereading** as low-utility tec
 2. **Test yourself soon after.** Close the book and write down or say what you remember. Then check.
 3. **Review again after a gap.** Revisit it the next day, then after a few days, then after a week or more, testing yourself each time.
 4. **Match the gaps to your deadline.** The further away you need to remember it, the longer the gaps can be, though as a share of that time they get shorter.
-5. **Use flashcards or practice questions** rather than rereading notes.
+5. Use flashcards or practice questions rather than rereading notes.
 
 These methods can feel less reassuring than rereading, as Roediger and Karpicke's students found, but they hold up much better over time.
 

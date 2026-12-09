@@ -24,7 +24,7 @@ sources:
   - title: "Jarry (2020). The Dunning-Kruger Effect Is Probably Not Real. McGill University Office for Science and Society."
     url: "https://www.mcgill.ca/oss/article/critical-thinking/dunning-kruger-effect-probably-not-real"
 ---
-The Dunning-Kruger effect is the idea that **people who are least skilled at something tend to overestimate how good they are at it**, partly because the knowledge you need to do a task well is the same knowledge you need to notice you are doing it badly.
+The Dunning-Kruger effect is the idea that people who are least skilled at something tend to overestimate how good they are at it, partly because the knowledge you need to do a task well is the same knowledge you need to notice you are doing it badly.
 
 That much comes from a real 1999 study. But two things about the effect are widely misunderstood: the graph most people share is not from the research, and psychologists are still arguing about how much of the effect is real psychology and how much is a quirk of statistics.
 
@@ -32,7 +32,7 @@ That much comes from a real 1999 study. But two things about the effect are wide
 
 Justin Kruger and David Dunning ran four studies in which participants took tests of humor, grammar and logical reasoning. Afterward, each person estimated how well they had done and how they ranked against the other participants.
 
-The headline result: people who scored in the bottom quarter **scored, on average, at the 12th percentile but estimated they were at the 62nd**. They thought they were above average when they were near the bottom.
+The headline result: people who scored in the bottom quarter scored, on average, at the 12th percentile but estimated they were at the 62nd. They thought they were above average when they were near the bottom.
 
 Kruger and Dunning called this a "dual burden". People with low skill in an area make mistakes, and the same lack of skill stops them from recognizing those mistakes. They also found the reverse side of this: when they trained low scorers in the skill being tested, those people became better at seeing the limits of their own ability.
 

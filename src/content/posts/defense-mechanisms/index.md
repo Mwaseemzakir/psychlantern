@@ -47,13 +47,13 @@ sources:
   - title: "Cramer (2015). Understanding Defense Mechanisms. Psychodynamic Psychiatry, 43(4), 523 to 552."
     url: "https://doi.org/10.1521/pdps.2015.43.4.523"
 ---
-Defense mechanisms are **mental strategies, usually unconscious, that protect us from anxiety and painful feelings**. Denying a problem, blaming someone else for your own mistake, or making a joke when you feel hurt can all be defenses.
+Defense mechanisms are mental strategies, usually unconscious, that protect us from anxiety and painful feelings. Denying a problem, blaming someone else for your own mistake, or making a joke when you feel hurt can all be defenses.
 
 The idea comes from Sigmund Freud and was developed further by his daughter, Anna Freud. Much of Freud's wider theory has not held up to scientific testing, but the idea of defense mechanisms has lasted, and some of them have been supported by modern research. Others have not. This guide covers the common ones and what is known about them.
 
 ## What a defense mechanism is
 
-The APA Dictionary of Psychology describes a defense mechanism, in classical psychoanalytic theory, as **an unconscious reaction pattern the ego uses to protect itself from anxiety** caused by inner conflict. It adds that more recent theories see defense mechanisms as **normal ways of coping** with everyday problems and outside threats.
+The APA Dictionary of Psychology describes a defense mechanism, in classical psychoanalytic theory, as an unconscious reaction pattern the ego uses to protect itself from anxiety caused by inner conflict. It adds that more recent theories see defense mechanisms as normal ways of coping with everyday problems and outside threats.
 
 Psychology Today makes a similar point. Defenses are not inherently bad. They can help people get through painful experiences or channel their energy in useful ways. They become a problem when they are used too often or for too long. It also notes that therapies that do not follow Freud, such as cognitive behavioral therapy, recognize the same behaviors but explain them through unhelpful beliefs rather than the unconscious.
 
@@ -74,9 +74,9 @@ Psychology Today makes a similar point. Defenses are not inherently bad. They ca
 
 ## From immature to mature
 
-Psychiatrist George Vaillant arranged defenses on a scale from **immature to mature**. The APA dictionary describes the same idea: defenses range from mature to immature depending on **how much they distort reality**. Denial is very immature because it negates reality. Sublimation is among the most mature, because it lets a real wish be satisfied indirectly in an acceptable way.
+Psychiatrist George Vaillant arranged defenses on a scale from immature to mature. The APA dictionary describes the same idea: defenses range from mature to immature depending on how much they distort reality. Denial is very immature because it negates reality. Sublimation is among the most mature, because it lets a real wish be satisfied indirectly in an acceptable way.
 
-In a 1994 paper, Vaillant argued that a person's **typical style of defense is a valuable clue** for clinicians trying to understand psychological problems, since it is often not just stress but how a person responds to stress that leads to difficulties. He highlighted immature defenses such as **projection, acting out, passive aggression, fantasy and dissociation** as especially useful for understanding personality disorders.
+In a 1994 paper, Vaillant argued that a person's typical style of defense is a valuable clue for clinicians trying to understand psychological problems, since it is often not just stress but how a person responds to stress that leads to difficulties. He highlighted immature defenses such as projection, acting out, passive aggression, fantasy and dissociation as especially useful for understanding personality disorders.
 
 ## Which defenses have research support?
 

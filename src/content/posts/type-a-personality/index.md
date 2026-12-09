@@ -29,23 +29,23 @@ sources:
   - title: "Chida and Steptoe (2009). The association of anger and hostility with future coronary heart disease: A meta-analytic review of prospective evidence. Journal of the American College of Cardiology, 53(11), 936 to 946."
     url: "https://pubmed.ncbi.nlm.nih.gov/19281923/"
 ---
-A Type A personality describes someone who is **competitive, impatient, always in a hurry and driven to achieve**, sometimes with a short fuse. A Type B personality is the opposite: more relaxed and less pressured by the clock.
+A Type A personality describes someone who is competitive, impatient, always in a hurry and driven to achieve, sometimes with a short fuse. A Type B personality is the opposite: more relaxed and less pressured by the clock.
 
 Most people know the labels. Fewer know where they came from: not from psychology, but from two heart doctors who believed this behavior caused heart attacks. The story of what happened next involves a large study, a surprising reversal and tobacco industry money. And one part of the idea did survive.
 
 ## What Type A means
 
-In the 1950s, San Francisco cardiologists **Meyer Friedman and Ray Rosenman** described what they called the **Type A behavior pattern**. In their 1959 study in *JAMA*, they described it as a combination of:
+In the 1950s, San Francisco cardiologists Meyer Friedman and Ray Rosenman described what they called the Type A behavior pattern. In their 1959 study in *JAMA*, they described it as a combination of:
 
-- **Competitiveness** and a strong drive to achieve,
-- **Time urgency**: impatience, rushing and doing several things at once,
-- **Hostility**: being easily irritated or angered.
+- Competitiveness and a strong drive to achieve,
+- Time urgency: impatience, rushing and doing several things at once,
+- Hostility: being easily irritated or angered.
 
-**Type B** was simply the absence of this pattern. Note the word "pattern". Friedman and Rosenman were describing behavior they could observe, mainly through a structured interview, not a personality type in the modern sense.
+Type B was simply the absence of this pattern. Note the word "pattern". Friedman and Rosenman were describing behavior they could observe, mainly through a structured interview, not a personality type in the modern sense.
 
 ## The heart disease theory
 
-Friedman and Rosenman tested their idea in the **Western Collaborative Group Study**, which followed more than 3,000 working men in California. In 1975, after about eight and a half years, they reported that men classed as Type A had **about twice the rate of coronary heart disease** of Type B men, even after accounting for other risk factors.
+Friedman and Rosenman tested their idea in the Western Collaborative Group Study, which followed more than 3,000 working men in California. In 1975, after about eight and a half years, they reported that men classed as Type A had about twice the rate of coronary heart disease of Type B men, even after accounting for other risk factors.
 
 That result made Type A famous. For a while, it was treated as a heart disease risk factor alongside smoking and high blood pressure.
 
@@ -53,7 +53,7 @@ That result made Type A famous. For a while, it was treated as a heart disease r
 
 Later studies had trouble repeating the result:
 
-- In 1988, David Ragland and Richard Brand published a **22-year follow-up** of the same Western Collaborative Group men in the *New England Journal of Medicine*. Type A behavior **was not linked to dying of heart disease**. Among men who had already had heart disease, Type A men did not do worse; if anything, they did slightly better.
+- In 1988, David Ragland and Richard Brand published a 22-year follow-up of the same Western Collaborative Group men in the *New England Journal of Medicine*. Type A behavior was not linked to dying of heart disease. Among men who had already had heart disease, Type A men did not do worse; if anything, they did slightly better.
 - Across the wider research, the link weakened over time. Reviewers later described it as a "decline effect": early studies found strong results, later ones found weak or none.
 
 So the big claim, that being Type A on its own damages your heart, did not hold up.
@@ -62,15 +62,15 @@ So the big claim, that being Type A on its own damages your heart, did not hold 
 
 In 2012, Mark Petticrew, Kelley Lee and Martin McKee of the London School of Hygiene and Tropical Medicine examined internal tobacco industry documents released through lawsuits. They published their findings in the *American Journal of Public Health*.
 
-They found that **the tobacco industry, especially Philip Morris and RJ Reynolds, was a major funder of Type A research**, including Meyer Friedman's own institute. Philip Morris referred to one large trial as its **"crown jewel"**. The industry's interest was clear: if heart disease could be blamed on personality and stress, smoking would look less guilty. The authors argued that this funding is part of why research on Type A continued and why results looked inconsistent.
+They found that the tobacco industry, especially Philip Morris and RJ Reynolds, was a major funder of Type A research, including Meyer Friedman's own institute. Philip Morris referred to one large trial as its "crown jewel". The industry's interest was clear: if heart disease could be blamed on personality and stress, smoking would look less guilty. The authors argued that this funding is part of why research on Type A continued and why results looked inconsistent.
 
 This does not mean every Type A study was wrong or dishonest. It means the idea got far more attention and money than the evidence alone would have earned, from an industry with a stake in the answer.
 
 ## The part that held up: hostility
 
-When researchers broke Type A into its parts, one stood out. **Hostility and anger** continued to show a link with heart disease when the overall pattern did not.
+When researchers broke Type A into its parts, one stood out. Hostility and anger continued to show a link with heart disease when the overall pattern did not.
 
-In 2009, Yoichi Chida and Andrew Steptoe of University College London combined the prospective studies on this question in a meta-analysis. In initially healthy people, anger and hostility were linked to **about a 19 percent higher rate of heart disease events**, and the link was stronger in men than in women.
+In 2009, Yoichi Chida and Andrew Steptoe of University College London combined the prospective studies on this question in a meta-analysis. In initially healthy people, anger and hostility were linked to about a 19 percent higher rate of heart disease events, and the link was stronger in men than in women.
 
 There are important caveats. The authors found signs of publication bias, and when studies accounted for behaviors such as smoking, exercise and weight, the link was no longer significant. That suggests hostility may raise risk partly *through* those habits. Either way, it is a modest effect, much smaller than smoking or high blood pressure.
 

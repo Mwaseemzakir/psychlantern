@@ -22,7 +22,7 @@ sources:
   - title: "Peifer, Wolters, Harmat and colleagues (2022). A Scoping Review of Flow Research. Frontiers in Psychology, 13, 815665."
     url: "https://doi.org/10.3389/fpsyg.2022.815665"
 ---
-A flow state is **a state of complete absorption in an activity**, where you are so focused on what you are doing that you lose track of time and stop thinking about yourself. People often call it "being in the zone". The term comes from psychologist Mihaly Csikszentmihalyi, who defined flow as a state in which people are so involved in an activity that nothing else seems to matter.
+A flow state is a state of complete absorption in an activity, where you are so focused on what you are doing that you lose track of time and stop thinking about yourself. People often call it "being in the zone". The term comes from psychologist Mihaly Csikszentmihalyi, who defined flow as a state in which people are so involved in an activity that nothing else seems to matter.
 
 Flow is not just pleasant. It tends to happen when you are doing something challenging well, which is why it interests writers, athletes, programmers and anyone who wants to do focused work. The good news is that flow is not luck. Research points to conditions that make it more likely.
 
@@ -32,17 +32,17 @@ According to Psychology Today, Csikszentmihalyi first noticed flow in the 1960s 
 
 People in flow commonly describe:
 
-- **deep concentration** on the task at hand,
-- **losing track of time**, so hours pass like minutes,
-- **losing self-consciousness**, with no room left to worry about how you look,
-- **a sense of control** over what you are doing,
-- **enjoying the activity for its own sake**, which Csikszentmihalyi called an *autotelic* experience.
+- deep concentration on the task at hand,
+- losing track of time, so hours pass like minutes,
+- losing self-consciousness, with no room left to worry about how you look,
+- a sense of control over what you are doing,
+- enjoying the activity for its own sake, which Csikszentmihalyi called an *autotelic* experience.
 
 ## What triggers flow
 
 ### The challenge-skill balance
 
-The central idea in flow research is that flow happens when **the challenge of a task matches your skill**. Psychology Today notes that Csikszentmihalyi saw flow as requiring you to push beyond your comfort zone, and that once your skill exceeds the challenge, boredom sets in and disrupts flow. Flow sits in the zone where you are stretched but not overwhelmed.
+The central idea in flow research is that flow happens when the challenge of a task matches your skill. Psychology Today notes that Csikszentmihalyi saw flow as requiring you to push beyond your comfort zone, and that once your skill exceeds the challenge, boredom sets in and disrupts flow. Flow sits in the zone where you are stretched but not overwhelmed.
 
 Because your skill grows as you practice, this balance keeps shifting. A task that once put you in flow can become dull, and you need to raise the challenge to get back into the zone.
 
@@ -50,9 +50,9 @@ Because your skill grows as you practice, this balance keeps shifting. A task th
 
 In 2015, Carlton Fong, Diana Zaleski and Jennifer Leach pooled 28 studies in a meta-analysis to test how important the challenge-skill balance really is. They found:
 
-- The link between challenge-skill balance and flow was **moderate**, so it matters but is not the whole story.
-- The link was **weaker in work and education settings**, and in individualistic cultures.
-- Alongside challenge-skill balance, **clear goals** and **a sense of control** were also strong contributors to flow.
+- The link between challenge-skill balance and flow was moderate, so it matters but is not the whole story.
+- The link was weaker in work and education settings, and in individualistic cultures.
+- Alongside challenge-skill balance, clear goals and a sense of control were also strong contributors to flow.
 
 A 2022 scoping review by Corinna Peifer and colleagues looked at 252 flow studies published between 2000 and 2016. They grouped findings about flow into individual factors (such as personality, motivation and emotion), contextual factors, and cultural factors. They also called for more experimental and long-term studies, because much of the research so far shows links rather than proving what causes flow.
 

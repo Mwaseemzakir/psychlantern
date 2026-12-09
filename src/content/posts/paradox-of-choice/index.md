@@ -22,13 +22,13 @@ sources:
   - title: "Chernev, Böckenholt and Goodman (2015). Choice overload: A conceptual review and meta-analysis. Journal of Consumer Psychology, 25(2), 333 to 358."
     url: "https://doi.org/10.1016/j.jcps.2014.08.002"
 ---
-The paradox of choice is **the idea that having more options, past a certain point, can make decisions harder, make people less likely to choose at all, and leave them less satisfied with what they pick**. Psychologist Barry Schwartz popularized the phrase in his 2004 book of the same name.
+The paradox of choice is the idea that having more options, past a certain point, can make decisions harder, make people less likely to choose at all, and leave them less satisfied with what they pick. Psychologist Barry Schwartz popularized the phrase in his 2004 book of the same name.
 
 It is an appealing idea in a world of endless streaming shows, phone plans and grocery aisles. But the research behind it is more mixed than its fame suggests. Choice overload is real in some situations and absent in many others. Knowing which is which is the useful part.
 
 ## The jam study
 
-The best-known evidence comes from a 2000 study by Sheena Iyengar and Mark Lepper. At an upscale grocery store, they set up a tasting table that displayed either **24 or 6 flavors of jam**, switching between the two every few hours. Shoppers who stopped could taste the jams and got a discount coupon.
+The best-known evidence comes from a 2000 study by Sheena Iyengar and Mark Lepper. At an upscale grocery store, they set up a tasting table that displayed either 24 or 6 flavors of jam, switching between the two every few hours. Shoppers who stopped could taste the jams and got a discount coupon.
 
 The results became famous:
 
@@ -37,7 +37,7 @@ The results became famous:
 | **Shoppers who stopped at the table** | About 60% | About 40% |
 | **Tasters who later bought a jar** | About 3% | About 30% |
 
-The large display drew more interest, but it turned far fewer people into buyers. In other studies in the same paper, students given a choice of 30 essay topics (rather than 6) were less likely to write the optional essay, and people who chose a chocolate from 30 options were **less satisfied with it** than people who chose from 6.
+The large display drew more interest, but it turned far fewer people into buyers. In other studies in the same paper, students given a choice of 30 essay topics (rather than 6) were less likely to write the optional essay, and people who chose a chocolate from 30 options were less satisfied with it than people who chose from 6.
 
 The study was widely cited in business and policy discussions, and the conclusion seemed clear: fewer options are better.
 
@@ -47,13 +47,13 @@ Later researchers did not always find the same thing. Some studies found strong 
 
 ### The 2010 meta-analysis: no effect on average
 
-In 2010, Benjamin Scheibehenne, Rainer Greifeneder and Peter Todd pooled 63 conditions from 50 published and unpublished experiments, with more than 5,000 participants. They found an **average effect of virtually zero**. Across all these studies, more options neither consistently helped nor hurt.
+In 2010, Benjamin Scheibehenne, Rainer Greifeneder and Peter Todd pooled 63 conditions from 50 published and unpublished experiments, with more than 5,000 participants. They found an average effect of virtually zero. Across all these studies, more options neither consistently helped nor hurt.
 
 But the results varied widely from study to study. That suggested choice overload does happen, just not everywhere. The authors could identify several possible preconditions but no single set of conditions that reliably produced it.
 
 ### The 2015 meta-analysis: it depends on the situation
 
-In 2015, Alexander Chernev, Ulf Böckenholt and Joseph Goodman took a different approach. Analyzing 99 observations from more than 7,000 participants, they looked specifically at what made choice overload more or less likely. They identified **four factors** that reliably increased it:
+In 2015, Alexander Chernev, Ulf Böckenholt and Joseph Goodman took a different approach. Analyzing 99 observations from more than 7,000 participants, they looked specifically at what made choice overload more or less likely. They identified four factors that reliably increased it:
 
 1. **Complex choice sets.** Options are hard to compare, for example because they differ on many features or none clearly stands out.
 2. **Difficult decision tasks.** Little time, complicated information, or having to make trade-offs.
@@ -88,6 +88,6 @@ When you face a big menu of options, these approaches target the conditions the 
 
 ## For businesses and anyone designing choices
 
-If you sell products or design forms, menus or benefit plans, the research suggests that cutting options is not automatically the answer. Making options **easier to compare** often matters as much: group them into categories, highlight a recommended choice, and describe them in consistent terms.
+If you sell products or design forms, menus or benefit plans, the research suggests that cutting options is not automatically the answer. Making options easier to compare often matters as much: group them into categories, highlight a recommended choice, and describe them in consistent terms.
 
 Decisions also carry an emotional cost when they involve money or past commitments. Our article on [the sunk cost fallacy](post:sunk-cost-fallacy) covers another way the way we choose can work against us.

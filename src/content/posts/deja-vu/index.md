@@ -31,9 +31,9 @@ sources:
   - title: "Illman, Butler, Souchay and Moulin (2012). Déjà experiences in temporal lobe epilepsy. Epilepsy Research and Treatment, 2012, 539567."
     url: "https://doi.org/10.1155/2012/539567"
 ---
-Déjà vu, French for "already seen", is **the eerie feeling that something happening for the first time has happened before**, even though you know it cannot have. It usually lasts a few seconds and fades, leaving you slightly unsettled.
+Déjà vu, French for "already seen", is the eerie feeling that something happening for the first time has happened before, even though you know it cannot have. It usually lasts a few seconds and fades, leaving you slightly unsettled.
 
-It is very common. In a major 2003 review of more than a century of research, psychologist Alan Brown estimated that **about two-thirds of people** have had déjà vu at some point. It is most common in young adults and tends to happen less often as people get older.
+It is very common. In a major 2003 review of more than a century of research, psychologist Alan Brown estimated that about two-thirds of people have had déjà vu at some point. It is most common in young adults and tends to happen less often as people get older.
 
 For a long time, déjà vu was hard to study because it cannot be switched on at will. Over the last two decades, researchers have found ways to trigger it in the lab, and they now have a good idea of what is going on.
 
@@ -41,10 +41,10 @@ For a long time, déjà vu was hard to study because it cannot be switched on at
 
 Memory researchers distinguish two ways of recognizing something:
 
-- **Recollection**: you remember the details. "That is Sam, we met at Priya's wedding."
-- **Familiarity**: you just have a sense you have seen it before, without knowing where. The face in the supermarket you cannot place.
+- Recollection: you remember the details. "That is Sam, we met at Priya's wedding."
+- Familiarity: you just have a sense you have seen it before, without knowing where. The face in the supermarket you cannot place.
 
-Psychologist Anne Cleary, at Colorado State University, has spent years testing the idea that **déjà vu is familiarity without a source**. A situation resembles something you experienced before, strongly enough to feel familiar, but not enough for you to recall the earlier experience. Your brain sends a "familiar" signal, you check for a memory, find none, and the mismatch feels strange.
+Psychologist Anne Cleary, at Colorado State University, has spent years testing the idea that déjà vu is familiarity without a source. A situation resembles something you experienced before, strongly enough to feel familiar, but not enough for you to recall the earlier experience. Your brain sends a "familiar" signal, you check for a memory, find none, and the mismatch feels strange.
 
 In her early studies, Cleary showed that people could sense that something was familiar, such as a celebrity's name or a famous place, even when they could not identify it. Déjà vu may be the same process at work on a whole scene.
 
@@ -52,7 +52,7 @@ In her early studies, Cleary showed that people could sense that something was f
 
 In a 2012 study, Cleary and her colleagues built scenes in the video game *The Sims* and showed them to people in virtual reality. Some new scenes were laid out exactly like earlier ones: different objects, but in the same positions. An aquarium scene, for example, might share its layout with a doctor's waiting room seen earlier.
 
-People were **more likely to report déjà vu in new scenes that matched the layout of a scene they had seen but could not remember**. The more closely a new scene matched an old one, the stronger the familiarity and the more often people reported déjà vu. Crucially, this happened when people could not recall the earlier scene.
+People were more likely to report déjà vu in new scenes that matched the layout of a scene they had seen but could not remember. The more closely a new scene matched an old one, the stronger the familiarity and the more often people reported déjà vu. Crucially, this happened when people could not recall the earlier scene.
 
 So a common trigger may be this: you walk into a café you have never visited, and its layout echoes a room you were in years ago and have forgotten. Your memory registers the match. You just cannot see why.
 
@@ -60,7 +60,7 @@ So a common trigger may be this: you walk into a café you have never visited, a
 
 Many people say déjà vu comes with a feeling that they know what is about to happen. In 2018, Cleary and Alexander Claxton tested that directly.
 
-People moved through virtual scenes and, at the end of each path, were asked which way the next turn would go. During déjà vu, people **felt more confident** that they could predict the turn. But their actual guesses were **no better than chance**.
+People moved through virtual scenes and, at the end of each path, were asked which way the next turn would go. During déjà vu, people felt more confident that they could predict the turn. But their actual guesses were no better than chance.
 
 The authors concluded that feelings of premonition during déjà vu happen, but can be an illusion. This may help explain why déjà vu has long been linked with psychic experiences: the feeling of knowing is real, even though the knowledge is not.
 
@@ -68,15 +68,15 @@ The authors concluded that feelings of premonition during déjà vu happen, but 
 
 You may come across other explanations, such as:
 
-- **A "glitch" in the brain's timing**, where information reaches you by two routes slightly out of sync, so the second arrival feels like a memory.
-- **Divided attention**: glancing at a scene while distracted, then seeing it properly a moment later, so it feels already seen.
-- **Past lives or precognition**: these have no scientific support.
+- A "glitch" in the brain's timing, where information reaches you by two routes slightly out of sync, so the second arrival feels like a memory.
+- Divided attention: glancing at a scene while distracted, then seeing it properly a moment later, so it feels already seen.
+- Past lives or precognition: these have no scientific support.
 
 Brown's review discussed several of these ideas. The familiarity explanation has the strongest experimental evidence so far, but researchers do not claim it explains every case.
 
 ## Déjà vu and the brain
 
-There is also a medical side. People with **temporal lobe epilepsy** sometimes experience déjà vu as part of a seizure. The temporal lobes contain areas closely involved in memory and the feeling of familiarity, which is part of why researchers think déjà vu is a memory phenomenon.
+There is also a medical side. People with temporal lobe epilepsy sometimes experience déjà vu as part of a seizure. The temporal lobes contain areas closely involved in memory and the feeling of familiarity, which is part of why researchers think déjà vu is a memory phenomenon.
 
 Everyday déjà vu is not a seizure, and the great majority of people who have it are completely healthy.
 
@@ -84,9 +84,9 @@ Everyday déjà vu is not a seizure, and the great majority of people who have i
 
 Occasional déjà vu needs no action. Talk to a doctor if it:
 
-- happens **very often**, for example several times a week, or suddenly much more than it used to;
+- happens very often, for example several times a week, or suddenly much more than it used to;
 - lasts longer than a few seconds, or comes in clusters;
-- comes with other symptoms, such as **confusion, staring spells, unusual sensations, or losing awareness** of what is around you.
+- comes with other symptoms, such as confusion, staring spells, unusual sensations, or losing awareness of what is around you.
 
 Those can be signs of seizures, which are treatable, so they are worth getting checked. See our [disclaimer](/disclaimer/) for more on using health information from this site.
 

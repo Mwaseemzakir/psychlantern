@@ -49,27 +49,27 @@ One letter from each pair gives your four-letter type, such as INTJ or ESFP, for
 
 ### The scales do measure something
 
-The MBTI is not random. In a 2002 analysis that pooled reliability results from many studies, Robert and Mary Margaret Capraro found that MBTI scores generally showed **strong internal consistency and test-retest reliability**, although results varied from study to study. In other words, the underlying scores are fairly consistent.
+The MBTI is not random. In a 2002 analysis that pooled reliability results from many studies, Robert and Mary Margaret Capraro found that MBTI scores generally showed strong internal consistency and test-retest reliability, although results varied from study to study. In other words, the underlying scores are fairly consistent.
 
 The scales also line up with established traits. In a well-known 1989 study, Robert McCrae and Paul Costa compared the MBTI with the five-factor model of personality, the Big Five. They found that four MBTI scales matched four of the Big Five traits:
 
-- Extraversion-Introversion with **extraversion**,
-- Sensing-Intuition with **openness to experience**,
-- Thinking-Feeling with **agreeableness**,
-- Judging-Perceiving with **conscientiousness**.
+- Extraversion-Introversion with extraversion,
+- Sensing-Intuition with openness to experience,
+- Thinking-Feeling with agreeableness,
+- Judging-Perceiving with conscientiousness.
 
-The MBTI has no scale for the fifth trait, **neuroticism** (the tendency to experience negative emotions), which is one of the most studied traits in personality research.
+The MBTI has no scale for the fifth trait, neuroticism (the tendency to experience negative emotions), which is one of the most studied traits in personality research.
 
 ### The types are the weak point
 
 The trouble begins when scores become letters. The MBTI's theory says people have a "true type" and fall on one side or the other of each pair. If that were true, you would expect most people to score clearly toward one end of each scale, with few in the middle.
 
-McCrae and Costa found no support for that. Scores on the scales follow a **bell-shaped pattern**, with most people clustered near the middle, as they do for other traits. That means the cutoff between, say, Thinking and Feeling falls right where the most people are. Two people with nearly identical scores can end up with opposite letters, and a small change in how you answer on a given day can flip your type.
+McCrae and Costa found no support for that. Scores on the scales follow a bell-shaped pattern, with most people clustered near the middle, as they do for other traits. That means the cutoff between, say, Thinking and Feeling falls right where the most people are. Two people with nearly identical scores can end up with opposite letters, and a small change in how you answer on a given day can flip your type.
 
 Psychologists have made similar criticisms over the years:
 
 - In 2005, David Pittenger reviewed the MBTI's psychometric limits and concluded that, despite its intuitive appeal, it may not be able to support the claims its promoters make, so inferences from the four-letter type need considerable caution.
-- In 2019, Randy Stein and Alexander Swan examined the theory behind the MBTI against standard scientific criteria. They concluded that it **lacks agreement with known facts and data, lacks testability, and contains internal contradictions**.
+- In 2019, Randy Stein and Alexander Swan examined the theory behind the MBTI against standard scientific criteria. They concluded that it lacks agreement with known facts and data, lacks testability, and contains internal contradictions.
 
 ### What the company says
 
@@ -96,7 +96,7 @@ The Big Five is the model most personality psychologists use, because it describ
 
 ## Should you use it?
 
-The MBTI can still have value as a **conversation starter**. Talking about whether you recharge alone or with others, or prefer plans to flexibility, can help a team or a couple understand each other. Our article on [introverts vs extroverts](post:introvert-vs-extrovert) looks at the best-studied of those differences in more detail.
+The MBTI can still have value as a conversation starter. Talking about whether you recharge alone or with others, or prefer plans to flexibility, can help a team or a couple understand each other. Our article on [introverts vs extroverts](post:introvert-vs-extrovert) looks at the best-studied of those differences in more detail.
 
 Where it goes wrong is when the type is treated as a fixed fact about a person:
 

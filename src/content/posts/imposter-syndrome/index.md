@@ -31,35 +31,35 @@ If you have ever got a promotion and thought "they made a mistake", or put a suc
 
 ## Where the idea came from
 
-The term was introduced in 1978 by the psychologists **Pauline Rose Clance and Suzanne Imes**, who called it the **"impostor phenomenon"**. Through therapy, groups and college classes, they had worked with over 150 highly successful women: people with PhDs, respected professionals and students recognized for academic excellence.
+The term was introduced in 1978 by the psychologists Pauline Rose Clance and Suzanne Imes, who called it the "impostor phenomenon". Through therapy, groups and college classes, they had worked with over 150 highly successful women: people with PhDs, respected professionals and students recognized for academic excellence.
 
-Despite all this, many of these women believed they were "really not bright" and had fooled anyone who thought otherwise. Clance and Imes noted that **piling up achievements did not change the belief**. Each new success was explained away.
+Despite all this, many of these women believed they were "really not bright" and had fooled anyone who thought otherwise. Clance and Imes noted that piling up achievements did not change the belief. Each new success was explained away.
 
 They linked the experience partly to early family dynamics and to society's stereotypes about women and ability, and they described four factors that kept the feelings going over time.
 
 ## How common is it?
 
-Very, but the exact number depends on how you measure it. In 2020, Dena Bravata and colleagues reviewed **62 studies involving 14,161 people**. They found:
+Very, but the exact number depends on how you measure it. In 2020, Dena Bravata and colleagues reviewed 62 studies involving 14,161 people. They found:
 
-- Rates ranged from **9% to 82%**, depending largely on which questionnaire and cut-off a study used.
-- It was **common in both men and women**, and across ages, from **adolescents to late-career professionals**.
-- Rates were particularly high in some **ethnic minority groups**.
+- Rates ranged from 9% to 82%, depending largely on which questionnaire and cut-off a study used.
+- It was common in both men and women, and across ages, from adolescents to late-career professionals.
+- Rates were particularly high in some ethnic minority groups.
 
 That wide range is worth noting. "Imposter syndrome" is not a yes-or-no condition. It is a set of feelings people have to different degrees.
 
 ## Why it matters
 
-The same review found that imposter syndrome is often linked with **depression and anxiety**, and with **lower job performance, lower job satisfaction and burnout**. The APA also notes links with generalized anxiety, depression and lower self-esteem.
+The same review found that imposter syndrome is often linked with depression and anxiety, and with lower job performance, lower job satisfaction and burnout. The APA also notes links with generalized anxiety, depression and lower self-esteem.
 
 So it is more than a passing doubt. When it is strong and persistent, it can affect both well-being and work. If you are feeling worn down at work, our guide to [burnout](post:burnout) may also be relevant.
 
 ## An important gap: there is little research on treatment
 
-Here is something most articles on imposter syndrome do not mention. Bravata's review found **no published studies evaluating treatments** for it. That does not mean nothing helps. It means the tips you read online, including the ones below, are sensible suggestions based on related research rather than proven cures.
+Here is something most articles on imposter syndrome do not mention. Bravata's review found no published studies evaluating treatments for it. That does not mean nothing helps. It means the tips you read online, including the ones below, are sensible suggestions based on related research rather than proven cures.
 
 ## Imposter syndrome and the Dunning-Kruger effect
 
-Imposter feelings are often described as the reverse of the [Dunning-Kruger effect](post:dunning-kruger-effect). There is a real link. In Kruger and Dunning's original 1999 study, the **top performers tended to underestimate** how they ranked compared with others, while the lowest performers overestimated.
+Imposter feelings are often described as the reverse of the [Dunning-Kruger effect](post:dunning-kruger-effect). There is a real link. In Kruger and Dunning's original 1999 study, the top performers tended to underestimate how they ranked compared with others, while the lowest performers overestimated.
 
 So doubting yourself is not evidence that you are bad at something.
 

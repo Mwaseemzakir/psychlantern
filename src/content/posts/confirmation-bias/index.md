@@ -37,11 +37,11 @@ It helps to see that confirmation bias works at more than one stage:
 
 ## The 2-4-6 experiment: looking only for "yes"
 
-In 1960, the psychologist Peter Wason gave people a simple puzzle. He told them that the sequence **2, 4, 6** fitted a rule he had in mind. Their job was to work out the rule by suggesting other sets of three numbers. For each one, he would tell them whether it fitted.
+In 1960, the psychologist Peter Wason gave people a simple puzzle. He told them that the sequence 2, 4, 6 fitted a rule he had in mind. Their job was to work out the rule by suggesting other sets of three numbers. For each one, he would tell them whether it fitted.
 
-A typical approach was to form a guess, such as "numbers going up by two", and then tested it with examples that **fitted their guess**: 8, 10, 12, then 20, 22, 24. Each time they heard "yes", so they grew confident.
+A typical approach was to form a guess, such as "numbers going up by two", and then tested it with examples that fitted their guess: 8, 10, 12, then 20, 22, 24. Each time they heard "yes", so they grew confident.
 
-The actual rule was simply **any three numbers in increasing order**. Sequences like 1, 2, 3 or 5, 17, 100 would also have fitted. The way to find that out was to test a sequence that should *fail* under your guess. Few people did.
+The actual rule was simply any three numbers in increasing order. Sequences like 1, 2, 3 or 5, 17, 100 would also have fitted. The way to find that out was to test a sequence that should *fail* under your guess. Few people did.
 
 In Wason's study, only 6 of the 29 participants found the correct rule without first announcing a wrong one. Those who announced two or more wrong rules, he found, were unable or unwilling to test their ideas in a way that could disprove them.
 
@@ -51,7 +51,7 @@ The lesson is subtle. People were not being irrational in an obvious way. They w
 
 In 1979, Charles Lord, Lee Ross and Mark Lepper recruited people who either strongly supported or strongly opposed the death penalty. Everyone read descriptions of two studies on whether capital punishment deters crime. One seemed to support deterrence and one seemed to contradict it.
 
-You might expect mixed evidence to make both sides a little less certain. It did not. Both supporters and opponents rated the study that agreed with them as more convincing and better conducted, and found flaws in the one that did not. The researchers called this **biased assimilation**, and argued that it explains how mixed evidence can push people with strong opinions further apart rather than closer together.
+You might expect mixed evidence to make both sides a little less certain. It did not. Both supporters and opponents rated the study that agreed with them as more convincing and better conducted, and found flaws in the one that did not. The researchers called this biased assimilation, and argued that it explains how mixed evidence can push people with strong opinions further apart rather than closer together.
 
 ## Everyday confirmation bias
 
@@ -66,9 +66,9 @@ You might expect mixed evidence to make both sides a little less certain. It did
 Simply telling yourself to "be objective" does not help much. In 1984, Lord, Lepper and Elizabeth Preston tested this directly. They compared two instructions:
 
 - **Be as fair and unbiased as possible.**
-- **Consider the opposite**: actively think about how you would judge the evidence if it had pointed the other way, or how the opposite conclusion might be true.
+- Consider the opposite: actively think about how you would judge the evidence if it had pointed the other way, or how the opposite conclusion might be true.
 
-Across two experiments, the **consider-the-opposite** strategy reduced bias more than the instruction to be fair and unbiased.
+Across two experiments, the consider-the-opposite strategy reduced bias more than the instruction to be fair and unbiased.
 
 Here is how to use that in daily life:
 

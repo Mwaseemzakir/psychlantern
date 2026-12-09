@@ -22,7 +22,7 @@ sources:
   - title: "Mostova, Stolarski and Matthews (2022). I love the way you love me: Responding to partner's love language preferences boosts satisfaction in romantic heterosexual couples. PLOS ONE, 17(6), e0269429."
     url: "https://doi.org/10.1371/journal.pone.0269429"
 ---
-The five love languages are **five ways of showing love that author Gary Chapman proposed in his book *The 5 Love Languages***: words of affirmation, quality time, receiving gifts, acts of service and physical touch. The idea is that each person has a preferred way of receiving love, and that relationships go better when partners learn to "speak" each other's language.
+The five love languages are five ways of showing love that author Gary Chapman proposed in his book *The 5 Love Languages*: words of affirmation, quality time, receiving gifts, acts of service and physical touch. The idea is that each person has a preferred way of receiving love, and that relationships go better when partners learn to "speak" each other's language.
 
 It is one of the most popular relationship ideas of the last few decades. But until recently, very few researchers had tested it. When they did, the results were mixed. Here is what the five languages are, what the studies found, and how to get the useful part without the limits.
 
@@ -42,7 +42,7 @@ In Chapman's model, people tend to give love in the way they would like to recei
 
 ### There is surprisingly little of it
 
-In 2024, relationship scientists Emily Impett, Haeyoung Gideon Park and Amy Muise reviewed the research in *Current Directions in Psychological Science*. They pointed out how little empirical work exists on love languages, given how famous the idea is. And they found that the studies that do exist **do not provide strong support for the book's three central assumptions**:
+In 2024, relationship scientists Emily Impett, Haeyoung Gideon Park and Amy Muise reviewed the research in *Current Directions in Psychological Science*. They pointed out how little empirical work exists on love languages, given how famous the idea is. And they found that the studies that do exist do not provide strong support for the book's three central assumptions:
 
 1. that each person has one preferred love language,
 2. that there are five love languages, and
@@ -54,11 +54,11 @@ None of this means the five behaviors don't matter. It means the neat structure 
 
 Two studies tested the central promise directly, and they came out differently.
 
-**Bunt and Hazelwood (2017)** studied 67 heterosexual couples. They found only **limited evidence** that couples with matching love languages were more satisfied. Self-regulation, meaning how well each partner managed their own behavior and reactions in the relationship, explained more of the difference in satisfaction than love language alignment did.
+Bunt and Hazelwood (2017) studied 67 heterosexual couples. They found only limited evidence that couples with matching love languages were more satisfied. Self-regulation, meaning how well each partner managed their own behavior and reactions in the relationship, explained more of the difference in satisfaction than love language alignment did.
 
-**Mostova, Stolarski and Matthews (2022)** studied 100 heterosexual couples and measured things a bit differently. Instead of asking whether partners had the *same* language, they looked at whether each person expressed love in the way their partner *preferred to receive it*. People whose partners did this were more satisfied with their relationship and their sex life.
+Mostova, Stolarski and Matthews (2022) studied 100 heterosexual couples and measured things a bit differently. Instead of asking whether partners had the *same* language, they looked at whether each person expressed love in the way their partner *preferred to receive it*. People whose partners did this were more satisfied with their relationship and their sex life.
 
-Put together, the picture is something like this: the specific claim about five languages and one primary type is weakly supported, but **paying attention to how your partner likes to be cared for, and acting on it, does seem to matter.** That second point fits a large body of relationship research on responsiveness, which is about understanding and supporting what your partner needs.
+Put together, the picture is something like this: the specific claim about five languages and one primary type is weakly supported, but paying attention to how your partner likes to be cared for, and acting on it, does seem to matter. That second point fits a large body of relationship research on responsiveness, which is about understanding and supporting what your partner needs.
 
 ## Why the idea is so popular anyway
 
@@ -72,7 +72,7 @@ Those are real benefits. The problem is when a quiz result becomes a fixed label
 
 ## A better metaphor: a balanced diet
 
-The 2024 review offers an alternative. Instead of a language you learn to speak, the authors suggest thinking of love as **a balanced diet**. People need a full range of "nutrients" to feel loved: kind words, attention, practical help, affection and thoughtful gestures. Someone might crave one more than another at a given time, but going without any of them for long tends to cause problems.
+The 2024 review offers an alternative. Instead of a language you learn to speak, the authors suggest thinking of love as a balanced diet. People need a full range of "nutrients" to feel loved: kind words, attention, practical help, affection and thoughtful gestures. Someone might crave one more than another at a given time, but going without any of them for long tends to cause problems.
 
 In practice, that suggests a few habits:
 
@@ -86,7 +86,7 @@ In practice, that suggests a few habits:
 
 If you and your partner enjoy the love languages, there is no reason to drop them. A few ways to get the most from them:
 
-1. **Use the quiz to start a conversation**, not to settle one. Talk about specific moments when you each felt cared for.
+1. Use the quiz to start a conversation, not to settle one. Talk about specific moments when you each felt cared for.
 2. **Rank, don't pick.** Most people value several. Knowing your top two or three is more realistic than finding "the one".
 3. **Don't let it replace the basics.** Respect, kindness during conflict and dealing with problems openly matter more than which language you speak. Research on [the Gottman four horsemen](post:gottman-four-horsemen) shows how the way couples argue predicts how they do over time.
 4. **Watch for pressure.** Grand gestures that come with strings attached are not a love language. If affection feels overwhelming or controlling early on, our guide to [love bombing](post:love-bombing) may help.

@@ -24,15 +24,15 @@ sources:
   - title: "Haslam and Reicher (2012). Contesting the 'Nature' of Conformity: What Milgram and Zimbardo's Studies Really Show. PLoS Biology, 10(11), e1001426."
     url: "https://doi.org/10.1371/journal.pbio.1001426"
 ---
-The Milgram experiment was **a series of studies by Yale psychologist Stanley Milgram, beginning in the early 1960s, that tested how far ordinary people would go in obeying an authority figure who told them to harm someone**. In the best-known version, 26 of 40 participants kept going until they had given what they believed was the strongest electric shock on the machine.
+The Milgram experiment was a series of studies by Yale psychologist Stanley Milgram, beginning in the early 1960s, that tested how far ordinary people would go in obeying an authority figure who told them to harm someone. In the best-known version, 26 of 40 participants kept going until they had given what they believed was the strongest electric shock on the machine.
 
 No one was actually shocked. But the participants did not know that, and the results became some of the most discussed in psychology. They have been replicated in milder forms, criticized, and reinterpreted, and they still raise hard questions about how people come to do harmful things.
 
 ## How the experiment worked
 
-Participants were told they were taking part in a study about learning and punishment. Each one was paired with another "participant", who was in fact working with the researcher. The real participant was given the role of **teacher**, and the confederate became the **learner**, who was strapped into a chair in the next room.
+Participants were told they were taking part in a study about learning and punishment. Each one was paired with another "participant", who was in fact working with the researcher. The real participant was given the role of teacher, and the confederate became the learner, who was strapped into a chair in the next room.
 
-The teacher read word pairs and tested the learner's memory. Each time the learner got an answer wrong, the teacher was instructed to give a shock using a generator with **30 switches**, labeled from "Slight Shock" up to "Danger: Severe Shock". Each wrong answer meant moving one switch higher.
+The teacher read word pairs and tested the learner's memory. Each time the learner got an answer wrong, the teacher was instructed to give a shock using a generator with 30 switches, labeled from "Slight Shock" up to "Danger: Severe Shock". Each wrong answer meant moving one switch higher.
 
 As the shocks went up, the learner protested, and at a certain point stopped answering altogether. When teachers hesitated, the experimenter calmly told them to continue, using a set of standard prompts.
 
@@ -40,41 +40,41 @@ As the shocks went up, the learner protested, and at a certain point stopped ans
 
 In Milgram's 1963 paper, which described the first study with 40 men:
 
-- **26 obeyed fully**, continuing to the highest shock on the generator.
-- **14 stopped** at some point after the learner protested and refused to answer.
+- 26 obeyed fully, continuing to the highest shock on the generator.
+- 14 stopped at some point after the learner protested and refused to answer.
 
-The numbers were only part of the story. Milgram reported that the procedure caused **extreme tension** in some participants. Profuse sweating, trembling and stuttering were typical, and many showed nervous laughter, which in some cases became uncontrollable. People obeyed, but they were clearly not comfortable doing so.
+The numbers were only part of the story. Milgram reported that the procedure caused extreme tension in some participants. Profuse sweating, trembling and stuttering were typical, and many showed nervous laughter, which in some cases became uncontrollable. People obeyed, but they were clearly not comfortable doing so.
 
 Milgram went on to run many variations of the study, changing details such as where it took place and how close the learner was, and found that obedience rose and fell depending on the situation.
 
 ## Would people still obey today?
 
-The original study would not pass a modern ethics review, so exact replication is not possible. In 2009, Jerry Burger found a way around this. He noticed that, in Milgram's own data, **79% of people who went past 150 volts**, the point where the learner first protested strongly, went on to the end. So Burger ran a replication with 70 adults that stopped at 150 volts, which allowed comparisons without pushing anyone through the most stressful part.
+The original study would not pass a modern ethics review, so exact replication is not possible. In 2009, Jerry Burger found a way around this. He noticed that, in Milgram's own data, 79% of people who went past 150 volts, the point where the learner first protested strongly, went on to the end. So Burger ran a replication with 70 adults that stopped at 150 volts, which allowed comparisons without pushing anyone through the most stressful part.
 
 His findings:
 
-- Obedience rates were **only slightly lower** than Milgram's 45 years earlier.
+- Obedience rates were only slightly lower than Milgram's 45 years earlier.
 - Seeing someone else refuse did not reduce obedience, contrary to what he expected.
 - **Men and women did not differ.**
 - There was some evidence that people higher in empathy, and people with a stronger desire for control, responded differently.
 
-In 2017, a team led by Dariusz Doliński used a similar approach in Poland and found **obedience levels similarly high** to those in Milgram's original studies.
+In 2017, a team led by Dariusz Doliński used a similar approach in Poland and found obedience levels similarly high to those in Milgram's original studies.
 
 ## Why did people obey?
 
 ### Milgram's explanation
 
-Milgram later argued, as Haslam and Reicher summarize in their review, that people can shift into a mindset in which they see themselves as **carrying out someone else's wishes**, and so no longer feel fully responsible for what they do. The authority figure takes on the responsibility, and the person becomes an instrument.
+Milgram later argued, as Haslam and Reicher summarize in their review, that people can shift into a mindset in which they see themselves as carrying out someone else's wishes, and so no longer feel fully responsible for what they do. The authority figure takes on the responsibility, and the person becomes an instrument.
 
 That idea fits the popular summary of the study, and the phrase often linked with it, "the banality of evil": the notion that terrible acts can be committed by ordinary people simply following orders.
 
 ### A different reading
 
-Not everyone agrees that this is what the studies show. In a 2012 paper, psychologists Alex Haslam and Stephen Reicher argued that the classic view, in which people **conform passively and unthinkingly** to authorities, does not fit the evidence well.
+Not everyone agrees that this is what the studies show. In a 2012 paper, psychologists Alex Haslam and Stephen Reicher argued that the classic view, in which people conform passively and unthinkingly to authorities, does not fit the evidence well.
 
-Drawing on social identity research, they argued that people's willingness to follow authorities is **conditional**. It depends on whether they identify with the authority and believe the authority is right. In Milgram's studies, participants were told they were contributing to important science. Many may have obeyed not because they switched off their judgment, but because they believed in the goal.
+Drawing on social identity research, they argued that people's willingness to follow authorities is conditional. It depends on whether they identify with the authority and believe the authority is right. In Milgram's studies, participants were told they were contributing to important science. Many may have obeyed not because they switched off their judgment, but because they believed in the goal.
 
-This is sometimes called **engaged followership**. It suggests the more worrying lesson is not that people are robots, but that they can do harm when they are persuaded it serves a worthy cause.
+This is sometimes called engaged followership. It suggests the more worrying lesson is not that people are robots, but that they can do harm when they are persuaded it serves a worthy cause.
 
 The same researchers applied this reading to the [Stanford Prison Experiment](post:stanford-prison-experiment), another famous study whose usual interpretation has been challenged.
 

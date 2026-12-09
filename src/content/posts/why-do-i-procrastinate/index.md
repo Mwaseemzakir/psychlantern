@@ -26,7 +26,7 @@ sources:
   - title: "Gollwitzer and Sheeran (2006). Implementation Intentions and Goal Achievement: A Meta-analysis of Effects and Processes. Advances in Experimental Social Psychology, 38."
     url: "https://doi.org/10.1016/S0065-2601(06)38002-1"
 ---
-If you keep putting things off even though you know it will make life harder later, you are not simply lazy and you probably do not need a better calendar. **Research describes procrastination as a way of managing emotions**: you delay a task to escape the bad feelings it brings up, and you get a little relief right now at the cost of your future self.
+If you keep putting things off even though you know it will make life harder later, you are not simply lazy and you probably do not need a better calendar. Research describes procrastination as a way of managing emotions: you delay a task to escape the bad feelings it brings up, and you get a little relief right now at the cost of your future self.
 
 Seeing it that way changes what actually helps.
 
@@ -46,7 +46,7 @@ In 2007 the psychologist Piers Steel published a large meta-analysis of the rese
 - **Task delay.** The further away the reward or deadline, the easier it is to delay.
 - **Self-efficacy.** People who doubt they can do a task well procrastinate more.
 - **Impulsiveness.** People who are more easily pulled toward immediate temptations procrastinate more.
-- **Conscientiousness**, and especially its parts: self-control, distractibility, organization and achievement motivation.
+- Conscientiousness, and especially its parts: self-control, distractibility, organization and achievement motivation.
 
 Some traits people often blame, such as rebelliousness and sensation seeking, showed only a weak connection.
 
@@ -58,15 +58,15 @@ Put the two lines of research together and a clear picture forms. You are most l
 
 It can feel as if procrastinating is harmless, or even that you work better under pressure. The research suggests otherwise.
 
-In a pair of studies of students, Dianne Tice and Roy Baumeister found that procrastinators reported **less stress and illness early in the semester** than other students. But by the end of term they reported **more stress and more illness**, were sicker overall, and **received lower grades on all assignments**. The short-term relief was real, and so were the long-term costs.
+In a pair of studies of students, Dianne Tice and Roy Baumeister found that procrastinators reported less stress and illness early in the semester than other students. But by the end of term they reported more stress and more illness, were sicker overall, and received lower grades on all assignments. The short-term relief was real, and so were the long-term costs.
 
-Procrastination is also linked to stress more generally. Across four samples of students and community adults, Fuschia Sirois found that people who procrastinate habitually tend to report more stress and lower **self-compassion**, and that lower self-compassion helped explain the link between procrastination and stress.
+Procrastination is also linked to stress more generally. Across four samples of students and community adults, Fuschia Sirois found that people who procrastinate habitually tend to report more stress and lower self-compassion, and that lower self-compassion helped explain the link between procrastination and stress.
 
 ## Why beating yourself up backfires
 
 If procrastination is driven by bad feelings, then feeling worse about procrastinating should not help, and the research backs that up.
 
-In a study of university students by Michael Wohl, Timothy Pychyl and Shannon Bennett, students who **forgave themselves** for procrastinating before their first exam tended to procrastinate **less** before the next one. The link ran through emotion: more self-forgiveness went with less negative feeling, and less negative feeling went with less procrastination.
+In a study of university students by Michael Wohl, Timothy Pychyl and Shannon Bennett, students who forgave themselves for procrastinating before their first exam tended to procrastinate less before the next one. The link ran through emotion: more self-forgiveness went with less negative feeling, and less negative feeling went with less procrastination.
 
 This was one study of students, using self-reported measures, so it shows a link rather than proof of cause. But it fits the mood-repair explanation: shame is another bad feeling to avoid, and avoidance is what procrastination is.
 

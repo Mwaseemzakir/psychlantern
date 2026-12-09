@@ -22,7 +22,7 @@ sources:
   - title: "The National Domestic Violence Hotline."
     url: "https://www.thehotline.org/"
 ---
-A trauma bond is **a strong emotional attachment to someone who is harming you**. It forms in abusive relationships through a repeating cycle: mistreatment, followed by moments of calm, kindness or affection, followed by more mistreatment. Those good moments make the bond stronger, which is why people often feel deeply attached to a partner, parent or boss who hurts them.
+A trauma bond is a strong emotional attachment to someone who is harming you. It forms in abusive relationships through a repeating cycle: mistreatment, followed by moments of calm, kindness or affection, followed by more mistreatment. Those good moments make the bond stronger, which is why people often feel deeply attached to a partner, parent or boss who hurts them.
 
 > If you are in danger right now, call your local emergency number. Our [crisis resources](/disclaimer/#crisis) list helplines in several countries.
 
@@ -30,7 +30,7 @@ The phrase has also picked up a looser everyday meaning: bonding with someone by
 
 ## How a trauma bond forms
 
-Psychology Today describes a trauma bond as resting on **a foundation of abuse**, which can include threats, manipulation, control, shaming, gaslighting and sabotage, mixed with **intermittent moments of calm and affection**. This pattern of highs and lows increases the victim's attachment to the abuser and helps keep the relationship going.
+Psychology Today describes a trauma bond as resting on a foundation of abuse, which can include threats, manipulation, control, shaming, gaslighting and sabotage, mixed with intermittent moments of calm and affection. This pattern of highs and lows increases the victim's attachment to the abuser and helps keep the relationship going.
 
 The key word is *intermittent*. If someone were cruel all the time, leaving would be an easier decision. Unpredictable kindness changes that. Each warm moment brings relief and hope that the "real" person is back, and the person being harmed may work harder and harder to earn those moments.
 
@@ -45,7 +45,7 @@ People who have been in these relationships often describe a cycle like this:
 
 The idea was tested by psychologists Donald Dutton and Susan Painter in 1993. They interviewed and assessed 75 women who had recently left abusive relationships, then followed up six months later.
 
-They found that two features of the relationship, **how intermittent the abuse was** and **how big the power imbalance was**, were linked to how strongly the women still felt attached to their former partner, as well as to trauma symptoms and self-esteem. After six months, attachment had dropped by about 27%. But the relationship factors (total abuse, intermittency and power imbalance) still accounted for **55% of the differences** in attachment at that point. The effects of the relationship lasted long after it ended.
+They found that two features of the relationship, how intermittent the abuse was and how big the power imbalance was, were linked to how strongly the women still felt attached to their former partner, as well as to trauma symptoms and self-esteem. After six months, attachment had dropped by about 27%. But the relationship factors (total abuse, intermittency and power imbalance) still accounted for 55% of the differences in attachment at that point. The effects of the relationship lasted long after it ended.
 
 This is one of the few direct studies of trauma bonding. Much of what is written about it online comes from therapists' experience rather than research, so it is worth treating detailed lists and "stages" with some caution. The core finding, that abuse mixed with unpredictable affection creates strong and lasting attachment, is the part with research behind it.
 

@@ -33,7 +33,7 @@ sources:
   - title: "Walker. The 4Fs: A Trauma Typology in Complex PTSD."
     url: "http://www.pete-walker.com/fourFs_TraumaTypologyComplexPTSD.htm"
 ---
-When you sense danger, your body reacts before you have time to think. **Fight** means confronting the threat, **flight** means escaping it, **freeze** means going still, and **fawn** means trying to appease the person who is threatening you.
+When you sense danger, your body reacts before you have time to think. Fight means confronting the threat, flight means escaping it, freeze means going still, and fawn means trying to appease the person who is threatening you.
 
 The first three are well established in research on humans and animals. The fourth, fawn, comes from clinical work with trauma survivors and has not been studied in the same way. Knowing which is which helps you make sense of your own reactions, and helps explain why "just fight back" or "just leave" is rarely as simple as it sounds.
 
@@ -41,12 +41,12 @@ The first three are well established in research on humans and animals. The four
 
 ## What happens in your body
 
-Harvard Health Publishing describes the chain of events like this. When your eyes or ears pick up something threatening, the **amygdala**, a brain area involved in processing emotions, sends a distress signal to the **hypothalamus**, which acts as a command center for the body.
+Harvard Health Publishing describes the chain of events like this. When your eyes or ears pick up something threatening, the amygdala, a brain area involved in processing emotions, sends a distress signal to the hypothalamus, which acts as a command center for the body.
 
 The hypothalamus works through the autonomic nervous system, which has two branches:
 
-- The **sympathetic** nervous system works like a gas pedal. It triggers the fight-or-flight response.
-- The **parasympathetic** nervous system works like a brake. It helps the body calm down after the danger has passed.
+- The sympathetic nervous system works like a gas pedal. It triggers the fight-or-flight response.
+- The parasympathetic nervous system works like a brake. It helps the body calm down after the danger has passed.
 
 When the gas pedal is pressed, the adrenal glands release epinephrine (adrenaline). Your heart beats faster and pushes blood to your muscles and vital organs. You breathe faster, your senses sharpen, and stored sugar and fat flood into your blood as fuel. All of this happens so quickly that you are not aware of it at first.
 
@@ -65,17 +65,17 @@ These are the classic responses, driven by the sympathetic "gas pedal". They are
 
 ### Freeze
 
-Freezing is often misunderstood as doing nothing. Research suggests otherwise. In a 2017 review, neuroscientist Karin Roelofs described freezing as **a brake on movement driven by the parasympathetic system**, with the heart rate slowing down rather than speeding up. She argued that freezing is **not a passive state**: it helps animals and people take in what is happening and prepare to act. Being able to shift flexibly from freezing to action matters for coping well with stress.
+Freezing is often misunderstood as doing nothing. Research suggests otherwise. In a 2017 review, neuroscientist Karin Roelofs described freezing as a brake on movement driven by the parasympathetic system, with the heart rate slowing down rather than speeding up. She argued that freezing is not a passive state: it helps animals and people take in what is happening and prepare to act. Being able to shift flexibly from freezing to action matters for coping well with stress.
 
 ### When freezing becomes shutdown
 
 A 2015 review by Kasia Kozlowska and colleagues described a wider "defense cascade" of responses that follow one another as danger increases:
 
-1. **Arousal**: the first alert that something is wrong.
-2. **Fight or flight**: active defense.
-3. **Freezing**: fight or flight put on hold.
-4. **Tonic immobility and collapsed immobility**: last-resort responses to inescapable threat, when active defense has failed. The body becomes rigid or goes limp.
-5. **Quiescent immobility**: a state of rest that supports recovery.
+1. Arousal: the first alert that something is wrong.
+2. Fight or flight: active defense.
+3. Freezing: fight or flight put on hold.
+4. Tonic immobility and collapsed immobility: last-resort responses to inescapable threat, when active defense has failed. The body becomes rigid or goes limp.
+5. Quiescent immobility: a state of rest that supports recovery.
 
 This matters because people who could not move or speak during an assault or accident sometimes blame themselves for not fighting back. The research describes these responses as automatic, hard-wired reactions, not choices.
 
@@ -83,7 +83,7 @@ The same review notes that, unlike most animals, people often do not return to t
 
 ### Fawn
 
-The fawn response comes from **psychotherapist Pete Walker**, who described it in his work on complex post-traumatic stress disorder (complex PTSD). In his model, people who experienced severe trauma or neglect as children may come to rely on one of four defensive styles, and he linked the fawn style with codependency: staying safe by pleasing others and giving up one's own needs.
+The fawn response comes from psychotherapist Pete Walker, who described it in his work on complex post-traumatic stress disorder (complex PTSD). In his model, people who experienced severe trauma or neglect as children may come to rely on one of four defensive styles, and he linked the fawn style with codependency: staying safe by pleasing others and giving up one's own needs.
 
 Fawning can look like:
 
@@ -102,7 +102,7 @@ A related idea that has been tested is "tend and befriend". In 2000, psychologis
 
 You cannot stop the first automatic reaction, but you can help your body shift from the gas pedal to the brake once you are safe. Harvard Health describes techniques used at the Benson-Henry Institute for Mind Body Medicine to bring on the "relaxation response", including:
 
-- **deep abdominal breathing**,
+- deep abdominal breathing,
 - focusing on a soothing word such as "calm",
 - picturing a peaceful scene,
 - repetitive prayer, yoga and tai chi.

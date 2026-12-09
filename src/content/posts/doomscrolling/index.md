@@ -27,31 +27,31 @@ sources:
   - title: "University of Florida News (2022). UF study finds 'doomscrolling' is a unique behavior."
     url: "https://news.ufl.edu/2022/01/doomscrolling"
 ---
-Doomscrolling is **compulsively scrolling through bad news**, refreshing feeds for the latest disaster, crisis or outrage, long after you have learned anything new, and often while feeling steadily worse.
+Doomscrolling is compulsively scrolling through bad news, refreshing feeds for the latest disaster, crisis or outrage, long after you have learned anything new, and often while feeling steadily worse.
 
 The word became widespread during 2020, but the habit is older than the name. Researchers have now started to study it, and their findings explain both why it is so hard to stop and why it is worth trying.
 
 ## What researchers have found
 
-In 2022, Bhakti Sharma, Susanna Lee and Benjamin Johnson at the University of Florida developed one of the first scientific measures of doomscrolling. They found it was **a distinct behavior**, not just a new name for being a "news junkie" or wanting to stay informed. It was linked to traits such as **neuroticism** (a tendency toward negative emotions) and lower **conscientiousness**, and to less positive mood.
+In 2022, Bhakti Sharma, Susanna Lee and Benjamin Johnson at the University of Florida developed one of the first scientific measures of doomscrolling. They found it was a distinct behavior, not just a new name for being a "news junkie" or wanting to stay informed. It was linked to traits such as neuroticism (a tendency toward negative emotions) and lower conscientiousness, and to less positive mood.
 
 Their study was a survey, so it shows associations, not cause and effect. But other research has tested the effect directly.
 
 ### A few minutes is enough to lower your mood
 
-In 2021, Kathryn Buchanan, Lara Aknin, Shanmukh Lotun and Gillian Sandstrom ran two experiments during the COVID-19 pandemic. Participants spent **2 to 4 minutes** reading real COVID-related news on a Twitter feed or watching a YouTube video about it.
+In 2021, Kathryn Buchanan, Lara Aknin, Shanmukh Lotun and Gillian Sandstrom ran two experiments during the COVID-19 pandemic. Participants spent 2 to 4 minutes reading real COVID-related news on a Twitter feed or watching a YouTube video about it.
 
-Compared with people who saw nothing, those exposed to the negative news had **lower positive mood** straight afterward, and in one study **less optimism**. People who instead read stories about **acts of kindness** during the pandemic did not show the same drop.
+Compared with people who saw nothing, those exposed to the negative news had lower positive mood straight afterward, and in one study less optimism. People who instead read stories about acts of kindness during the pandemic did not show the same drop.
 
-The authors' point was not that all social media is harmful. It was that **what** you scroll matters, and that even brief exposure to bad news takes a toll.
+The authors' point was not that all social media is harmful. It was that what you scroll matters, and that even brief exposure to bad news takes a toll.
 
 ## Why bad news is so hard to put down
 
 ### Our attention is tuned to threats
 
-Humans pay more attention to negative information than to positive information, a pattern often called **negativity bias**. Noticing danger quickly would have helped our ancestors survive, so it makes sense that threats grab our attention.
+Humans pay more attention to negative information than to positive information, a pattern often called negativity bias. Noticing danger quickly would have helped our ancestors survive, so it makes sense that threats grab our attention.
 
-News and social media reflect this. In 2023, a team led by Claire Robertson analyzed more than **22,000 experiments** run by the news website Upworthy, which tested different headlines for the same story. Headlines with **more negative words got more clicks**, while positive words reduced clicks. What we click on shapes what gets published, which feeds us more of the same.
+News and social media reflect this. In 2023, a team led by Claire Robertson analyzed more than 22,000 experiments run by the news website Upworthy, which tested different headlines for the same story. Headlines with more negative words got more clicks, while positive words reduced clicks. What we click on shapes what gets published, which feeds us more of the same.
 
 ### Feeds have no ending
 

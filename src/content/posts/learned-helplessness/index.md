@@ -24,9 +24,9 @@ sources:
   - title: "Maier and Seligman (2016). Learned helplessness at fifty: Insights from neuroscience. Psychological Review, 123(4), 349 to 367."
     url: "https://doi.org/10.1037/rev0000033"
 ---
-Learned helplessness is **a state of giving up after repeated experiences in which nothing you did seemed to change the outcome**. Having learned that effort does not matter, people (and animals) stop trying, even when a way out becomes available.
+Learned helplessness is a state of giving up after repeated experiences in which nothing you did seemed to change the outcome. Having learned that effort does not matter, people (and animals) stop trying, even when a way out becomes available.
 
-The idea, developed by psychologists Martin Seligman and Steven Maier in the 1960s, became one of the most influential in psychology and was used to help explain depression. Fifty years later, the same two researchers concluded that the original theory had got the mechanism **backwards**. Both versions are worth knowing, because the newer one points to a more hopeful lesson.
+The idea, developed by psychologists Martin Seligman and Steven Maier in the 1960s, became one of the most influential in psychology and was used to help explain depression. Fifty years later, the same two researchers concluded that the original theory had got the mechanism backwards. Both versions are worth knowing, because the newer one points to a more hopeful lesson.
 
 > If you feel hopeless or unable to cope, please reach out for support. Our [crisis resources](/disclaimer/#crisis) list helplines in several countries.
 
@@ -34,22 +34,22 @@ The idea, developed by psychologists Martin Seligman and Steven Maier in the 196
 
 The first studies, published in 1967, were with dogs. Dogs were placed in a harness and given electric shocks under one of two conditions:
 
-- One group could **stop the shock by pressing a panel**.
-- A second group received exactly the same shocks, but **nothing they did could stop them**.
+- One group could stop the shock by pressing a panel.
+- A second group received exactly the same shocks, but nothing they did could stop them.
 
-Later, the dogs were placed in a "shuttle box", where they could escape a shock simply by jumping over a low barrier. Dogs that had been able to control the earlier shocks quickly learned to escape. Dogs that had experienced uncontrollable shocks showed profound problems learning to escape, and typically **did not even try**.
+Later, the dogs were placed in a "shuttle box", where they could escape a shock simply by jumping over a low barrier. Dogs that had been able to control the earlier shocks quickly learned to escape. Dogs that had experienced uncontrollable shocks showed profound problems learning to escape, and typically did not even try.
 
-Seligman and Maier also found something important: dogs that first had a chance to learn escape in the shuttle box were **protected** against this effect later.
+Seligman and Maier also found something important: dogs that first had a chance to learn escape in the shuttle box were protected against this effect later.
 
 ## The original explanation
 
-Seligman and Maier's explanation was that the dogs had **learned that outcomes were independent of their behavior**: that nothing they did mattered. That learning, they argued, undermined any motivation to try.
+Seligman and Maier's explanation was that the dogs had learned that outcomes were independent of their behavior: that nothing they did mattered. That learning, they argued, undermined any motivation to try.
 
 The pattern was soon shown in people. In 1975, Donald Hiroto and Seligman ran experiments with college students using milder setbacks, such as an unpleasant noise they could not stop or puzzles that had no solution. Afterward, these students did worse at escaping a noise they *could* stop and at solving anagrams. Helplessness from one kind of task carried over to another.
 
 ## The theory goes human: explanations matter
 
-People do not just experience setbacks. They explain them. In 1978, Lyn Abramson, Seligman and John Teasdale revised the theory to account for this. They argued that when people notice they have no control, they look for a cause, and **how they explain it shapes what happens next**:
+People do not just experience setbacks. They explain them. In 1978, Lyn Abramson, Seligman and John Teasdale revised the theory to account for this. They argued that when people notice they have no control, they look for a cause, and how they explain it shapes what happens next:
 
 | Dimension | Explanation that deepens helplessness | Explanation that limits it |
 |---|---|---|
@@ -60,15 +60,15 @@ People do not just experience setbacks. They explain them. In 1978, Lyn Abramson
 According to the reformulated theory, explanations that are stable and global make helplessness long-lasting and widespread, and internal explanations are the ones that lower self-esteem. 
 ## Fifty years later: the theory turned on its head
 
-In 2016, Maier and Seligman published a review in *Psychological Review* called "Learned helplessness at fifty". Drawing on decades of brain research, they wrote that **the original theory got it backwards**.
+In 2016, Maier and Seligman published a review in *Psychological Review* called "Learned helplessness at fifty". Drawing on decades of brain research, they wrote that the original theory got it backwards.
 
 Their updated account:
 
-- **Passivity is not learned.** Giving up in response to prolonged, unpleasant events is the brain's **default, unlearned reaction**. It is driven by activity in an area of the brainstem called the dorsal raphe nucleus.
+- **Passivity is not learned.** Giving up in response to prolonged, unpleasant events is the brain's default, unlearned reaction. It is driven by activity in an area of the brainstem called the dorsal raphe nucleus.
 - **What is learned is control.** When an animal detects that it *can* influence what is happening, a part of the prefrontal cortex switches off that default passivity.
 - **Expecting control can be learned too.** Experiences of control can change brain pathways so that an animal comes to expect control in new situations.
 
-In plain terms: we do not learn to be helpless. We start out prone to helplessness when bad things go on and on, and **we learn that we can make a difference**. The authors suggested this may have important implications for how depression is treated.
+In plain terms: we do not learn to be helpless. We start out prone to helplessness when bad things go on and on, and we learn that we can make a difference. The authors suggested this may have important implications for how depression is treated.
 
 This also explains the protective effect seen in 1967. The dogs that had first learned they could escape had already learned control, which shielded them later.
 
@@ -84,7 +84,7 @@ Learned helplessness overlaps with other experiences covered on this site. Chron
 
 ## How to rebuild a sense of control
 
-The updated theory suggests the answer is not simply to "think positively", but to **build real experiences of influence**. Some practical steps:
+The updated theory suggests the answer is not simply to "think positively", but to build real experiences of influence. Some practical steps:
 
 **Start with something small you can control.** A short walk, one tidy drawer, one email sent. Completing small actions gives the brain direct evidence that your behavior affects outcomes.
 

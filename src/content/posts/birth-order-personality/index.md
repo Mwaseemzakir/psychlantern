@@ -38,20 +38,20 @@ In 2015, two independent research teams published the largest tests of the idea 
 
 ### 20,000 people in three countries
 
-Julia Rohrer, Boris Egloff and Stefan Schmukle at the University of Leipzig and the University of Mainz analyzed data from **20,186 people** in national surveys from the **United States, Great Britain and Germany**. They compared people across families and also compared siblings within the same family.
+Julia Rohrer, Boris Egloff and Stefan Schmukle at the University of Leipzig and the University of Mainz analyzed data from 20,186 people in national surveys from the United States, Great Britain and Germany. They compared people across families and also compared siblings within the same family.
 
-They found **no effect of birth order on extraversion, emotional stability, agreeableness, conscientiousness or imagination**, the main dimensions of the [Big Five personality traits](post:big-five-personality-traits).
+They found no effect of birth order on extraversion, emotional stability, agreeableness, conscientiousness or imagination, the main dimensions of the [Big Five personality traits](post:big-five-personality-traits).
 
 They did find two small effects:
 
-- A small decline in **measured intelligence** from older to younger siblings.
-- A small decline in **self-reported intellect** (how clever and curious people saw themselves), by about a tenth of a standard deviation per step down in birth order. This held even after accounting for measured intelligence.
+- A small decline in measured intelligence from older to younger siblings.
+- A small decline in self-reported intellect (how clever and curious people saw themselves), by about a tenth of a standard deviation per step down in birth order. This held even after accounting for measured intelligence.
 
 ### 377,000 American students
 
-Rodica Damian and Brent Roberts at the University of Illinois used data from **Project Talent**, a 1960 survey of about **377,000 US high school students**. They controlled for factors that can distort birth order comparisons, such as family size, family wealth and the students' ages.
+Rodica Damian and Brent Roberts at the University of Illinois used data from Project Talent, a 1960 survey of about 377,000 US high school students. They controlled for factors that can distort birth order comparisons, such as family size, family wealth and the students' ages.
 
-Firstborns were, on average, slightly more extraverted, agreeable and conscientious and slightly less anxious. But the average link between birth order and personality was a correlation of just **0.02**, which Roberts described as "infinitesimally small". Firstborns scored about **one IQ point** higher, a difference the researchers called statistically significant but meaningless.
+Firstborns were, on average, slightly more extraverted, agreeable and conscientious and slightly less anxious. But the average link between birth order and personality was a correlation of just 0.02, which Roberts described as "infinitesimally small". Firstborns scored about one IQ point higher, a difference the researchers called statistically significant but meaningless.
 
 ## Why the stereotypes feel true
 

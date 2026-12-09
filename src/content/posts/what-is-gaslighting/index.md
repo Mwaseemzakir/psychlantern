@@ -99,8 +99,8 @@ Most writing about gaslighting focuses on partners, and that is where the resear
 
 If something in this article sounds familiar, you do not have to be certain it is gaslighting before you talk to someone.
 
-- **Talk to someone you trust** outside the relationship. A second perspective can help when you are unsure of your own.
+- Talk to someone you trust outside the relationship. A second perspective can help when you are unsure of your own.
 - **Keep your own record.** Some people find it helpful to write down what happened, with dates, privately and somewhere the other person cannot access.
 - **Talk to a professional.** A counselor or therapist can help you make sense of what is happening and what you want to do.
 - **Contact a domestic violence service.** In the United States, The National Domestic Violence Hotline is available by calling 1-800-799-7233, texting START to 88788, or chatting online at thehotline.org. Elsewhere, local services can help even if you are not sure the situation counts as abuse.
-- **If you are in immediate danger**, call your local emergency number. See our [crisis resources](/disclaimer/#crisis) for helplines in several countries.
+- If you are in immediate danger, call your local emergency number. See our [crisis resources](/disclaimer/#crisis) for helplines in several countries.

@@ -29,7 +29,7 @@ sources:
   - title: "Loftus and Palmer (1974). Reconstruction of automobile destruction: An example of the interaction between language and memory. Journal of Verbal Learning and Verbal Behavior, 13(5), 585 to 589."
     url: "https://doi.org/10.1016/S0022-5371(74)80011-3"
 ---
-The Mandela effect is **when lots of people share the same false memory**: not a vague one, but the same specific wrong detail. Ask people to picture Mr. Monopoly and many will see a monocle. He has never had one.
+The Mandela effect is when lots of people share the same false memory: not a vague one, but the same specific wrong detail. Ask people to picture Mr. Monopoly and many will see a monocle. He has never had one.
 
 The name was coined by Fiona Broome after she discovered that many people, like her, remembered Nelson Mandela dying in prison in the 1980s. In fact he was released in 1990, became South Africa's president, and died in 2013.
 
@@ -51,7 +51,7 @@ The correct answers are no, no, no (one lower leg is silver), no, and no. If you
 
 Psychologists Deepasri Prasad and Wilma Bainbridge at the University of Chicago ran a set of studies published in *Psychological Science* in 2022.
 
-In the main study, 100 people were shown 40 well-known icons, each in three versions: the real one and two subtly altered ones. Their job was to pick the correct version. For **7 of the 40 icons**, people picked the same wrong version more often than the right one: C-3PO, the Fruit of the Loom logo, Curious George, Mr. Monopoly, Pikachu, the Volkswagen logo and Waldo from *Where's Waldo?*
+In the main study, 100 people were shown 40 well-known icons, each in three versions: the real one and two subtly altered ones. Their job was to pick the correct version. For 7 of the 40 icons, people picked the same wrong version more often than the right one: C-3PO, the Fruit of the Loom logo, Curious George, Mr. Monopoly, Pikachu, the Volkswagen logo and Waldo from *Where's Waldo?*
 
 Three findings stand out:
 
@@ -75,13 +75,13 @@ What the study rules out is the comforting idea that people simply did not look 
 
 ## How memories get rewritten
 
-The Mandela effect makes more sense once you know a basic fact from memory research: **remembering is rebuilding**. Your brain does not store a perfect recording and play it back. It stores key pieces and reconstructs the rest each time, using what you know and what you have heard since.
+The Mandela effect makes more sense once you know a basic fact from memory research: remembering is rebuilding. Your brain does not store a perfect recording and play it back. It stores key pieces and reconstructs the rest each time, using what you know and what you have heard since.
 
-The classic demonstration is a 1974 study by Elizabeth Loftus and John Palmer. People watched films of car crashes and then estimated how fast the cars were going. The only difference between groups was one word in the question. Asked how fast the cars were going when they **"smashed into"** each other, people gave higher speeds than when asked about cars that **"hit"** each other.
+The classic demonstration is a 1974 study by Elizabeth Loftus and John Palmer. People watched films of car crashes and then estimated how fast the cars were going. The only difference between groups was one word in the question. Asked how fast the cars were going when they "smashed into" each other, people gave higher speeds than when asked about cars that "hit" each other.
 
 A week later, the same people were asked whether they had seen broken glass. There was none in the film. People who had been asked the "smashed" question were more than twice as likely to say yes. A single word had changed the memory itself.
 
-This is called the **misinformation effect**: what you learn after an event can blend into your memory of it. Online, a false detail can be repeated thousands of times, which may help explain why some shared errors spread.
+This is called the misinformation effect: what you learn after an event can blend into your memory of it. Online, a false detail can be repeated thousands of times, which may help explain why some shared errors spread.
 
 ## What it means for you
 

@@ -28,7 +28,7 @@ sources:
   - title: "Haslam and Reicher (2012). Contesting the 'Nature' of Conformity: What Milgram and Zimbardo's Studies Really Show. PLoS Biology, 10(11), e1001426."
     url: "https://doi.org/10.1371/journal.pbio.1001426"
 ---
-The Stanford Prison Experiment was a **1971 study in which college students were randomly assigned to play prison guards or prisoners in a mock jail** in the basement of Stanford University's psychology building. It was led by psychologist Philip Zimbardo. Planned to last two weeks, it was stopped after six days, after some guards became abusive and some prisoners showed signs of extreme stress.
+The Stanford Prison Experiment was a 1971 study in which college students were randomly assigned to play prison guards or prisoners in a mock jail in the basement of Stanford University's psychology building. It was led by psychologist Philip Zimbardo. Planned to last two weeks, it was stopped after six days, after some guards became abusive and some prisoners showed signs of extreme stress.
 
 For decades it was taught as proof that ordinary people turn cruel when you put them in a powerful role. Since then, archive material and interviews with participants have raised serious doubts about that conclusion. Here is what happened, what was found later, and what is left of the lesson.
 
@@ -42,7 +42,7 @@ The study was ended on the sixth day.
 
 ## The story it came to tell
 
-The lesson drawn from the study was a "situational" one: that **the power of a situation and a role can overwhelm individual character**. You do not need bad people to get abuse, the argument went. You need a bad system. The study became a fixture of introductory textbooks and of public discussions about prisons, policing and institutional abuse.
+The lesson drawn from the study was a "situational" one: that the power of a situation and a role can overwhelm individual character. You do not need bad people to get abuse, the argument went. You need a bad system. The study became a fixture of introductory textbooks and of public discussions about prisons, policing and institutional abuse.
 
 ## What later investigations found
 
@@ -62,7 +62,7 @@ His findings also support an older criticism about "demand characteristics": clu
 
 In 2007, Thomas Carnahan and Sam McFarland ran a simple test. They placed two almost identical newspaper ads, one for "a psychological study of prison life", as in the original, and one for "a psychological study", with the prison wording removed.
 
-People who answered the prison-life ad scored **higher on aggressiveness, authoritarianism, Machiavellianism, narcissism and social dominance**, and lower on empathy and altruism. The authors were careful to say that the consequences for the original study are a matter of conjecture. But it suggests the volunteers may not have been a neutral sample, and that personality and situation may have worked together.
+People who answered the prison-life ad scored higher on aggressiveness, authoritarianism, Machiavellianism, narcissism and social dominance, and lower on empathy and altruism. The authors were careful to say that the consequences for the original study are a matter of conjecture. But it suggests the volunteers may not have been a neutral sample, and that personality and situation may have worked together.
 
 ### Zimbardo's response
 
@@ -72,7 +72,7 @@ Zimbardo published a detailed reply on the study website. He argued that not eve
 
 The study has never been exactly repeated, for ethical reasons. The closest attempt was the BBC Prison Study in 2002, run by psychologists Stephen Reicher and Alex Haslam with an independent ethics committee watching.
 
-In their study, the guards **did not automatically become tyrannical**. Many were uncomfortable with their power. The prisoners, by contrast, developed a strong shared identity and successfully challenged the guards. Reicher and Haslam concluded that people do not slip mindlessly into roles. How they behave depends on whether they identify with their group and its leaders, and on what that group stands for.
+In their study, the guards did not automatically become tyrannical. Many were uncomfortable with their power. The prisoners, by contrast, developed a strong shared identity and successfully challenged the guards. Reicher and Haslam concluded that people do not slip mindlessly into roles. How they behave depends on whether they identify with their group and its leaders, and on what that group stands for.
 
 In a 2012 paper, Haslam and Reicher applied the same reading to both Zimbardo's study and Stanley Milgram's famous obedience experiments. Their argument: harmful behavior in these studies looks less like blind conformity and more like "engaged followership", where people act because they believe in what their leaders are trying to achieve.
 

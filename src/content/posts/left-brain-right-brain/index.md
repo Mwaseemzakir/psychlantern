@@ -24,17 +24,17 @@ sources:
   - title: "Dekker, Lee, Howard-Jones and Jolles (2012). Neuromyths in Education: Prevalence and Predictors of Misconceptions among Teachers. Frontiers in Psychology, 3, 429."
     url: "https://doi.org/10.3389/fpsyg.2012.00429"
 ---
-The idea that people are either "left-brained" (logical, analytical, verbal) or "right-brained" (creative, intuitive, artistic) is **a myth, built on a real discovery**. The two halves of the brain do specialize in some tasks. But brain imaging research has found no evidence that individuals rely more on one whole hemisphere than the other, or that this explains personality or learning style.
+The idea that people are either "left-brained" (logical, analytical, verbal) or "right-brained" (creative, intuitive, artistic) is a myth, built on a real discovery. The two halves of the brain do specialize in some tasks. But brain imaging research has found no evidence that individuals rely more on one whole hemisphere than the other, or that this explains personality or learning style.
 
 The myth is everywhere: in personality quizzes, career advice and even classrooms. Here is where it came from, what the research actually shows, and why it matters.
 
 ## Where the idea came from
 
-The story begins with **split-brain research** in the 1960s. Some people with severe epilepsy had surgery to cut the corpus callosum, the thick bundle of fibers connecting the two hemispheres, to stop seizures spreading. Because the two halves could no longer share information directly, researchers could study what each side did on its own.
+The story begins with split-brain research in the 1960s. Some people with severe epilepsy had surgery to cut the corpus callosum, the thick bundle of fibers connecting the two hemispheres, to stop seizures spreading. Because the two halves could no longer share information directly, researchers could study what each side did on its own.
 
-Psychologist Roger Sperry led much of this work, with Michael Gazzaniga and Joseph Bogen. In 1981, Sperry shared the Nobel Prize in Physiology or Medicine **"for his discoveries concerning the functional specialization of the cerebral hemispheres"**.
+Psychologist Roger Sperry led much of this work, with Michael Gazzaniga and Joseph Bogen. In 1981, Sperry shared the Nobel Prize in Physiology or Medicine "for his discoveries concerning the functional specialization of the cerebral hemispheres".
 
-In a 2005 review marking 45 years of split-brain research, Gazzaniga described how these studies opened new frontiers and gave rise to much of what we know about how the hemispheres **specialize and also work together**, including the role of the corpus callosum in our sense of an integrated self.
+In a 2005 review marking 45 years of split-brain research, Gazzaniga described how these studies opened new frontiers and gave rise to much of what we know about how the hemispheres specialize and also work together, including the role of the corpus callosum in our sense of an integrated self.
 
 Somewhere between the lab and popular culture, that careful work turned into a simple story: two brains, two personalities, and each of us ruled by one.
 
@@ -42,21 +42,21 @@ Somewhere between the lab and popular culture, that careful work turned into a s
 
 Some functions really are lateralized, meaning one side does more of the work:
 
-- **Language** relies more on areas in the left hemisphere for most people, including Broca's and Wernicke's areas.
-- **Attention to space** and some aspects of visual processing rely more on the right hemisphere.
+- Language relies more on areas in the left hemisphere for most people, including Broca's and Wernicke's areas.
+- Attention to space and some aspects of visual processing rely more on the right hemisphere.
 
 But "relies more on" is very different from "is controlled by". Both hemispheres contribute to almost everything you do, and in a healthy brain they communicate constantly through the corpus callosum.
 
 ## What brain scans show about people
 
-In 2013, Jared Nielsen and colleagues at the University of Utah tested the left-brain/right-brain idea directly. They analyzed resting brain scans from **1,011 people aged 7 to 29**, measuring how strongly connections in each part of the brain were lateralized.
+In 2013, Jared Nielsen and colleagues at the University of Utah tested the left-brain/right-brain idea directly. They analyzed resting brain scans from 1,011 people aged 7 to 29, measuring how strongly connections in each part of the brain were lateralized.
 
 Their findings:
 
-- They did find **lateralized hubs**, consistent with known specialization. Left-side hubs included language areas and parts of the brain's "default mode network". Right-side hubs included areas involved in attention.
-- But lateralization was a **local property of specific brain networks**, not a feature of the whole brain.
-- Their data were **not consistent with people having a "left-brained" or "right-brained" brain overall**. Someone with a strongly left-lateralized language network was not more left-lateralized everywhere else.
-- There were small increases in lateralization with age, and **no differences between males and females**.
+- They did find lateralized hubs, consistent with known specialization. Left-side hubs included language areas and parts of the brain's "default mode network". Right-side hubs included areas involved in attention.
+- But lateralization was a local property of specific brain networks, not a feature of the whole brain.
+- Their data were not consistent with people having a "left-brained" or "right-brained" brain overall. Someone with a strongly left-lateralized language network was not more left-lateralized everywhere else.
+- There were small increases in lateralization with age, and no differences between males and females.
 
 In short: your brain has specialized regions on both sides, and everyone uses both.
 
@@ -64,13 +64,13 @@ In short: your brain has specialized regions on both sides, and everyone uses bo
 
 It might seem harmless to call yourself "right-brained". But the myth can shape decisions.
 
-In 2012, Sanne Dekker and colleagues surveyed 242 teachers in the UK and the Netherlands who were interested in how neuroscience applies to learning. On average, the teachers **believed 49% of the brain myths** in the survey, especially myths linked to commercial education programs. Surprisingly, teachers who knew more about the brain in general were **more** likely to believe the myths, not less. The authors suggested that enthusiasm for neuroscience can make it hard to tell real findings from pseudoscience.
+In 2012, Sanne Dekker and colleagues surveyed 242 teachers in the UK and the Netherlands who were interested in how neuroscience applies to learning. On average, the teachers believed 49% of the brain myths in the survey, especially myths linked to commercial education programs. Surprisingly, teachers who knew more about the brain in general were more likely to believe the myths, not less. The authors suggested that enthusiasm for neuroscience can make it hard to tell real findings from pseudoscience.
 
 When ideas like left- and right-brain learners make their way into classrooms or workplaces, they can lead people to:
 
-- **label children** as "not creative" or "not logical",
-- **avoid whole subjects** because they believe their brain is not built for them,
-- **spend money** on programs that promise to balance or train one hemisphere.
+- label children as "not creative" or "not logical",
+- avoid whole subjects because they believe their brain is not built for them,
+- spend money on programs that promise to balance or train one hemisphere.
 
 ## Logic and creativity are not opposites
 

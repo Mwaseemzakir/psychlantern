@@ -43,10 +43,10 @@ A 2008 review in the *Annual Review of Psychology* by Mayer and colleagues descr
 
 ## Two very different meanings of "EQ"
 
-This is where much of the confusion comes from. The APA notes that Goleman, in popularizing the idea, **altered the definition to include many personality variables**, such as the traits measured by the [Big Five](post:big-five-personality-traits). As a result, "emotional intelligence" now refers to two different kinds of thing:
+This is where much of the confusion comes from. The APA notes that Goleman, in popularizing the idea, altered the definition to include many personality variables, such as the traits measured by the [Big Five](post:big-five-personality-traits). As a result, "emotional intelligence" now refers to two different kinds of thing:
 
-- **Ability EI** treats emotional intelligence as a skill, a bit like a kind of intelligence. It is measured with tests that have right and wrong answers, such as identifying the emotion in a face.
-- **"Mixed" EI** is a broader bundle that includes many personality traits as well as emotional skills. It is usually measured with self-report questionnaires that ask how you see yourself.
+- Ability EI treats emotional intelligence as a skill, a bit like a kind of intelligence. It is measured with tests that have right and wrong answers, such as identifying the emotion in a face.
+- "Mixed" EI is a broader bundle that includes many personality traits as well as emotional skills. It is usually measured with self-report questionnaires that ask how you see yourself.
 
 A 2010 meta-analysis by Dana Joseph and Daniel Newman found that ability EI overlaps meaningfully with established traits and abilities: the skill of perceiving emotions related to conscientiousness, understanding emotions to general mental ability, and managing emotions to emotional stability.
 
@@ -57,13 +57,13 @@ So when an online quiz gives you an "EQ score", it is usually measuring how you 
 The honest answer is: sometimes, and less than popular books claim.
 
 - Mayer and colleagues' review reports that EI measures are related to social outcomes, performance, and psychological and physical well-being.
-- But Joseph and Newman's meta-analysis found that the link between ability EI and **job performance is inconsistent**. It predicted better performance in jobs with high "emotional labor", such as roles where you manage your emotions for customers or patients, but **worse** performance in jobs with low emotional labor.
+- But Joseph and Newman's meta-analysis found that the link between ability EI and job performance is inconsistent. It predicted better performance in jobs with high "emotional labor", such as roles where you manage your emotions for customers or patients, but worse performance in jobs with low emotional labor.
 
 The authors even refer to "the EI fad in personnel selection". In other words, emotional skills clearly matter in some work and relationships, but they are not a magic predictor of success everywhere.
 
 ## Can emotional intelligence be improved?
 
-Yes, there is good reason to think so. In a 2019 meta-analysis, Victoria Mattingly and Kurt Kraiger looked at 58 studies of emotional intelligence training programs. They found a **moderate positive effect** on EI scores, similar to the effects of other skill-training programs. The effect held for men and women and for both ability and mixed measures.
+Yes, there is good reason to think so. In a 2019 meta-analysis, Victoria Mattingly and Kurt Kraiger looked at 58 studies of emotional intelligence training programs. They found a moderate positive effect on EI scores, similar to the effects of other skill-training programs. The effect held for men and women and for both ability and mixed measures.
 
 One caution from the same study: effects were larger in published studies than in unpublished dissertations, a sign that the true effect may be somewhat smaller than the published research alone suggests.
 

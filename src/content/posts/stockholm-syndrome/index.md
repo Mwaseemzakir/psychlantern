@@ -24,17 +24,17 @@ sources:
   - title: "Sveriges Radio. The Stockholm syndrome."
     url: "https://sverigesradio.se/artikel/3254778"
 ---
-Stockholm syndrome is **the idea that hostages can come to sympathize with, defend or even feel affection for their captors**. The term is used widely, not just for kidnappings but for people who stay loyal to abusive partners, parents or employers.
+Stockholm syndrome is the idea that hostages can come to sympathize with, defend or even feel affection for their captors. The term is used widely, not just for kidnappings but for people who stay loyal to abusive partners, parents or employers.
 
-It is one of the most famous terms in popular psychology. It is also **not a recognized diagnosis**, it has very little research behind it, and the story it is named after is more complicated than the usual telling. The behavior it points to is real, though, and there are better ways to understand it.
+It is one of the most famous terms in popular psychology. It is also not a recognized diagnosis, it has very little research behind it, and the story it is named after is more complicated than the usual telling. The behavior it points to is real, though, and there are better ways to understand it.
 
 ## Where the name came from
 
-On **August 23, 1973**, a man walked into the Kreditbanken bank at Norrmalmstorg square in central Stockholm and took four employees hostage. A second man, an imprisoned criminal, was brought to join him. The standoff lasted **six days**, with the hostages held for much of it in the bank's vault.
+On August 23, 1973, a man walked into the Kreditbanken bank at Norrmalmstorg square in central Stockholm and took four employees hostage. A second man, an imprisoned criminal, was brought to join him. The standoff lasted six days, with the hostages held for much of it in the bank's vault.
 
-During and after the siege, the hostages appeared to side with their captors. One of them, **Kristin Enmark**, phoned Sweden's prime minister, Olof Palme, from the vault. She told him she was not afraid of the robbers but of the police, and asked to be allowed to leave with the robbers.
+During and after the siege, the hostages appeared to side with their captors. One of them, Kristin Enmark, phoned Sweden's prime minister, Olof Palme, from the vault. She told him she was not afraid of the robbers but of the police, and asked to be allowed to leave with the robbers.
 
-Swedish psychiatrist **Nils Bejerot**, who advised the police, described the hostages' reaction as a kind of syndrome. The label, first "Norrmalmstorg syndrome", later became known around the world as **Stockholm syndrome**.
+Swedish psychiatrist Nils Bejerot, who advised the police, described the hostages' reaction as a kind of syndrome. The label, first "Norrmalmstorg syndrome", later became known around the world as Stockholm syndrome.
 
 ## The other side of the story
 
@@ -46,12 +46,12 @@ Critics point out that the hostages had reason to fear that a police assault cou
 
 Very little. In 2008, a team led by Michael Namnyak reviewed the scientific literature for the journal *Acta Psychiatrica Scandinavica*. Their conclusions:
 
-- There is **little published academic research** on Stockholm syndrome.
-- It is **not described in any international classification system** of psychiatric conditions.
+- There is little published academic research on Stockholm syndrome.
+- It is not described in any international classification system of psychiatric conditions.
 - There are no agreed criteria for diagnosing it.
-- Media reports of famous cases share similarities, but the authors noted this may reflect **reporting and publication bias**: the dramatic cases get attention, while the many hostages who never bonded with their captors do not.
+- Media reports of famous cases share similarities, but the authors noted this may reflect reporting and publication bias: the dramatic cases get attention, while the many hostages who never bonded with their captors do not.
 
-The FBI's view is similar. A 2007 article in the *FBI Law Enforcement Bulletin* by researchers working with hostage negotiators described Stockholm syndrome as **rare**, noting that the conditions thought to produce it seldom occur in real hostage situations.
+The FBI's view is similar. A 2007 article in the *FBI Law Enforcement Bulletin* by researchers working with hostage negotiators described Stockholm syndrome as rare, noting that the conditions thought to produce it seldom occur in real hostage situations.
 
 ## Why people do bond with those who harm them
 
@@ -70,8 +70,8 @@ Calling someone's behavior "Stockholm syndrome" can do harm. It suggests the per
 
 If someone you know seems loyal to a person who is hurting them, it helps to:
 
-- **Avoid ultimatums or ridicule**, which can push them closer to the other person.
-- **Stay in contact** and keep being someone they can talk to.
-- **Focus on their safety and their choices**, not on the label.
+- Avoid ultimatums or ridicule, which can push them closer to the other person.
+- Stay in contact and keep being someone they can talk to.
+- Focus on their safety and their choices, not on the label.
 
 If you are in a relationship where you feel controlled or afraid, you are not to blame for the attachment you feel. Specialist domestic abuse services can help you think through your options safely. If you are in danger right now, call your local emergency number, and see our [crisis resources](/disclaimer/#crisis) for helplines in several countries.

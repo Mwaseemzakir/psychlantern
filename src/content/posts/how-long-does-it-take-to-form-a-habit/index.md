@@ -23,7 +23,7 @@ sources:
   - title: "Gollwitzer and Sheeran (2006). Implementation Intentions and Goal Achievement: A Meta-analysis of Effects and Processes. Advances in Experimental Social Psychology, 38."
     url: "https://doi.org/10.1016/S0065-2601(06)38002-1"
 ---
-The short answer: for a simple daily action, expect **around two months**, but it can take anywhere from a few weeks to most of a year. The famous "21 days" figure is not based on research. The number you will see most often, 66 days, comes from a real study, but it is an average across people whose results varied hugely.
+The short answer: for a simple daily action, expect around two months, but it can take anywhere from a few weeks to most of a year. The famous "21 days" figure is not based on research. The number you will see most often, 66 days, comes from a real study, but it is an average across people whose results varied hugely.
 
 Knowing what that number actually measures, and what made some people faster than others, is more useful than the number itself.
 

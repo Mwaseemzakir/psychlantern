@@ -26,7 +26,7 @@ sources:
   - title: "Kenrick, Griskevicius, Neuberg and Schaller (2010). Renovating the Pyramid of Needs: Contemporary Extensions Built Upon Ancient Foundations. Perspectives on Psychological Science, 5(3), 292 to 314."
     url: "https://doi.org/10.1177/1745691610369469"
 ---
-**Maslow's hierarchy of needs** is a theory of motivation proposed by the psychologist Abraham Maslow in 1943. It says people have five kinds of basic needs, arranged roughly in order of priority:
+Maslow's hierarchy of needs is a theory of motivation proposed by the psychologist Abraham Maslow in 1943. It says people have five kinds of basic needs, arranged roughly in order of priority:
 
 1. **Physiological needs:** food, water, sleep and other bodily needs.
 2. **Safety needs:** security, stability and protection from harm.
@@ -40,7 +40,7 @@ That much appears in every textbook. What follows are the parts most summaries l
 
 ## Maslow never drew a pyramid
 
-The hierarchy is almost always shown as a triangle, with physiological needs at the wide base and self-actualization at the narrow tip. But in 2019, the researchers Todd Bridgman, Stephen Cummings and John Ballard published a study of how that picture came to exist. Their finding: **Maslow never created a pyramid** to represent his theory.
+The hierarchy is almost always shown as a triangle, with physiological needs at the wide base and self-actualization at the narrow tip. But in 2019, the researchers Todd Bridgman, Stephen Cummings and John Ballard published a study of how that picture came to exist. Their finding: Maslow never created a pyramid to represent his theory.
 
 The pyramid was added later, and it became, in their words, management studies' most famous symbol. The authors argue the image helped the theory stay popular even though it has gained little support in empirical studies.
 
@@ -54,7 +54,7 @@ Maslow's original paper, published in the journal *Psychological Review*, is cle
 
 **Needs do not have to be fully met first.** He warned against "the false impression that a need must be satisfied 100 per cent before the next need emerges." Instead, he described each need as emerging gradually as the one below it is partly satisfied.
 
-**Most people are partly satisfied at every level at once.** To illustrate, Maslow offered what he called arbitrary figures: the average person might be satisfied about **85% in physiological needs, 70% in safety, 50% in love, 40% in esteem and 10% in self-actualization**. In other words, everyone is working on several levels at the same time.
+**Most people are partly satisfied at every level at once.** To illustrate, Maslow offered what he called arbitrary figures: the average person might be satisfied about 85% in physiological needs, 70% in safety, 50% in love, 40% in esteem and 10% in self-actualization. In other words, everyone is working on several levels at the same time.
 
 So a more accurate picture is less like a staircase and more like overlapping waves, with lower needs usually, but not always, taking priority.
 
@@ -62,11 +62,11 @@ So a more accurate picture is less like a staircase and more like overlapping wa
 
 Partly. The idea that people have several distinct kinds of needs, and that meeting them matters for well-being, holds up well. The strict order does not.
 
-The most useful test comes from a 2011 study by Louis Tay and Ed Diener, using survey data from **123 countries**. They found:
+The most useful test comes from a 2011 study by Louis Tay and Ed Diener, using survey data from 123 countries. They found:
 
-- Meeting needs was **consistently linked with well-being** in every region of the world.
-- Different needs were linked with different kinds of well-being. **Basic needs** were most strongly linked with how people evaluated their lives overall, while **social and respect needs** were most strongly linked with positive feelings day to day.
-- Crucially, the link between a need and well-being was **largely independent of whether other needs were met**. In other words, meeting a social need, for example, was linked with well-being whether or not basic needs were fully met.
+- Meeting needs was consistently linked with well-being in every region of the world.
+- Different needs were linked with different kinds of well-being. Basic needs were most strongly linked with how people evaluated their lives overall, while social and respect needs were most strongly linked with positive feelings day to day.
+- Crucially, the link between a need and well-being was largely independent of whether other needs were met. In other words, meeting a social need, for example, was linked with well-being whether or not basic needs were fully met.
 
 That last finding is a direct challenge to the idea that you must satisfy lower needs before higher ones can matter.
 

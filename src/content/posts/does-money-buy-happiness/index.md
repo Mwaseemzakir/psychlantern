@@ -31,7 +31,7 @@ But "does money buy happiness?" is really two questions, and the answer depends 
 Researchers separate two things that people both call happiness:
 
 - **Life evaluation:** how satisfied you are with your life when you step back and think about it.
-- **Emotional well-being** (or experienced well-being): how you actually feel from moment to moment: joy, stress, sadness, anger, affection.
+- Emotional well-being (or experienced well-being): how you actually feel from moment to moment: joy, stress, sadness, anger, affection.
 
 Money can affect these differently, which is how the famous $75,000 figure came about.
 
@@ -39,29 +39,29 @@ Money can affect these differently, which is how the famous $75,000 figure came 
 
 In 2010, the psychologist Daniel Kahneman and the economist Angus Deaton analyzed more than 450,000 responses to a daily Gallup survey of Americans. They found:
 
-- **Life evaluation rose steadily** with income, with no sign of stopping.
-- **Emotional well-being also rose** with income, but showed **no further improvement above about $75,000** a year.
+- Life evaluation rose steadily with income, with no sign of stopping.
+- Emotional well-being also rose with income, but showed no further improvement above about $75,000 a year.
 
-They concluded that high income "buys life satisfaction but not happiness". They also found that **low income makes life's setbacks more painful**: the emotional pain of divorce, illness and being alone was greater for people with less money.
+They concluded that high income "buys life satisfaction but not happiness". They also found that low income makes life's setbacks more painful: the emotional pain of divorce, illness and being alone was greater for people with less money.
 
 The $75,000 figure spread everywhere, often as "money stops making you happier after $75,000."
 
 ## The challenge
 
-In 2021, the psychologist Matthew Killingsworth published a study that seemed to contradict it. He used a different method: instead of asking people about yesterday, he used experience sampling, asking people how they felt **at random moments** during the day. With over 1.7 million reports from more than 33,000 employed US adults, he found that **both kinds of well-being rose steadily with income**, with **no plateau above $75,000**.
+In 2021, the psychologist Matthew Killingsworth published a study that seemed to contradict it. He used a different method: instead of asking people about yesterday, he used experience sampling, asking people how they felt at random moments during the day. With over 1.7 million reports from more than 33,000 employed US adults, he found that both kinds of well-being rose steadily with income, with no plateau above $75,000.
 
 So which was right?
 
 ## The conflict resolved
 
-Instead of arguing in print, Kahneman and Killingsworth did something unusual. They teamed up for an **adversarial collaboration**, a joint study by researchers who disagreed, together with the psychologist Barbara Mellers. Their results were published in 2023.
+Instead of arguing in print, Kahneman and Killingsworth did something unusual. They teamed up for an adversarial collaboration, a joint study by researchers who disagreed, together with the psychologist Barbara Mellers. Their results were published in 2023.
 
-Reanalyzing Killingsworth's data, they found that **both studies were partly right**:
+Reanalyzing Killingsworth's data, they found that both studies were partly right:
 
-- For **most people**, happiness **keeps rising** with income. Among the happiest people, it even **accelerates** at higher incomes.
-- Only for the **least happy group** does happiness **level off** above a certain income.
+- For most people, happiness keeps rising with income. Among the happiest people, it even accelerates at higher incomes.
+- Only for the least happy group does happiness level off above a certain income.
 
-They also explained why the 2010 study overstated the plateau. Its questions were simple yes-or-no questions about the previous day, which could not tell the difference between "fairly happy" and "very happy". In their words, Kahneman and Deaton might have reached the right conclusion if they had described their results in terms of **unhappiness** rather than happiness.
+They also explained why the 2010 study overstated the plateau. Its questions were simple yes-or-no questions about the previous day, which could not tell the difference between "fairly happy" and "very happy". In their words, Kahneman and Deaton might have reached the right conclusion if they had described their results in terms of unhappiness rather than happiness.
 
 One possible reading: more money keeps helping most people feel better, but for the least happy, extra income eventually stops making much difference, perhaps because what makes them unhappy is not something money can fix.
 
@@ -79,13 +79,13 @@ Income is only part of the story. Research also shows that *how* you spend money
 
 ### Spend on other people
 
-In a 2008 study published in *Science*, Elizabeth Dunn, Lara Aknin and Michael Norton found that people who spent more of their income on **others** were happier, both in a national survey and in a study of how people spent a windfall. In an experiment, people who were **randomly assigned** to spend money on someone else were happier afterwards than those assigned to spend it on themselves.
+In a 2008 study published in *Science*, Elizabeth Dunn, Lara Aknin and Michael Norton found that people who spent more of their income on others were happier, both in a national survey and in a study of how people spent a windfall. In an experiment, people who were randomly assigned to spend money on someone else were happier afterwards than those assigned to spend it on themselves.
 
 ### Buy time
 
-In a 2017 study, Ashley Whillans and colleagues surveyed over 6,000 people in the United States, Canada, Denmark and the Netherlands. People who spent money on **time-saving services**, such as paying someone to do chores they dislike, reported **greater life satisfaction**. A field experiment found that working adults were happier after spending money on a time-saving purchase than after a material purchase.
+In a 2017 study, Ashley Whillans and colleagues surveyed over 6,000 people in the United States, Canada, Denmark and the Netherlands. People who spent money on time-saving services, such as paying someone to do chores they dislike, reported greater life satisfaction. A field experiment found that working adults were happier after spending money on a time-saving purchase than after a material purchase.
 
-The authors suggest that buying time protects people from the harmful effects of **time pressure**, which tends to rise as people get wealthier.
+The authors suggest that buying time protects people from the harmful effects of time pressure, which tends to rise as people get wealthier.
 
 ## What this means for you
 

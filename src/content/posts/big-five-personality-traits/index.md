@@ -30,13 +30,13 @@ sources:
 ---
 The Big Five is the model most personality psychologists use to describe how people differ. The American Psychological Association defines it as a model of the main dimensions of individual differences in personality. Those five dimensions are:
 
-- **Openness to experience**
-- **Conscientiousness**
-- **Extraversion**
-- **Agreeableness**
-- **Neuroticism** (sometimes described from the other end, as emotional stability)
+- Openness to experience
+- Conscientiousness
+- Extraversion
+- Agreeableness
+- Neuroticism (sometimes described from the other end, as emotional stability)
 
-A common way to remember them is the acronym **OCEAN**. The most important idea, though, is not the names. It is that each trait is a **scale**, not a box. Everyone sits somewhere along each of the five, and most people are somewhere in the middle.
+A common way to remember them is the acronym OCEAN. The most important idea, though, is not the names. It is that each trait is a scale, not a box. Everyone sits somewhere along each of the five, and most people are somewhere in the middle.
 
 ## The five traits at a glance
 
@@ -70,8 +70,8 @@ That is a practical problem for type-based tests. If two people score just eithe
 
 Research has linked the Big Five traits to dozens of outcomes in people's lives. In 2019 the psychologist Christopher Soto checked how solid those links are. He ran large, preregistered repeats of 78 published trait-outcome findings.
 
-- **87% of the findings replicated** in the expected direction.
-- The repeated effects were, on average, **77% as strong** as in the original studies.
+- 87% of the findings replicated in the expected direction.
+- The repeated effects were, on average, 77% as strong as in the original studies.
 
 In other words, the research on what the Big Five predicts holds up reasonably well, though some of the original effects were overstated. Traits describe tendencies across many people. They do not decide what any one person will do.
 
@@ -79,16 +79,16 @@ In other words, the research on what the Big Five predicts holds up reasonably w
 
 Yes, and it usually does. A 2006 meta-analysis by Brent Roberts and colleagues combined 92 samples from studies that followed the same people over time. On average:
 
-- People became **more conscientious**, **more emotionally stable** and more **socially dominant** (confident and assertive, one part of extraversion), especially between about **20 and 40**.
-- **Openness** and **social vitality** (the sociable, energetic part of extraversion) rose in adolescence, then fell in old age.
-- **Agreeableness** changed mainly in old age.
-- Four of the six trait categories studied still showed significant change in **middle and old age**.
+- People became more conscientious, more emotionally stable and more socially dominant (confident and assertive, one part of extraversion), especially between about 20 and 40.
+- Openness and social vitality (the sociable, energetic part of extraversion) rose in adolescence, then fell in old age.
+- Agreeableness changed mainly in old age.
+- Four of the six trait categories studied still showed significant change in middle and old age.
 
 So your score is a snapshot of where you are now, not a fixed label for life.
 
 ## How much is genetic?
 
-A 2015 meta-analysis by Tena Vukasović and Denis Bratko, covering more than 100,000 people, estimated that about **40% of the differences in personality between people** are linked to genetic differences, and about 60% to environmental ones. Twin studies gave a higher estimate (47%) than family and adoption studies (22%).
+A 2015 meta-analysis by Tena Vukasović and Denis Bratko, covering more than 100,000 people, estimated that about 40% of the differences in personality between people are linked to genetic differences, and about 60% to environmental ones. Twin studies gave a higher estimate (47%) than family and adoption studies (22%).
 
 That figure is often misread. It does not mean 40% of *your* personality comes from your genes. It describes how much of the variation across a whole population is associated with genetic differences.
 

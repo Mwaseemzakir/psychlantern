@@ -22,10 +22,10 @@ sources:
   - title: "Harvard Health Publishing (2024). Understanding the stress response."
     url: "https://www.health.harvard.edu/staying-healthy/understanding-the-stress-response"
 ---
-Stress and anxiety feel so alike that people often use the words interchangeably. The clearest way to separate them is by **cause** and **how long they last**:
+Stress and anxiety feel so alike that people often use the words interchangeably. The clearest way to separate them is by cause and how long they last:
 
-- **Stress** is a response to something outside you that you can usually point to, such as a deadline, an argument or an illness. It tends to ease once the situation is over.
-- **Anxiety** is a persistent feeling of worry or dread that can continue even when there is no clear threat, or after the stressful situation has passed.
+- Stress is a response to something outside you that you can usually point to, such as a deadline, an argument or an illness. It tends to ease once the situation is over.
+- Anxiety is a persistent feeling of worry or dread that can continue even when there is no clear threat, or after the stressful situation has passed.
 
 That is how both the US National Institute of Mental Health (NIMH) and the American Psychological Association (APA) describe the difference. The rest of this article explains what each one is, where they overlap, and the signs that it is time to talk to someone.
 
@@ -44,7 +44,7 @@ Sources: NIMH and APA (listed at the end of this article).
 
 NIMH describes stress as the physical or mental response to an external cause, such as a lot of homework or an illness. A stressor can be a one-off, or it can repeat over a long time.
 
-Stress has a clear job. When your brain senses a threat, Harvard Health Publishing explains, the **amygdala** (an area involved in processing emotions) sends a distress signal to the **hypothalamus**. The hypothalamus activates the nervous system and the adrenal glands, which release **adrenaline** (also called epinephrine) into the bloodstream, followed by **cortisol**, which keeps the body revved up and on high alert. This is the "fight-or-flight" response, and it evolved to help people survive danger.
+Stress has a clear job. When your brain senses a threat, Harvard Health Publishing explains, the amygdala (an area involved in processing emotions) sends a distress signal to the hypothalamus. The hypothalamus activates the nervous system and the adrenal glands, which release adrenaline (also called epinephrine) into the bloodstream, followed by cortisol, which keeps the body revved up and on high alert. This is the "fight-or-flight" response, and it evolved to help people survive danger.
 
 The catch is that the body also reacts this way to things that are not dangerous, such as traffic jams, work pressure and family difficulties. So your body may respond to a difficult email with the same alarm system it would use for a physical threat.
 
@@ -94,13 +94,13 @@ Only a qualified health professional can diagnose an anxiety disorder. If you re
 
 NIMH and the APA suggest some everyday steps that can help with stress and anxiety:
 
-- **Move your body regularly** and eat healthy, regular meals.
-- **Keep a sleep routine** and aim to get enough sleep.
-- **Cut back on excess caffeine**, such as coffee and soft drinks.
-- **Keep a journal** to get worries out of your head and onto paper.
-- **Try relaxation exercises**, such as deep breathing or mindfulness. Apps can guide you.
+- Move your body regularly and eat healthy, regular meals.
+- Keep a sleep routine and aim to get enough sleep.
+- Cut back on excess caffeine, such as coffee and soft drinks.
+- Keep a journal to get worries out of your head and onto paper.
+- Try relaxation exercises, such as deep breathing or mindfulness. Apps can guide you.
 - **Notice and challenge unhelpful thoughts.** Ask whether a worry is likely, and what you would tell a friend who had it.
-- **Reach out to people** who help you cope in a positive way.
+- Reach out to people who help you cope in a positive way.
 
 Stress can also feed avoidance. If you have been putting things off because they feel overwhelming, our article on [why we procrastinate](post:why-do-i-procrastinate) explains how that cycle works.
 
@@ -114,4 +114,4 @@ NIMH advises talking to a professional if you are struggling to cope or if your 
 
 A doctor or a licensed mental health professional is a good place to start.
 
-**If you are in immediate distress or thinking about hurting yourself**, in the US you can call or text **988** to reach the 988 Suicide & Crisis Lifeline. For other countries, see our [crisis resources](/disclaimer/#crisis).
+If you are in immediate distress or thinking about hurting yourself, in the US you can call or text 988 to reach the 988 Suicide & Crisis Lifeline. For other countries, see our [crisis resources](/disclaimer/#crisis).

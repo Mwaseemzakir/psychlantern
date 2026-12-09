@@ -27,9 +27,9 @@ sources:
   - title: "Sleep Foundation. Revenge bedtime procrastination."
     url: "https://www.sleepfoundation.org/sleep-hygiene/revenge-bedtime-procrastination"
 ---
-It is 11:30 p.m. You are tired, you have work tomorrow, and you meant to be asleep an hour ago. But you are still scrolling, watching one more episode or just sitting quietly, because **this is the first time all day that feels like yours**.
+It is 11:30 p.m. You are tired, you have work tomorrow, and you meant to be asleep an hour ago. But you are still scrolling, watching one more episode or just sitting quietly, because this is the first time all day that feels like yours.
 
-That is **revenge bedtime procrastination**: staying up later than you intended, for no outside reason, to claw back free time that a long or demanding day took from you.
+That is revenge bedtime procrastination: staying up later than you intended, for no outside reason, to claw back free time that a long or demanding day took from you.
 
 ## Where the name comes from
 
@@ -39,12 +39,12 @@ The Sleep Foundation notes that the idea resonated far beyond China, especially 
 
 ## What the research says
 
-Researchers were studying the same behavior before it had the catchy name. In 2014, Floor Kroese and colleagues at Utrecht University introduced the term **bedtime procrastination**: going to bed later than intended, even though nothing external is stopping you.
+Researchers were studying the same behavior before it had the catchy name. In 2014, Floor Kroese and colleagues at Utrecht University introduced the term bedtime procrastination: going to bed later than intended, even though nothing external is stopping you.
 
 In an online survey of 177 adults, they found that:
 
-- People who scored **lower on self-regulation** (the ability to manage their own behavior in line with their goals) reported **more bedtime procrastination**.
-- Bedtime procrastination was linked to **getting too little sleep**, even after taking demographics and self-regulation into account.
+- People who scored lower on self-regulation (the ability to manage their own behavior in line with their goals) reported more bedtime procrastination.
+- Bedtime procrastination was linked to getting too little sleep, even after taking demographics and self-regulation into account.
 
 This was a survey, so it shows links, not causes. Later researchers have also questioned whether bedtime procrastination is only a self-control problem. The "revenge" version points to another ingredient: when the day has been full of other people's demands, staying up can be a deliberate choice to protect personal time, even though you know it will cost you sleep.
 
@@ -59,9 +59,9 @@ Several things seem to come together late at night:
 
 ## The cost
 
-The American Academy of Sleep Medicine and the Sleep Research Society recommend that adults sleep **7 or more hours a night** on a regular basis. Regularly sleeping less is linked with health problems including weight gain, high blood pressure, heart disease and depression.
+The American Academy of Sleep Medicine and the Sleep Research Society recommend that adults sleep 7 or more hours a night on a regular basis. Regularly sleeping less is linked with health problems including weight gain, high blood pressure, heart disease and depression.
 
-Short sleep is already common. In 2024, according to the CDC, about **30 percent of US adults** slept less than 7 hours a night on average.
+Short sleep is already common. In 2024, according to the CDC, about 30 percent of US adults slept less than 7 hours a night on average.
 
 There is an irony here too. Late-night free time often does not feel restful, and the tiredness it causes makes the next day harder, which makes the next evening's "revenge" feel even more necessary. It can become a loop.
 

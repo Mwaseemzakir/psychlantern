@@ -29,7 +29,7 @@ sources:
   - title: "Hagger and colleagues (2016). A multilab preregistered replication of the ego-depletion effect. Perspectives on Psychological Science, 11(4), 546 to 573."
     url: "https://doi.org/10.1177/1745691616652873"
 ---
-Decision fatigue is **the idea that making lots of decisions wears you out, so your later choices get worse**. After a long day of choosing, the theory goes, you are more likely to take shortcuts, put things off or simply go with whatever is easiest.
+Decision fatigue is the idea that making lots of decisions wears you out, so your later choices get worse. After a long day of choosing, the theory goes, you are more likely to take shortcuts, put things off or simply go with whatever is easiest.
 
 It is a popular explanation for impulse buys at the end of a shopping trip and for why some executives wear the same outfit every day. But the research behind the strong version of the idea has run into serious trouble, including its most famous study. Here is what holds up and what does not.
 
@@ -37,11 +37,11 @@ It is a popular explanation for impulse buys at the end of a shopping trip and f
 
 The study that made decision fatigue famous was published in 2011 by Shai Danziger, Jonathan Levav and Liora Avnaim-Pesso in the *Proceedings of the National Academy of Sciences*.
 
-They analyzed more than **1,000 parole decisions** made by Israeli parole boards over 50 days. The boards' working day was divided into three sessions by two breaks for food. The pattern they found was striking:
+They analyzed more than 1,000 parole decisions made by Israeli parole boards over 50 days. The boards' working day was divided into three sessions by two breaks for food. The pattern they found was striking:
 
-- At the start of each session, about **65 percent** of cases were granted parole.
-- As the session went on, the rate fell steadily, at times **to nearly zero**.
-- After a food break, it jumped back to about **65 percent**.
+- At the start of each session, about 65 percent of cases were granted parole.
+- As the session went on, the rate fell steadily, at times to nearly zero.
+- After a food break, it jumped back to about 65 percent.
 
 The authors suggested that as judges grew mentally tired, they fell back on the easiest, safest option: saying no. The study was widely reported as showing that whether you get parole could depend on whether the judge has had lunch.
 
@@ -49,9 +49,9 @@ The authors suggested that as judges grew mentally tired, they fell back on the 
 
 The finding was challenged almost immediately.
 
-**The order of cases was not random.** In a reply published the same year, Keren Weinshall-Margel and John Shapard, who had looked at how the Israeli parole boards worked, pointed out that the boards tried to finish all cases from one prison before a break. They also found that prisoners **without a lawyer** tended to be heard **last** in a session, and were much less likely to be granted parole. If weaker cases come at the end, the falling approval rate may reflect the cases, not the judges' fatigue.
+**The order of cases was not random.** In a reply published the same year, Keren Weinshall-Margel and John Shapard, who had looked at how the Israeli parole boards worked, pointed out that the boards tried to finish all cases from one prison before a break. They also found that prisoners without a lawyer tended to be heard last in a session, and were much less likely to be granted parole. If weaker cases come at the end, the falling approval rate may reflect the cases, not the judges' fatigue.
 
-**Rational planning could create the same pattern.** In 2016, psychologist Andreas Glöckner ran computer simulations. Granting parole takes longer than refusing it. A judge who simply avoids starting a long case just before a break would produce a similar drop in approvals, with no fatigue involved. Glöckner concluded that the effect was **overestimated**.
+**Rational planning could create the same pattern.** In 2016, psychologist Andreas Glöckner ran computer simulations. Granting parole takes longer than refusing it. A judge who simply avoids starting a long case just before a break would produce a similar drop in approvals, with no fatigue involved. Glöckner concluded that the effect was overestimated.
 
 **The effect was implausibly large.** Critics noted that a swing from about 65 percent to near zero would be one of the biggest effects in all of psychology, far larger than lab studies of mental fatigue suggest. Big effects from small causes are a warning sign.
 
@@ -59,9 +59,9 @@ The original authors replied that their results held up even after accounting fo
 
 ## The willpower connection
 
-Decision fatigue grew out of a broader theory called **ego depletion**: the idea that self-control and decision making draw on a limited mental resource that runs down with use.
+Decision fatigue grew out of a broader theory called ego depletion: the idea that self-control and decision making draw on a limited mental resource that runs down with use.
 
-In 2016, a team led by Martin Hagger ran a large replication of a classic ego depletion experiment across **23 laboratories** with more than 2,000 participants. They found an effect **close to zero**. Other large replications since have also struggled to find it. Our article on [whether willpower is limited](post:is-willpower-limited) covers that story in detail.
+In 2016, a team led by Martin Hagger ran a large replication of a classic ego depletion experiment across 23 laboratories with more than 2,000 participants. They found an effect close to zero. Other large replications since have also struggled to find it. Our article on [whether willpower is limited](post:is-willpower-limited) covers that story in detail.
 
 If ego depletion is much weaker than once thought, the strong version of decision fatigue, where each choice drains a tank, loses its foundation.
 

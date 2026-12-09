@@ -29,7 +29,7 @@ sources:
   - title: "Klein and colleagues (2014). Investigating variation in replicability: A \"Many Labs\" replication project. Social Psychology, 45(3), 142 to 152."
     url: "https://doi.org/10.1027/1864-9335/a000178"
 ---
-Anchoring bias is **the tendency to lean too heavily on the first number you encounter**. Once a figure is in your head, your later estimates stay close to it, even when it is irrelevant or random.
+Anchoring bias is the tendency to lean too heavily on the first number you encounter. Once a figure is in your head, your later estimates stay close to it, even when it is irrelevant or random.
 
 It is why a "was $300, now $150" label makes $150 feel cheap, why the first salary number in a negotiation matters so much, and why experts are not immune. It is also one of the most reliably reproduced findings in psychology.
 
@@ -37,23 +37,23 @@ It is why a "was $300, now $150" label makes $150 feel cheap, why the first sala
 
 The classic demonstration comes from Amos Tversky and Daniel Kahneman's famous 1974 paper in *Science*.
 
-People watched a wheel of fortune that had been secretly rigged to stop on either **10** or **65**. They were then asked whether the percentage of African countries in the United Nations was higher or lower than that number, and then to give their own estimate.
+People watched a wheel of fortune that had been secretly rigged to stop on either 10 or 65. They were then asked whether the percentage of African countries in the United Nations was higher or lower than that number, and then to give their own estimate.
 
-The wheel had nothing to do with the question, and everyone could see it was random. Yet the people who saw 10 gave a typical estimate of **25 percent**, while those who saw 65 gave **45 percent**. A meaningless number shifted their answers by 20 points.
+The wheel had nothing to do with the question, and everyone could see it was random. Yet the people who saw 10 gave a typical estimate of 25 percent, while those who saw 65 gave 45 percent. A meaningless number shifted their answers by 20 points.
 
-Tversky and Kahneman called this **anchoring and adjustment**: people start from the number they have and adjust away from it, but not far enough.
+Tversky and Kahneman called this anchoring and adjustment: people start from the number they have and adjust away from it, but not far enough.
 
 ## Experts are anchored too
 
 You might expect professionals to be protected by their knowledge. Studies suggest otherwise.
 
-**Real estate agents.** In 1987, Gregory Northcraft and Margaret Neale had real estate agents tour a house in Tucson, Arizona, and value it. Every agent saw the same house and the same information, except for the listing price. Agents given a listing price of **$119,900** valued the house at about **$114,000** on average. Agents given **$149,900** valued it at about **$129,000**. Asked what influenced their judgment, few agents mentioned the listing price at all.
+**Real estate agents.** In 1987, Gregory Northcraft and Margaret Neale had real estate agents tour a house in Tucson, Arizona, and value it. Every agent saw the same house and the same information, except for the listing price. Agents given a listing price of $119,900 valued the house at about $114,000 on average. Agents given $149,900 valued it at about $129,000. Asked what influenced their judgment, few agents mentioned the listing price at all.
 
-**Judges.** In 2006, Birte Englich, Thomas Mussweiler and Fritz Strack asked experienced German legal professionals to sentence a fictional shoplifting case after rolling a pair of dice that were loaded to give either a high or a low number. Those who rolled the higher number gave **longer sentences**. A roll of the dice, which they knew was random, shaped a decision about someone's freedom.
+**Judges.** In 2006, Birte Englich, Thomas Mussweiler and Fritz Strack asked experienced German legal professionals to sentence a fictional shoplifting case after rolling a pair of dice that were loaded to give either a high or a low number. Those who rolled the higher number gave longer sentences. A roll of the dice, which they knew was random, shaped a decision about someone's freedom.
 
 ## How solid is it?
 
-Many famous psychology findings have shrunk or disappeared when other researchers tried to repeat them. Anchoring has held up well. In the 2014 **Many Labs** project, teams in many countries repeated 13 classic findings with the same methods. The anchoring effects were among the **strongest and most consistent** results in the project.
+Many famous psychology findings have shrunk or disappeared when other researchers tried to repeat them. Anchoring has held up well. In the 2014 Many Labs project, teams in many countries repeated 13 classic findings with the same methods. The anchoring effects were among the strongest and most consistent results in the project.
 
 ## Why it happens
 
@@ -73,15 +73,15 @@ Researchers have proposed a few explanations, and more than one may be at work:
 
 ## Anchoring in negotiation
 
-In 2001, Adam Galinsky and Thomas Mussweiler studied negotiations and found that **the first offer tended to anchor the final agreement**. Whoever made the opening offer had an advantage.
+In 2001, Adam Galinsky and Thomas Mussweiler studied negotiations and found that the first offer tended to anchor the final agreement. Whoever made the opening offer had an advantage.
 
-They also found an antidote. When the person receiving the first offer focused on **their own target** or on the other side's alternatives, the opening number had much less pull.
+They also found an antidote. When the person receiving the first offer focused on their own target or on the other side's alternatives, the opening number had much less pull.
 
 Practical takeaways:
 
-- **If you have done your research, consider going first** with a confident, well-reasoned number.
+- If you have done your research, consider going first with a confident, well-reasoned number.
 - **If they go first, do not negotiate from their number.** Restate your own target and the reasons for it.
-- **Prepare your number before you see theirs**, so you have your own anchor.
+- Prepare your number before you see theirs, so you have your own anchor.
 
 ## How to resist anchoring
 

@@ -24,7 +24,7 @@ sources:
   - title: "Kidd, Palmeri and Aslin (2013). Rational snacking: Young children's decision-making on the marshmallow task is moderated by beliefs about environmental reliability. Cognition, 126(1), 109 to 114."
     url: "https://doi.org/10.1016/j.cognition.2012.08.004"
 ---
-The marshmallow test is a **famous study method in which a preschool child is offered one treat now, or two if they can wait alone for a while**. Psychologist Walter Mischel and his colleagues used it to study self-control, and follow-up studies found that children who waited longer tended to do better as teenagers.
+The marshmallow test is a famous study method in which a preschool child is offered one treat now, or two if they can wait alone for a while. Psychologist Walter Mischel and his colleagues used it to study self-control, and follow-up studies found that children who waited longer tended to do better as teenagers.
 
 That finding turned the marshmallow test into one of psychology's best-known stories: self-control early in life predicts success. Later research has complicated that story in two important ways. The link is weaker than first reported, and how long a child waits depends a lot on their circumstances, not just their willpower.
 
@@ -37,9 +37,9 @@ Mischel's research program used this setup for two purposes:
 1. **To understand how children manage to wait.** Experiments varied the situation to see what made waiting easier, identifying specific attention and thinking strategies that help young children control themselves.
 2. **To see whether waiting predicted later life.** Researchers followed up with some of the children years later.
 
-In a 1989 review in *Science*, Mischel, Yuichi Shoda and Monica Rodriguez reported that 4-year-olds who waited longer in certain situations **grew into adolescents who were more cognitively and socially competent**, with better school performance and better ability to cope with frustration and stress. A 1990 paper by Shoda, Mischel and Philip Peake reported significant links between seconds of waiting in preschool and academic competence in adolescence, in the conditions where waiting best reflected children's attention strategies.
+In a 1989 review in *Science*, Mischel, Yuichi Shoda and Monica Rodriguez reported that 4-year-olds who waited longer in certain situations grew into adolescents who were more cognitively and socially competent, with better school performance and better ability to cope with frustration and stress. A 1990 paper by Shoda, Mischel and Philip Peake reported significant links between seconds of waiting in preschool and academic competence in adolescence, in the conditions where waiting best reflected children's attention strategies.
 
-An important detail often left out: the children came from **a university community**, which is not a typical cross-section of families.
+An important detail often left out: the children came from a university community, which is not a typical cross-section of families.
 
 ## What a larger replication showed
 
@@ -47,19 +47,19 @@ In 2018, Tyler Watts, Greg Duncan and Haonan Quan tested the idea again using da
 
 Their findings:
 
-- There was still a link. An extra minute of waiting at age 4 predicted a gain of about **one tenth of a standard deviation** in achievement at age 15.
-- But that link was **only about half the size** of the ones reported in the original studies.
-- It shrank by **about two thirds** once the researchers accounted for family background, early cognitive ability and the home environment.
-- Most of the difference came from whether a child could wait **at least 20 seconds**. Beyond that, longer waiting added little.
+- There was still a link. An extra minute of waiting at age 4 predicted a gain of about one tenth of a standard deviation in achievement at age 15.
+- But that link was only about half the size of the ones reported in the original studies.
+- It shrank by about two thirds once the researchers accounted for family background, early cognitive ability and the home environment.
+- Most of the difference came from whether a child could wait at least 20 seconds. Beyond that, longer waiting added little.
 - Links with behavior at age 15 were much smaller and rarely statistically significant.
 
 In other words, much of what looked like the long-term power of self-control may reflect other things that come with it, such as a family's resources and a child's early abilities.
 
 ## Waiting can be a sensible choice
 
-A 2013 study by Celeste Kidd, Holly Palmeri and Richard Aslin added another twist. Before the marshmallow task, 28 children had an experience with an adult who either kept a promise or broke it. Children in the **reliable** condition waited **significantly longer** than those in the unreliable one.
+A 2013 study by Celeste Kidd, Holly Palmeri and Richard Aslin added another twist. Before the marshmallow task, 28 children had an experience with an adult who either kept a promise or broke it. Children in the reliable condition waited significantly longer than those in the unreliable one.
 
-The authors argued that waiting is not only about self-control. It is also a **rational decision based on whether waiting is likely to pay off**. A child who has learned that promises are often broken, or that food left out may disappear, is being sensible when they eat the treat now.
+The authors argued that waiting is not only about self-control. It is also a rational decision based on whether waiting is likely to pay off. A child who has learned that promises are often broken, or that food left out may disappear, is being sensible when they eat the treat now.
 
 That helps explain why family circumstances matter so much in the 2018 results. Children who grow up with less certainty have good reasons to take what is in front of them.
 
@@ -67,15 +67,15 @@ That helps explain why family circumstances matter so much in the 2018 results. 
 
 Yes, but the marshmallow test is a weaker crystal ball than its reputation suggests. A fair reading of the evidence:
 
-- Being able to delay gratification is **genuinely useful**, and it is linked with later outcomes.
-- A single short test at age 4 is **not a reliable predictor** of a particular child's future.
-- How long a child waits reflects **both self-control and their environment**, including how trustworthy the adults around them have been.
+- Being able to delay gratification is genuinely useful, and it is linked with later outcomes.
+- A single short test at age 4 is not a reliable predictor of a particular child's future.
+- How long a child waits reflects both self-control and their environment, including how trustworthy the adults around them have been.
 
 The bigger debate about how self-control works in adults has had its own surprises. Our article on [whether willpower is limited](post:is-willpower-limited) covers the research on "ego depletion" and why it has been hard to replicate.
 
 ## What helps people wait
 
-Mischel's experiments are often remembered for their conclusion about success, but their most useful findings were about **how** waiting works. His research found that specific thinking and attention strategies help children delay, and the same ideas apply well beyond childhood:
+Mischel's experiments are often remembered for their conclusion about success, but their most useful findings were about how waiting works. His research found that specific thinking and attention strategies help children delay, and the same ideas apply well beyond childhood:
 
 - **Change the setting, not just your resolve.** Making the tempting thing less visible or less available is easier than staring it down.
 - **Distract yourself.** Shifting attention to something else makes waiting easier than focusing on what you want.

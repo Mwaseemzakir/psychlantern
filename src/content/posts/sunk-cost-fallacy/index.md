@@ -24,13 +24,13 @@ sources:
   - title: "Roth, Robbert and Straus (2015). On the sunk-cost effect in economic decision-making: a meta-analytic review. Business Research, 8(1), 99 to 138."
     url: "https://doi.org/10.1007/s40685-014-0014-8"
 ---
-The sunk cost fallacy is **the tendency to keep investing in something because of what you have already put into it**, even when the money, time or effort you spent is gone either way and continuing is no longer the best choice.
+The sunk cost fallacy is the tendency to keep investing in something because of what you have already put into it, even when the money, time or effort you spent is gone either way and continuing is no longer the best choice.
 
 The classic example is sitting through a film you are not enjoying because you paid for the ticket. The ticket money is spent whether you stay or leave. Staying only adds two hours of boredom. The same pattern shows up in failing projects, old cars, degree courses, investments and relationships, where the stakes are much higher.
 
 ## What "sunk cost" means
 
-A sunk cost is a cost that **has already been paid and cannot be recovered**. In economics, the logic is simple: because a sunk cost is the same whatever you decide next, it should not affect your decision. Only future costs and benefits should.
+A sunk cost is a cost that has already been paid and cannot be recovered. In economics, the logic is simple: because a sunk cost is the same whatever you decide next, it should not affect your decision. Only future costs and benefits should.
 
 People do not naturally think this way. "I've come this far" and "I don't want it to go to waste" feel like good reasons to continue, and they are hard to argue with in the moment.
 
@@ -42,17 +42,17 @@ In 1985, Hal Arkes and Catherine Blumer published a series of studies that made 
 
 In one, they asked people to imagine they had paid for a weekend ski trip to Michigan and, later, a cheaper trip to Wisconsin that they expected to enjoy more, only to find both were on the same weekend and neither could be refunded. Many chose the more expensive trip, even though they expected to enjoy it less. The higher price, already spent, pulled them toward it.
 
-In a field study, they worked with a university theater that sold season tickets. Buyers were randomly assigned to pay the normal price or to receive one of two discounts. People who paid full price **went to more plays in the first part of the season** than people who got a discount. Having paid more made them more likely to use what they had bought, at least for a while.
+In a field study, they worked with a university theater that sold season tickets. Buyers were randomly assigned to pay the normal price or to receive one of two discounts. People who paid full price went to more plays in the first part of the season than people who got a discount. Having paid more made them more likely to use what they had bought, at least for a while.
 
 ### Throwing good money after bad
 
-Barry Staw's 1976 study, titled "Knee-deep in the big muddy", looked at a related pattern called **escalation of commitment**. Business students played the role of executives deciding how to fund parts of a company. Students who were personally responsible for an earlier investment that went badly **put more money into that same failing area** than students who had not made the original decision. The need to justify a past choice kept them going.
+Barry Staw's 1976 study, titled "Knee-deep in the big muddy", looked at a related pattern called escalation of commitment. Business students played the role of executives deciding how to fund parts of a company. Students who were personally responsible for an earlier investment that went badly put more money into that same failing area than students who had not made the original decision. The need to justify a past choice kept them going.
 
 This is the version of the effect most often seen at work: a project that has run over budget gets more funding, because stopping would mean admitting the earlier money was wasted.
 
 ### How strong is the effect?
 
-In 2015, Stefan Roth, Thomas Robbert and Lennart Straus pooled 98 results from earlier research in a meta-analysis. They found **clear evidence that the sunk cost effect is real**, though its strength depends on the kind of decision. When the question is about using something you have already paid for, the effect weakens as time passes. They also found that **older adults were less likely to fall for it** than younger adults.
+In 2015, Stefan Roth, Thomas Robbert and Lennart Straus pooled 98 results from earlier research in a meta-analysis. They found clear evidence that the sunk cost effect is real, though its strength depends on the kind of decision. When the question is about using something you have already paid for, the effect weakens as time passes. They also found that older adults were less likely to fall for it than younger adults.
 
 ## Why we do it
 

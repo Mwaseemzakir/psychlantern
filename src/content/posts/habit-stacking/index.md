@@ -29,11 +29,11 @@ sources:
   - title: "Wood and Neal (2007). A new look at habits and the habit-goal interface. Psychological Review, 114(4), 843 to 863."
     url: "https://doi.org/10.1037/0033-295X.114.4.843"
 ---
-Habit stacking is **a way to build a new habit by attaching it to something you already do every day**. Instead of trying to remember a new behavior on its own, you link it to an existing routine, so the old habit becomes the reminder for the new one.
+Habit stacking is a way to build a new habit by attaching it to something you already do every day. Instead of trying to remember a new behavior on its own, you link it to an existing routine, so the old habit becomes the reminder for the new one.
 
 Writer James Clear, who popularized the name, sums it up in one formula:
 
-> **After** [current habit], **I will** [new habit].
+> After [current habit], I will [new habit].
 
 For example: "After I pour my morning coffee, I will write down my three priorities for the day." Clear credits the method to behavior scientist BJ Fogg, who developed it as part of his Tiny Habits program.
 
@@ -43,25 +43,25 @@ It sounds almost too simple. But it rests on one of the best-supported findings 
 
 ### Habits run on cues
 
-Psychologists Wendy Wood and David Neal describe habits as **automatic responses triggered by cues in your context**: a place, a time of day, or something you just did. Once a habit is formed, the cue sets it off with little thought. That is why you can brush your teeth while thinking about something else entirely.
+Psychologists Wendy Wood and David Neal describe habits as automatic responses triggered by cues in your context: a place, a time of day, or something you just did. Once a habit is formed, the cue sets it off with little thought. That is why you can brush your teeth while thinking about something else entirely.
 
 Most of your day already runs on a chain of these cues. Habit stacking borrows one link in that chain. Your existing habit is a cue that reliably happens every day, so it can serve as a trigger for something new.
 
 ### Implementation intentions
 
-Clear describes habit stacking as a special form of an **implementation intention**, a planning technique studied extensively by psychologist Peter Gollwitzer.
+Clear describes habit stacking as a special form of an implementation intention, a planning technique studied extensively by psychologist Peter Gollwitzer.
 
 A normal goal intention sounds like: "I want to exercise more." An implementation intention adds a specific *when* and *where* in an if-then form: "If it is 7 a.m. on a weekday, then I will go for a 20-minute walk." Gollwitzer argued that such plans work because they hand control of the behavior to the situation, so you no longer need to remember or decide in the moment.
 
-The evidence for this is strong. In 2006, Gollwitzer and Paschal Sheeran pooled 94 independent tests and found that implementation intentions had a **medium-to-large positive effect on reaching goals**. They helped people start goal-directed behavior, stay on track despite distractions, and even let go of failing plans.
+The evidence for this is strong. In 2006, Gollwitzer and Paschal Sheeran pooled 94 independent tests and found that implementation intentions had a medium-to-large positive effect on reaching goals. They helped people start goal-directed behavior, stay on track despite distractions, and even let go of failing plans.
 
 Habit stacking uses the same structure, but instead of a time or place, the "if" is a habit you already have.
 
 ### Evidence from a flossing study
 
-A small 2013 study by Gaby Judah, Benjamin Gardner and Robert Aunger tested something close to habit stacking directly. All 50 participants were encouraged to start flossing daily. Half were told to floss **before** brushing their teeth, and half **after**.
+A small 2013 study by Gaby Judah, Benjamin Gardner and Robert Aunger tested something close to habit stacking directly. All 50 participants were encouraged to start flossing daily. Half were told to floss before brushing their teeth, and half after.
 
-People who flossed **after** brushing tended to build **stronger flossing habits**, and eight months later they had stronger habits and flossed more often. The authors suggested that the end of one routine may make a better cue than the start of one. The study was exploratory and small, so it is a hint rather than a final answer, but it fits the habit stacking approach well.
+People who flossed after brushing tended to build stronger flossing habits, and eight months later they had stronger habits and flossed more often. The authors suggested that the end of one routine may make a better cue than the start of one. The study was exploratory and small, so it is a hint rather than a final answer, but it fits the habit stacking approach well.
 
 ## How to build a habit stack
 
@@ -79,7 +79,7 @@ Write down things you do every day without fail, and things that happen to you e
 
 ### 2. Choose the right anchor
 
-The anchor should match the new habit in **timing, place and frequency**. If you want to stretch, "after I get out of the shower" works better than "after I check email". If you want to read more, an anchor that happens at home in the evening beats one that happens at work.
+The anchor should match the new habit in timing, place and frequency. If you want to stretch, "after I get out of the shower" works better than "after I check email". If you want to read more, an anchor that happens at home in the evening beats one that happens at work.
 
 Good anchors are:
 

@@ -40,11 +40,11 @@ Exhaustion can have many causes. What the burnout definition adds is the other t
 
 WHO is clear that burnout "refers specifically to phenomena in the occupational context" and should not be used to describe experiences in other areas of life. That is a deliberate choice. Burnout research is about the relationship between a person and their job.
 
-This also explains why burnout is **not the same as stress**. Stress is a response to pressure and often passes when the pressure does. Burnout is what can develop when work stress becomes chronic and is not managed. For more on stress itself, see our guide to [stress vs anxiety](post:stress-vs-anxiety).
+This also explains why burnout is not the same as stress. Stress is a response to pressure and often passes when the pressure does. Burnout is what can develop when work stress becomes chronic and is not managed. For more on stress itself, see our guide to [stress vs anxiety](post:stress-vs-anxiety).
 
 ## What causes burnout
 
-A common assumption is that burnout comes from working too hard. Workload matters, but Maslach and Leiter's research points to a wider set of causes. Their model identifies **six areas of work** where a mismatch between a person and their job can lead to burnout:
+A common assumption is that burnout comes from working too hard. Workload matters, but Maslach and Leiter's research points to a wider set of causes. Their model identifies six areas of work where a mismatch between a person and their job can lead to burnout:
 
 1. **Workload:** too much work, for too long, with too little recovery.
 2. **Control:** little say over how you do your work.
@@ -55,7 +55,7 @@ A common assumption is that burnout comes from working too hard. Workload matter
 
 On values, they note that when your values clash with your organization's, you end up trading off the work you want to do against the work you have to do, which can lead to greater burnout.
 
-They also note that over two decades of research has found many **organizational** risk factors across occupations and countries, and that the evidence points strongly to the role of the **situation**. That is why they suggest burnout should be seen as a characteristic of workgroups and not simply an individual problem.
+They also note that over two decades of research has found many organizational risk factors across occupations and countries, and that the evidence points strongly to the role of the situation. That is why they suggest burnout should be seen as a characteristic of workgroups and not simply an individual problem.
 
 Personal factors still play a part. Maslach and Leiter note that perfectionist and obsessive traits may keep burnout going, especially when the workload is heavy.
 

@@ -27,7 +27,7 @@ sources:
   - title: "Butler and colleagues (2003). The social consequences of expressive suppression. Emotion, 3(1), 48 to 67."
     url: "https://doi.org/10.1037/1528-3542.3.1.48"
 ---
-Toxic positivity is **the pressure to stay positive no matter what, in a way that brushes aside real pain**. It sounds like "Look on the bright side", "Everything happens for a reason" or "Good vibes only", said to someone who is grieving, scared or exhausted.
+Toxic positivity is the pressure to stay positive no matter what, in a way that brushes aside real pain. It sounds like "Look on the bright side", "Everything happens for a reason" or "Good vibes only", said to someone who is grieving, scared or exhausted.
 
 The intention is usually kind. But research on emotions suggests that pushing feelings away tends to backfire, and that people do better when they are allowed to feel bad for a while. "Toxic positivity" is a popular term rather than a scientific one, but the research behind the idea is solid.
 
@@ -44,33 +44,33 @@ Toxic positivity can be aimed at other people or at yourself.
 | "Just stay positive!" | "I'm here. Do you want to talk, or would a distraction help?" |
 | To yourself: "I shouldn't feel this way." | "I feel this way, and that's allowed." |
 
-The difference is not between positive and negative words. It is between **making room for a feeling and trying to make it disappear**.
+The difference is not between positive and negative words. It is between making room for a feeling and trying to make it disappear.
 
 ## Why forced positivity backfires
 
 ### Hiding feelings does not make them go away
 
-In 2003, psychologists James Gross and Oliver John studied two ways people manage emotions. **Reappraisal** means changing how you think about a situation. **Expressive suppression** means hiding the outward signs of a feeling, such as keeping a cheerful face when you are upset.
+In 2003, psychologists James Gross and Oliver John studied two ways people manage emotions. Reappraisal means changing how you think about a situation. Expressive suppression means hiding the outward signs of a feeling, such as keeping a cheerful face when you are upset.
 
-People who habitually suppressed their emotions **felt more negative emotion and less positive emotion**, and had **lower well-being**, than people who did not. Hiding feelings, in other words, did not make them feel better. People who habitually reappraised did better on the same measures.
+People who habitually suppressed their emotions felt more negative emotion and less positive emotion, and had lower well-being, than people who did not. Hiding feelings, in other words, did not make them feel better. People who habitually reappraised did better on the same measures.
 
 Suppression also affects relationships. In a separate 2003 study, Emily Butler and colleagues had pairs of strangers discuss an upsetting topic while one of them hid their emotions. Their results suggested that suppression disrupts communication and makes interactions more stressful.
 
 ### Accepting bad feelings helps
 
-In 2018, Brett Ford, Phoebe Lam, Oliver John and Iris Mauss studied **acceptance**: letting your emotions and thoughts be there without judging them as bad. Across laboratory, diary and long-term studies, people who tended to accept their negative feelings **reacted less negatively to stress**. In a study that followed people for six months, acceptance predicted **better psychological health**, partly because accepting people felt less negative emotion during everyday stress.
+In 2018, Brett Ford, Phoebe Lam, Oliver John and Iris Mauss studied acceptance: letting your emotions and thoughts be there without judging them as bad. Across laboratory, diary and long-term studies, people who tended to accept their negative feelings reacted less negatively to stress. In a study that followed people for six months, acceptance predicted better psychological health, partly because accepting people felt less negative emotion during everyday stress.
 
 That sounds backwards, but it fits everyday experience. Being sad is hard. Being sad *and* telling yourself you should not be sad is harder.
 
 ### Pressure to be happy can increase sadness
 
-In 2012, Brock Bastian, Peter Kuppens, Matthew Hornsey and colleagues looked at what happens when people feel **others expect them to be happy and not sad**. Their findings suggested that this social pressure leads people to feel sad **more often and more intensely**. When negative feelings seem unacceptable, people end up feeling bad about feeling bad.
+In 2012, Brock Bastian, Peter Kuppens, Matthew Hornsey and colleagues looked at what happens when people feel others expect them to be happy and not sad. Their findings suggested that this social pressure leads people to feel sad more often and more intensely. When negative feelings seem unacceptable, people end up feeling bad about feeling bad.
 
 ## Positivity is not the problem
 
 None of this means optimism is harmful. Hope, gratitude and humor can help people through hard times, and looking for meaning in a difficult experience is a healthy form of reappraisal.
 
-The problem is **timing and pressure**. Encouragement offered after someone feels heard usually lands well. Encouragement used to skip over their feelings usually does not. A good test is to ask: "Am I helping them feel this, or trying to get them to stop?"
+The problem is timing and pressure. Encouragement offered after someone feels heard usually lands well. Encouragement used to skip over their feelings usually does not. A good test is to ask: "Am I helping them feel this, or trying to get them to stop?"
 
 ## How to support someone instead
 

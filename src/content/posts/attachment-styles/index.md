@@ -28,12 +28,12 @@ sources:
   - title: "Fraley (2002). Attachment Stability From Infancy to Adulthood: Meta-Analysis and Dynamic Modeling of Developmental Mechanisms. Personality and Social Psychology Review, 6(2), 123 to 151."
     url: "https://doi.org/10.1207/S15327957PSPR0602_03"
 ---
-Your **attachment style** is the way you tend to relate to people in close relationships: how comfortable you are depending on others, how much you worry about being rejected, and how you react when someone you love pulls away. The American Psychological Association describes it as heavily influenced by self-worth and trust in others, and says adult attachment is usually described with four styles:
+Your attachment style is the way you tend to relate to people in close relationships: how comfortable you are depending on others, how much you worry about being rejected, and how you react when someone you love pulls away. The American Psychological Association describes it as heavily influenced by self-worth and trust in others, and says adult attachment is usually described with four styles:
 
 - **Secure:** comfortable with closeness and with independence.
-- **Anxious** (also called preoccupied): craves closeness and worries about being abandoned.
-- **Avoidant** (also called dismissive): values independence and feels uneasy when others get too close.
-- **Fearful** (sometimes called fearful-avoidant): wants closeness but is afraid of being hurt by it.
+- Anxious (also called preoccupied): craves closeness and worries about being abandoned.
+- Avoidant (also called dismissive): values independence and feels uneasy when others get too close.
+- Fearful (sometimes called fearful-avoidant): wants closeness but is afraid of being hurt by it.
 
 That is the short version. The longer version is more useful, because the popular picture of attachment styles leaves out some important details.
 
@@ -59,7 +59,7 @@ So most people are secure. Insecure styles are common, but they are not the norm
 
 ## Styles or scales?
 
-Quizzes usually give you one label. Researchers increasingly do something different. Widely used questionnaires such as the Experiences in Close Relationships scales measure attachment on **two dimensions**:
+Quizzes usually give you one label. Researchers increasingly do something different. Widely used questionnaires such as the Experiences in Close Relationships scales measure attachment on two dimensions:
 
 - **Attachment anxiety:** how much you worry about rejection and whether your partner really cares.
 - **Attachment avoidance:** how uncomfortable you are with closeness and depending on others.
@@ -76,7 +76,7 @@ The national survey found that difficult childhood experiences of an interperson
 
 ## Can your attachment style change?
 
-Yes. A 2002 meta-analysis by R. Chris Fraley, which pooled studies that followed people over time, found that attachment security is **moderately stable** from infancy through age 19. Moderately stable means early patterns tend to carry forward, but far from perfectly. There is room for later relationships and experiences to shift them.
+Yes. A 2002 meta-analysis by R. Chris Fraley, which pooled studies that followed people over time, found that attachment security is moderately stable from infancy through age 19. Moderately stable means early patterns tend to carry forward, but far from perfectly. There is room for later relationships and experiences to shift them.
 
 In everyday terms, a style is a tendency shaped by experience, not a fixed trait you were born with.
 

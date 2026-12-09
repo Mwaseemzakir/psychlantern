@@ -24,13 +24,13 @@ sources:
   - title: "Masi, Chen, Hawkley and Cacioppo (2011). A Meta-Analysis of Interventions to Reduce Loneliness. Personality and Social Psychology Review, 15(3), 219 to 266."
     url: "https://doi.org/10.1177/1088868310377394"
 ---
-Loneliness is the painful feeling that comes from a **gap between the connection you want and the connection you have**. The American Psychological Association describes it as discomfort from being, or perceiving yourself to be, alone, and notes that the gap can be in the *number* of relationships or in their *quality*.
+Loneliness is the painful feeling that comes from a gap between the connection you want and the connection you have. The American Psychological Association describes it as discomfort from being, or perceiving yourself to be, alone, and notes that the gap can be in the *number* of relationships or in their *quality*.
 
 That second part explains something many people find confusing. You can be lonely with a full calendar, in a busy office, or in a long relationship, because loneliness is about feeling unseen or disconnected, not about how many people are around.
 
 ## Loneliness is not the same as being alone
 
-The loneliness researchers Louise Hawkley and John Cacioppo put it simply: "Loneliness is not simply being alone." They define it as **perceived** social isolation.
+The loneliness researchers Louise Hawkley and John Cacioppo put it simply: "Loneliness is not simply being alone." They define it as perceived social isolation.
 
 That distinction matters in both directions:
 
@@ -41,7 +41,7 @@ So the question to ask yourself is not "How much time do I spend with others?" b
 
 ## What loneliness does to your mind
 
-Hawkley and Cacioppo describe loneliness as a kind of alarm signal. Humans are a social species and rely on others to survive. When we feel isolated, we become **more alert to social threat** and feel more vulnerable. At the same time, loneliness increases the **desire to reconnect**.
+Hawkley and Cacioppo describe loneliness as a kind of alarm signal. Humans are a social species and rely on others to survive. When we feel isolated, we become more alert to social threat and feel more vulnerable. At the same time, loneliness increases the desire to reconnect.
 
 The trouble is that the first effect can work against the second. Their review describes loneliness as creating biases in:
 
@@ -55,8 +55,8 @@ This can become a loop. You feel lonely, so you expect rejection. You hold back 
 
 Loneliness is not only painful. A large body of research links social connection to physical health.
 
-- A 2010 meta-analysis by Julianne Holt-Lunstad and colleagues combined **148 studies with over 300,000 people**. People with stronger social relationships had a **50% greater likelihood of survival** over the study periods. The authors concluded that the effect of social relationships on mortality risk is comparable to well-established risk factors.
-- A 2015 follow-up looked separately at loneliness and isolation. After accounting for other factors, loneliness was linked with a **26% higher likelihood of death**, social isolation with 29%, and living alone with 32%.
+- A 2010 meta-analysis by Julianne Holt-Lunstad and colleagues combined 148 studies with over 300,000 people. People with stronger social relationships had a 50% greater likelihood of survival over the study periods. The authors concluded that the effect of social relationships on mortality risk is comparable to well-established risk factors.
+- A 2015 follow-up looked separately at loneliness and isolation. After accounting for other factors, loneliness was linked with a 26% higher likelihood of death, social isolation with 29%, and living alone with 32%.
 
 Hawkley and Cacioppo's review describes how loneliness may affect the body: the constant alertness to social threat can disrupt sleep and other physiological processes over time.
 
@@ -71,7 +71,7 @@ In 2011, Christopher Masi and colleagues analyzed studies of programs designed t
 3. Creating more opportunities to meet people.
 4. **Changing unhelpful thinking patterns about social situations.**
 
-When they looked only at the most rigorous studies, those with randomized comparison groups, **the fourth approach worked best**. That fits the loneliness loop described above: more opportunities to meet people help less if you go into every interaction expecting rejection.
+When they looked only at the most rigorous studies, those with randomized comparison groups, the fourth approach worked best. That fits the loneliness loop described above: more opportunities to meet people help less if you go into every interaction expecting rejection.
 
 Here is how to put that into practice:
 

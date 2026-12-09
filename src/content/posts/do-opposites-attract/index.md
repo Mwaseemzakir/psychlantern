@@ -34,13 +34,13 @@ That does not mean differences are a problem, or that similar couples are always
 The largest look at this question was published in 2023 in *Nature Human Behaviour* by Tanya Horwitz, Jared Balbona, Katie Paulich and Matthew Keller at the University of Colorado Boulder. They combined two kinds of evidence:
 
 - a review and meta-analysis of earlier studies on 22 traits, and
-- data on up to **79,074 couples** in the UK Biobank, a large British health study, covering 133 traits.
+- data on up to 79,074 couples in the UK Biobank, a large British health study, covering 133 traits.
 
-Their conclusion was clear. **Most partner correlations were positive**: couples tended to be alike. The clearest similarity was for **social attitudes, education and substance use**, such as drinking and smoking habits. Partners were also very similar in age, which is not surprising.
+Their conclusion was clear. Most partner correlations were positive: couples tended to be alike. The clearest similarity was for social attitudes, education and substance use, such as drinking and smoking habits. Partners were also very similar in age, which is not surprising.
 
-Opposites were rare. The researchers found only a handful of traits where partners differed more than chance would predict. One was **chronotype**: in the UK Biobank couples, morning people were slightly more likely to be paired with evening people than chance would suggest. Even that link was weak.
+Opposites were rare. The researchers found only a handful of traits where partners differed more than chance would predict. One was chronotype: in the UK Biobank couples, morning people were slightly more likely to be paired with evening people than chance would suggest. Even that link was weak.
 
-Researchers call the tendency to pair with similar people **assortative mating**. The reasons are partly about attraction and partly about opportunity: people tend to meet partners at school, at work and in their own communities, where others are already similar to them in many ways.
+Researchers call the tendency to pair with similar people assortative mating. The reasons are partly about attraction and partly about opportunity: people tend to meet partners at school, at work and in their own communities, where others are already similar to them in many ways.
 
 ## Why we like people who are like us
 
@@ -56,10 +56,10 @@ Researchers have suggested several reasons similarity pulls people together:
 
 In 2008, R. Matthew Montoya, Robert Horton and Jeffrey Kirchner combined 313 studies in a meta-analysis. They looked at two kinds of similarity:
 
-- **Actual similarity**: how alike two people really are, measured by questionnaires.
-- **Perceived similarity**: how alike people *think* they are.
+- Actual similarity: how alike two people really are, measured by questionnaires.
+- Perceived similarity: how alike people *think* they are.
 
-Both were linked to attraction overall. But there was a twist. **In existing relationships, actual similarity had no significant effect on attraction, while perceived similarity still did.** In other words, among people who already know each other, what matters is whether you *feel* alike, not how alike you are on a checklist.
+Both were linked to attraction overall. But there was a twist. In existing relationships, actual similarity had no significant effect on attraction, while perceived similarity still did. In other words, among people who already know each other, what matters is whether you *feel* alike, not how alike you are on a checklist.
 
 That fits common experience. Couples who feel understood and on the same team often describe themselves as very alike, even when an outsider would see plenty of differences.
 

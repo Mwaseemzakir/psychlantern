@@ -55,45 +55,45 @@ Both are forms of learning by association, and both shape everyday habits, fears
 
 ### Pavlov's dogs
 
-Russian physiologist **Ivan Pavlov** won the 1904 Nobel Prize in Physiology or Medicine for his work on digestion. While studying how dogs salivate, he noticed that they began to salivate *before* food arrived, at signs that food was coming.
+Russian physiologist Ivan Pavlov won the 1904 Nobel Prize in Physiology or Medicine for his work on digestion. While studying how dogs salivate, he noticed that they began to salivate *before* food arrived, at signs that food was coming.
 
-He went on to show that a neutral sound, such as a **metronome or a buzzer**, could make a hungry dog salivate on its own once it had been paired with food often enough. (The famous bell is mostly a feature of retellings.)
+He went on to show that a neutral sound, such as a metronome or a buzzer, could make a hungry dog salivate on its own once it had been paired with food often enough. (The famous bell is mostly a feature of retellings.)
 
 The parts of classical conditioning are usually described like this:
 
-- **Unconditioned stimulus**: something that triggers a response naturally. *Food.*
-- **Unconditioned response**: the natural reaction. *Salivating at food.*
-- **Conditioned stimulus**: a neutral signal that becomes linked to the unconditioned stimulus. *The sound.*
-- **Conditioned response**: the learned reaction to the signal alone. *Salivating at the sound.*
+- Unconditioned stimulus: something that triggers a response naturally. *Food.*
+- Unconditioned response: the natural reaction. *Salivating at food.*
+- Conditioned stimulus: a neutral signal that becomes linked to the unconditioned stimulus. *The sound.*
+- Conditioned response: the learned reaction to the signal alone. *Salivating at the sound.*
 
 ### Little Albert
 
-In 1920, psychologists **John Watson and Rosalie Rayner** showed that emotional reactions can be conditioned in people. An infant they called "Albert B." was shown a white rat, which did not frighten him. Then, each time he reached for the rat, they made a loud, startling noise by striking a steel bar behind him. After several pairings, Albert became distressed at the sight of the rat alone, and his fear spread to other furry things.
+In 1920, psychologists John Watson and Rosalie Rayner showed that emotional reactions can be conditioned in people. An infant they called "Albert B." was shown a white rat, which did not frighten him. Then, each time he reached for the rat, they made a loud, startling noise by striking a steel bar behind him. After several pairings, Albert became distressed at the sight of the rat alone, and his fear spread to other furry things.
 
 The study would never be allowed today: the child was deliberately frightened, and his fear was never removed. But it showed that fears can be learned through association, an idea that still underpins how some phobias are understood.
 
 ### Everyday examples
 
-- **Food aversions**: getting sick after a meal can make you feel queasy at the smell of that food for years.
-- **Anxiety triggers**: a ringtone or a particular email sender can bring a jolt of stress if it has often come with bad news.
-- **Advertising**: brands pair products with attractive people, music and happy scenes, hoping the good feelings carry over.
+- Food aversions: getting sick after a meal can make you feel queasy at the smell of that food for years.
+- Anxiety triggers: a ringtone or a particular email sender can bring a jolt of stress if it has often come with bad news.
+- Advertising: brands pair products with attractive people, music and happy scenes, hoping the good feelings carry over.
 
 ## Operant conditioning
 
 ### Thorndike's cats and Skinner's boxes
 
-Before Skinner, American psychologist **Edward Thorndike** put hungry cats in "puzzle boxes" that they could escape by pressing a lever or pulling a loop. At first they escaped by chance. Over repeated trials, they got faster. Thorndike summed this up in his **law of effect**: behavior followed by a satisfying result is more likely to be repeated.
+Before Skinner, American psychologist Edward Thorndike put hungry cats in "puzzle boxes" that they could escape by pressing a lever or pulling a loop. At first they escaped by chance. Over repeated trials, they got faster. Thorndike summed this up in his law of effect: behavior followed by a satisfying result is more likely to be repeated.
 
-**B. F. Skinner** developed this into operant conditioning. Using boxes in which animals could press a lever or peck a key, he studied in detail how the timing and pattern of rewards shape behavior.
+B. F. Skinner developed this into operant conditioning. Using boxes in which animals could press a lever or peck a key, he studied in detail how the timing and pattern of rewards shape behavior.
 
 ### Reinforcement and punishment
 
-Operant conditioning has four basic types of consequence. "Positive" means something is **added**; "negative" means something is **removed**.
+Operant conditioning has four basic types of consequence. "Positive" means something is added; "negative" means something is removed.
 
 | | Something is added | Something is removed |
 |---|---|---|
-| **Behavior increases** | **Positive reinforcement**: praise for finishing homework | **Negative reinforcement**: the seatbelt alarm stops when you buckle up |
-| **Behavior decreases** | **Positive punishment**: a fine for speeding | **Negative punishment**: losing phone time for breaking a rule |
+| **Behavior increases** | Positive reinforcement: praise for finishing homework | Negative reinforcement: the seatbelt alarm stops when you buckle up |
+| **Behavior decreases** | Positive punishment: a fine for speeding | Negative punishment: losing phone time for breaking a rule |
 
 The most common mix-up is between negative reinforcement and punishment. Negative reinforcement *strengthens* a behavior by ending something unpleasant. Punishment *weakens* a behavior.
 
@@ -103,7 +103,7 @@ Skinner found that rewards given on an unpredictable schedule produce behavior t
 
 ## How learned responses fade
 
-Both kinds of learning can weaken through **extinction**. If the sound keeps coming without food, the dog gradually stops salivating. If a behavior stops being rewarded, it gradually fades.
+Both kinds of learning can weaken through extinction. If the sound keeps coming without food, the dog gradually stops salivating. If a behavior stops being rewarded, it gradually fades.
 
 Extinction is not always permanent. A response can return after a break, which is one reason old habits and fears can resurface.
 

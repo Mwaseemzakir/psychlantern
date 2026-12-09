@@ -30,7 +30,7 @@ sources:
 ---
 The Stanford Prison Experiment was a 1971 study in which college students were randomly assigned to play prison guards or prisoners in a mock jail in the basement of Stanford University's psychology building. It was led by psychologist Philip Zimbardo. Planned to last two weeks, it was stopped after six days, after some guards became abusive and some prisoners showed signs of extreme stress.
 
-For decades it was taught as proof that ordinary people turn cruel when you put them in a powerful role. Since then, archive material and interviews with participants have raised serious doubts about that conclusion. Here is what happened, what was found later, and what is left of the lesson.
+For decades it was taught as proof that ordinary people turn cruel when you put them in a powerful role. Since then, archive material and interviews with participants have raised serious doubts about that conclusion.
 
 ## What happened in the study
 
@@ -42,7 +42,7 @@ The study was ended on the sixth day.
 
 ## The story it came to tell
 
-The lesson drawn from the study was a "situational" one: that the power of a situation and a role can overwhelm individual character. You do not need bad people to get abuse, the argument went. You need a bad system. The study became a fixture of introductory textbooks and of public discussions about prisons, policing and institutional abuse.
+The lesson drawn from the study was a "situational" one: that the power of a situation and a role can overwhelm individual character. The argument was that abuse needs no bad people, only a bad system. The study became a fixture of introductory textbooks and of public discussions about prisons, policing and institutional abuse.
 
 ## What later investigations found
 
@@ -50,11 +50,11 @@ Criticism of the study is not new, but it grew sharply after researcher Thibault
 
 His main findings:
 
-- **The guards were given instructions.** Archive material shows they received fairly precise guidance on how to treat prisoners, rather than inventing their behavior from scratch.
-- **The guards were not told they were the subjects.** Many seem to have believed they were helping the researchers study the prisoners, which would give them a reason to play their part hard.
-- **The study borrowed from an earlier one.** It drew on a mock-prison exercise designed and run by students in one of Zimbardo's classes three months before.
-- **Data collection was incomplete and selective.**
-- **Participants were rarely fully immersed.** Le Texier argued they were almost never completely absorbed by the situation in the way the textbook account suggests.
+- The guards were given instructions. Archive material shows they received fairly precise guidance on how to treat prisoners, rather than inventing their behavior from scratch.
+- The guards were not told they were the subjects. Many seem to have believed they were helping the researchers study the prisoners, which would give them a reason to play their part hard.
+- The study borrowed from an earlier one. It drew on a mock-prison exercise designed and run by students in one of Zimbardo's classes three months before.
+- Data collection was incomplete and selective.
+- Participants were rarely fully immersed. Le Texier argued they were almost never completely absorbed by the situation in the way the textbook account suggests.
 
 His findings also support an older criticism about "demand characteristics": clues in a study that tell participants what the researcher expects, so they behave accordingly. Le Texier also argued that most textbooks had ignored these criticisms, misleading students and the public about how solid the study was.
 
@@ -80,9 +80,9 @@ In a 2012 paper, Haslam and Reicher applied the same reading to both Zimbardo's 
 
 Even with its flaws, the study points to some things worth keeping:
 
-- **Roles and rules shape behavior.** This is supported by much other research, even if this study is a weak demonstration of it.
-- **Leadership matters.** If guards were encouraged toward harshness, that is itself a lesson about how cruelty in institutions can be guided from above.
-- **People are not interchangeable.** Some guards were cruel, some were fair, and some quietly did favors for the prisoners. The situation did not make everyone the same.
-- **Famous studies need checking.** A dramatic story can travel for decades before anyone reads the archive. The same is true of other well-known findings, which is one reason it helps to understand [confirmation bias](post:confirmation-bias).
+- Roles and rules shape behavior. This is supported by much other research, even if this study is a weak demonstration of it.
+- Leadership matters. If guards were encouraged toward harshness, that is itself a lesson about how cruelty in institutions can be guided from above.
+- People are not interchangeable. Some guards were cruel, some were fair, and some quietly did favors for the prisoners. The situation did not make everyone the same.
+- Famous studies need checking. A dramatic story can travel for decades before anyone reads the archive. The same is true of other well-known findings, which is one reason it helps to understand [confirmation bias](post:confirmation-bias).
 
 If you meet the study in a textbook or a documentary today, the fairest description is this: a vivid, influential demonstration that was never a clean experiment, and that cannot on its own prove that ordinary people turn cruel when given power.

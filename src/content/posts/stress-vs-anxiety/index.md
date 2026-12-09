@@ -54,7 +54,7 @@ The APA notes that stressors can be short-term, like a deadline, or long-term, l
 
 NIMH describes anxiety as the body's reaction to stress that can occur even when there is no current threat. The APA puts it as persistent, excessive worries that do not go away even in the absence of a stressor.
 
-Put simply: with stress, the pressure is in front of you. With anxiety, the alarm keeps ringing after the pressure has gone, or rings without a clear reason.
+With stress, the pressure is in front of you. With anxiety, the alarm keeps ringing after the pressure has gone, or rings without a clear reason.
 
 Feeling anxious from time to time is a normal part of life, for example before an interview or a hard conversation. Anxiety on its own is not a disorder.
 
@@ -77,10 +77,10 @@ This is why you cannot tell them apart by how your body feels alone. The more us
 
 These questions are not a diagnosis, but they can help you understand what you are feeling:
 
-1. **Can I name what is causing this?** If the answer is a specific deadline, conflict or event, it is likely stress.
-2. **Would it ease if that situation were resolved?** If you imagine the deadline passed and the feeling would lift, that points to stress. If you expect the worry would just find something new, that leans toward anxiety.
-3. **How long has it been going on?** Stress tends to track the situation. Anxiety that lingers for weeks or months, across many situations, deserves more attention.
-4. **Is it getting in the way of my life?** This is the question that matters most, and it is covered below.
+1. Can I name what is causing this? If the answer is a specific deadline, conflict or event, it is likely stress.
+2. Would it ease if that situation were resolved? If you imagine the deadline passed and the feeling would lift, that points to stress. If you expect the worry would just find something new, that leans toward anxiety.
+3. How long has it been going on? Stress tends to track the situation. Anxiety that lingers for weeks or months, across many situations, deserves more attention.
+4. Is it getting in the way of my life? This is the question that matters most, and it is covered below.
 
 ## When anxiety becomes an anxiety disorder
 
@@ -99,7 +99,7 @@ NIMH and the APA suggest some everyday steps that can help with stress and anxie
 - Cut back on excess caffeine, such as coffee and soft drinks.
 - Keep a journal to get worries out of your head and onto paper.
 - Try relaxation exercises, such as deep breathing or mindfulness. Apps can guide you.
-- **Notice and challenge unhelpful thoughts.** Ask whether a worry is likely, and what you would tell a friend who had it.
+- Notice and challenge unhelpful thoughts. Ask whether a worry is likely, and what you would tell a friend who had it.
 - Reach out to people who help you cope in a positive way.
 
 Stress can also feed avoidance. If you have been putting things off because they feel overwhelming, our article on [why we procrastinate](post:why-do-i-procrastinate) explains how that cycle works.

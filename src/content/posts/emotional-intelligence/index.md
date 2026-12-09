@@ -24,7 +24,7 @@ sources:
   - title: "Mattingly and Kraiger (2019). Can emotional intelligence be trained? A meta-analytical investigation. Human Resource Management Review, 29(2), 140 to 155."
     url: "https://doi.org/10.1016/j.hrmr.2018.03.002"
 ---
-**Emotional intelligence (EI, often called EQ) is the ability to recognize, understand and manage emotions, both your own and other people's, and to use that understanding to think and act well.** The idea was introduced by the psychologists Peter Salovey and John Mayer in 1990, and became famous through a best-selling book by the psychologist and science journalist Daniel Goleman.
+Emotional intelligence (EI, often called EQ) is the ability to recognize, understand and manage emotions, both your own and other people's, and to use that understanding to think and act well. The idea was introduced by the psychologists Peter Salovey and John Mayer in 1990, and became famous through a best-selling book by the psychologist and science journalist Daniel Goleman.
 
 The popular version and the research version are not quite the same thing, and knowing the difference helps you make sense of the many EQ tests and courses on offer.
 
@@ -59,7 +59,7 @@ The honest answer is: sometimes, and less than popular books claim.
 - Mayer and colleagues' review reports that EI measures are related to social outcomes, performance, and psychological and physical well-being.
 - But Joseph and Newman's meta-analysis found that the link between ability EI and job performance is inconsistent. It predicted better performance in jobs with high "emotional labor", such as roles where you manage your emotions for customers or patients, but worse performance in jobs with low emotional labor.
 
-The authors even refer to "the EI fad in personnel selection". In other words, emotional skills clearly matter in some work and relationships, but they are not a magic predictor of success everywhere.
+The authors even refer to "the EI fad in personnel selection". Emotional skills clearly matter in some work and relationships, but they are not a magic predictor of success everywhere.
 
 ## Can emotional intelligence be improved?
 
@@ -71,10 +71,10 @@ One caution from the same study: effects were larger in published studies than i
 
 Using the four skills as a guide:
 
-1. **Name what you feel, precisely.** "Bad" is vague. "Embarrassed", "disappointed" or "anxious" are more useful, because each points to a different cause and a different response.
-2. **Pause before reading others.** Before deciding what someone's tone means, consider a second explanation. Are they upset with you, or just busy?
-3. **Notice how emotions change.** Pay attention to what tends to come before your irritation or low mood, such as tiredness, hunger or a particular kind of situation.
-4. **Have a plan for strong emotions.** Decide in advance what helps you calm down, such as a short walk or a few slow breaths, and use it before you respond.
-5. **Ask for feedback.** Because self-ratings of EQ overlap with how we like to see ourselves, other people's views are a useful check. Our article on [the Dunning-Kruger effect](post:dunning-kruger-effect) explains why self-assessment can be unreliable.
+1. Name what you feel, precisely. "Bad" is vague. "Embarrassed", "disappointed" or "anxious" are more useful, because each points to a different cause and a different response.
+2. Pause before reading others. Before deciding what someone's tone means, consider a second explanation. Are they upset with you, or just busy?
+3. Notice how emotions change. Pay attention to what tends to come before your irritation or low mood, such as tiredness, hunger or a particular kind of situation.
+4. Have a plan for strong emotions. Decide in advance what helps you calm down, such as a short walk or a few slow breaths, and use it before you respond.
+5. Ask for feedback. Because self-ratings of EQ overlap with how we like to see ourselves, other people's views are a useful check. Our article on [the Dunning-Kruger effect](post:dunning-kruger-effect) explains why self-assessment can be unreliable.
 
 Emotional intelligence is not about being calm or nice all the time. It is about seeing emotions clearly and responding to them in a way that fits the situation.

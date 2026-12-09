@@ -25,7 +25,7 @@ sources:
   - title: "Associated Press, via PBS NewsHour (2022). 'Gaslighting' is Merriam-Webster's 2022 word of the year."
     url: "https://www.pbs.org/newshour/arts/gaslighting-is-merriam-websters-2022-word-of-the-year"
 ---
-**Gaslighting is a form of manipulation that makes a person doubt their own memory, perceptions or understanding of events.** The American Psychological Association's dictionary defines "to gaslight" in exactly those terms, and notes that the word is a colloquial term rather than a clinical diagnosis.
+Gaslighting is a form of manipulation that makes a person doubt their own memory, perceptions or understanding of events. The American Psychological Association's dictionary defines "to gaslight" in exactly those terms, and notes that the word is a colloquial term rather than a clinical diagnosis.
 
 > If you feel unsafe in a relationship right now, you can skip to [where to get help](#where-to-get-help).
 
@@ -43,11 +43,11 @@ Its popularity has exploded. Merriam-Webster named "gaslighting" its word of the
 
 The National Domestic Violence Hotline describes several tactics an abusive partner might use. In plain terms:
 
-- **Withholding.** Pretending not to understand you, or refusing to listen, so that conversations about a problem go nowhere.
-- **Countering.** Questioning your memory of events even when you remember them accurately. "That's not what happened."
-- **Blocking or diverting.** Changing the subject, or turning the conversation to questions about your thinking. "You're imagining things again."
-- **Trivializing.** Making your needs or feelings seem unimportant. "You're too sensitive."
-- **Forgetting or denying.** Pretending to have forgotten what happened, or denying things such as promises they made.
+- Withholding. Pretending not to understand you, or refusing to listen, so that conversations about a problem go nowhere.
+- Countering. Questioning your memory of events even when you remember them accurately. "That's not what happened."
+- Blocking or diverting. Changing the subject, or turning the conversation to questions about your thinking. "You're imagining things again."
+- Trivializing. Making your needs or feelings seem unimportant. "You're too sensitive."
+- Forgetting or denying. Pretending to have forgotten what happened, or denying things such as promises they made.
 
 Any one of these lines on its own can come up in an ordinary argument. What makes it gaslighting is the pattern and the purpose behind it.
 
@@ -57,11 +57,11 @@ According to Psychology Today, the manipulation often starts small and grows ove
 
 Because the word has become so common, it is often used for things that are painful but are not gaslighting. Getting this right matters, both so that real gaslighting is taken seriously and so that ordinary conflict is not treated as abuse.
 
-**A disagreement is not gaslighting.** Two people can honestly remember the same conversation differently. Someone telling you "I don't remember it that way" is not trying to erase your reality.
+A disagreement is not gaslighting. Two people can honestly remember the same conversation differently. Someone telling you "I don't remember it that way" is not trying to erase your reality.
 
-**Being wrong is not gaslighting.** A partner, friend or boss who is mistaken, even stubbornly, is not necessarily manipulating you.
+Being wrong is not gaslighting. A partner, friend or boss who is mistaken, even stubbornly, is not necessarily manipulating you.
 
-**A single lie is not gaslighting.** Lying is harmful, but gaslighting describes something more systematic.
+A single lie is not gaslighting. Lying is harmful, but gaslighting describes something more systematic.
 
 Psychology Today draws the line this way: manipulation is a fairly common tactic that almost anyone can use, while gaslighting, and people who do it, are rarer. Gaslighting involves a pattern of abusive behaviors meant not just to influence someone, but to control them.
 
@@ -100,7 +100,7 @@ Most writing about gaslighting focuses on partners, and that is where the resear
 If something in this article sounds familiar, you do not have to be certain it is gaslighting before you talk to someone.
 
 - Talk to someone you trust outside the relationship. A second perspective can help when you are unsure of your own.
-- **Keep your own record.** Some people find it helpful to write down what happened, with dates, privately and somewhere the other person cannot access.
-- **Talk to a professional.** A counselor or therapist can help you make sense of what is happening and what you want to do.
-- **Contact a domestic violence service.** In the United States, The National Domestic Violence Hotline is available by calling 1-800-799-7233, texting START to 88788, or chatting online at thehotline.org. Elsewhere, local services can help even if you are not sure the situation counts as abuse.
+- Keep your own record. Some people find it helpful to write down what happened, with dates, privately and somewhere the other person cannot access.
+- Talk to a professional. A counselor or therapist can help you make sense of what is happening and what you want to do.
+- Contact a domestic violence service. In the United States, The National Domestic Violence Hotline is available by calling 1-800-799-7233, texting START to 88788, or chatting online at thehotline.org. Elsewhere, local services can help even if you are not sure the situation counts as abuse.
 - If you are in immediate danger, call your local emergency number. See our [crisis resources](/disclaimer/#crisis) for helplines in several countries.

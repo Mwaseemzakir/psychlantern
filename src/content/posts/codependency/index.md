@@ -45,7 +45,7 @@ People described as codependent often recognize several of these:
 - Hiding your own feelings to keep the peace.
 - Trying to control the other person's behavior, often out of worry, through advice, monitoring or pressure.
 - A weak sense of who you are apart from the relationship, or not knowing what you want.
-- **Feeling worthwhile mainly when you are needed.**
+- Feeling worthwhile mainly when you are needed.
 - Staying in harmful situations because leaving feels impossible or selfish.
 
 Not everyone with some of these traits is "codependent". Most people show some of them at times. The concern is when they become a lasting pattern that leaves you exhausted and unhappy.
@@ -54,11 +54,11 @@ Not everyone with some of these traits is "codependent". Most people show some o
 
 Codependency has been studied less than its popularity suggests, partly because there is no single agreed definition.
 
-**Measuring it.** In 2012, Marks and colleagues in Australia developed and tested a 19-item questionnaire called the Composite Codependency Scale. The researchers found that higher scores were linked to more depression, anxiety and stress, more dysfunction in people's families of origin, and lower self-esteem.
+Measuring it. In 2012, Marks and colleagues in Australia developed and tested a 19-item questionnaire called the Composite Codependency Scale. The researchers found that higher scores were linked to more depression, anxiety and stress, more dysfunction in people's families of origin, and lower self-esteem.
 
-**How people describe it.** In 2020, a UK team led by Ingrid Bacon interviewed people from codependency support groups in depth. Three themes stood out:
+How people describe it. In 2020, a UK team led by Ingrid Bacon interviewed people from codependency support groups in depth. Three themes stood out:
 
-- **A lack of a clear sense of self.**
+- A lack of a clear sense of self.
 - An extreme imbalance in life, with emotional energy, relationships and work all tilted toward others.
 - A belief that their difficulties traced back to childhood experiences of parental abandonment or control.
 
@@ -82,11 +82,11 @@ People often trace these patterns to their early relationships. Growing up with 
 
 ## How to start changing the pattern
 
-1. **Notice the pattern.** Pay attention to moments when you jump in to fix, rescue or smooth things over. Ask: "Whose problem is this?"
-2. **Practice small limits.** Saying no to something small, and seeing that the relationship survives, builds confidence for bigger limits.
-3. **Rebuild your own life.** Reconnect with friends, interests and goals that have nothing to do with the other person.
-4. **Let others own their choices.** You can care about someone without carrying the consequences of their decisions for them.
-5. **Expect discomfort.** Changing a long pattern often feels selfish or frightening at first. That feeling is not proof you are doing something wrong.
-6. **Get support.** Support groups and therapy can help, especially if the relationship involves addiction or abuse.
+1. Notice the pattern. Pay attention to moments when you jump in to fix, rescue or smooth things over. Ask: "Whose problem is this?"
+2. Practice small limits. Saying no to something small, and seeing that the relationship survives, builds confidence for bigger limits.
+3. Rebuild your own life. Reconnect with friends, interests and goals that have nothing to do with the other person.
+4. Let others own their choices. You can care about someone without carrying the consequences of their decisions for them.
+5. Expect discomfort. Changing a long pattern often feels selfish or frightening at first. That feeling is not proof you are doing something wrong.
+6. Get support. Support groups and therapy can help, especially if the relationship involves addiction or abuse.
 
 If the relationship involves control, threats or violence, the problem is not your codependency, and your safety comes first. Our article on [gaslighting](post:what-is-gaslighting) may help, and our [crisis resources](/disclaimer/#crisis) list helplines in several countries.

@@ -69,7 +69,7 @@ Other researchers responded in the same journal. Some agreed loss aversion is le
 A fair summary of where things stand:
 
 - Loss aversion shows up often, and the average effect across many studies is close to two.
-- **It is not a fixed constant.** Its size varies widely between people, situations and amounts of money.
+- It is not a fixed constant. Its size varies widely between people, situations and amounts of money.
 - It may be weak or absent for small, routine amounts, which is one of the points in dispute.
 
 So "losses always hurt exactly twice as much" is too strong. "Losses often loom larger than gains" is a fair reading.
@@ -78,10 +78,10 @@ So "losses always hurt exactly twice as much" is too strong. "Losses often loom 
 
 You do not need to settle the academic debate to notice loss aversion in your own choices. Common examples:
 
-- **Holding losing investments.** Selling a share below what you paid "makes the loss real", so people wait for it to come back, even when they would not buy it today.
-- **Fear of fees and penalties.** A charge often feels worse than a discount of the same size feels good.
-- **Keeping things you do not use.** The endowment effect makes clutter, unused subscriptions and old gadgets feel more valuable than they are.
-- **Avoiding risks worth taking.** A job change, a negotiation or an investment with a good expected payoff can feel too risky because the possible loss dominates.
+- Holding losing investments. Selling a share below what you paid "makes the loss real", so people wait for it to come back, even when they would not buy it today.
+- Fear of fees and penalties. A charge often feels worse than a discount of the same size feels good.
+- Keeping things you do not use. The endowment effect makes clutter, unused subscriptions and old gadgets feel more valuable than they are.
+- Avoiding risks worth taking. A job change, a negotiation or an investment with a good expected payoff can feel too risky because the possible loss dominates.
 
 Loss aversion also feeds the sunk cost fallacy: walking away from a failing project turns money already spent into a confirmed loss.
 
@@ -89,9 +89,9 @@ Loss aversion also feeds the sunk cost fallacy: walking away from a failing proj
 
 A few habits can keep loss aversion from making choices for you:
 
-1. **Ask the "would I buy it today?" question.** For an investment, an item or a subscription, ask whether you would pay the current price for it now. If not, owning it is probably the main reason you are keeping it.
-2. **Look at the bigger picture.** A single loss feels large on its own. Seen as one decision among many, the same loss is easier to judge. Checking investments less often can help for the same reason.
-3. **Rewrite the frame.** Describe the same choice as a gain and as a loss, and see whether your answer changes. If it does, the framing is doing the deciding.
-4. **Set rules in advance.** Decide when you will sell, cancel or walk away before you are emotionally invested, then follow the rule.
+1. Ask the "would I buy it today?" question. For an investment, an item or a subscription, ask whether you would pay the current price for it now. If not, owning it is probably the main reason you are keeping it.
+2. Look at the bigger picture. A single loss feels large on its own. Seen as one decision among many, the same loss is easier to judge. Checking investments less often can help for the same reason.
+3. Rewrite the frame. Describe the same choice as a gain and as a loss, and see whether your answer changes. If it does, the framing is doing the deciding.
+4. Set rules in advance. Decide when you will sell, cancel or walk away before you are emotionally invested, then follow the rule.
 
 None of this means losses do not matter. A real loss can be serious. The point is to weigh it at its true size, not at the size it feels.

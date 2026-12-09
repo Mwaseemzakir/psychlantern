@@ -31,9 +31,9 @@ sources:
   - title: "Smith (2014). What is the difference between envy and jealousy? Psychology Today."
     url: "https://www.psychologytoday.com/us/blog/joy-and-pain/201401/what-is-the-difference-between-envy-and-jealousy"
 ---
-**Envy is wanting what someone else has. Jealousy is fearing you will lose what you have to someone else.**
+Envy is wanting what someone else has. Jealousy is fearing you will lose what you have to someone else.
 
-Envy involves two people: you and the person who has the promotion, the house or the talent you want. Jealousy involves three: you, someone you care about, and a rival who might take them away. Envy is a reaction to *lacking* something. Jealousy is a reaction to the *threat of losing* something, usually a relationship.
+Envy involves two people: you and the person who has the promotion, the house or the talent you want. Jealousy involves three: you, someone you care about, and a rival who might take them away. Envy is a reaction to lacking something. Jealousy is a reaction to the threat of losing something, usually a relationship.
 
 In everyday English, the two words get mixed up all the time. "I'm so jealous of your holiday" is, strictly, envy. That is not a mistake worth correcting at dinner, but knowing which feeling you have helps you understand what it is telling you.
 
@@ -76,9 +76,9 @@ Jealousy is a signal that a relationship matters to you and that you feel it mig
 
 A few questions help sort out which:
 
-- **What exactly happened?** Separate what you saw from what you imagined.
-- **Is this a pattern in me?** If you feel jealous in most relationships, the feeling may say more about your worries than about this person. Our article on [attachment styles](post:attachment-styles) explains why some people feel more anxious about closeness than others.
-- **Can I say it without blaming?** "I felt left out when you spent the party with Sam" opens a conversation. "You obviously like Sam more than me" starts a fight.
+- What exactly happened? Separate what you saw from what you imagined.
+- Is this a pattern in me? If you feel jealous in most relationships, the feeling may say more about your worries than about this person. Our article on [attachment styles](post:attachment-styles) explains why some people feel more anxious about closeness than others.
+- Can I say it without blaming? "I felt left out when you spent the party with Sam" opens a conversation. "You obviously like Sam more than me" starts a fight.
 
 Jealousy becomes a problem when it turns into controlling behavior: checking someone's phone, limiting who they see, or punishing them for normal friendships. If you are on the receiving end of that, it is not a sign of love. Our article on [love bombing](post:love-bombing) covers how intense attention can be part of a controlling pattern.
 
@@ -86,9 +86,9 @@ Jealousy becomes a problem when it turns into controlling behavior: checking som
 
 Because envy points at something you want, it can be useful information. When you feel it:
 
-1. **Name it honestly.** "I envy her promotion" is more useful than "she is so annoying".
-2. **Ask what exactly you want.** Is it her job title, her confidence, her freedom? The answer can surprise you.
-3. **Ask whether it is reachable.** The research suggests envy motivates when you believe you can improve. If it is reachable, make a plan. If it is not, let the comparison go.
-4. **Watch for the malicious version.** If you notice you want the other person to fail, or you are telling yourself their success was unfair, slow down. That is the kind of envy that tends to harm relationships and does nothing for you.
+1. Name it honestly. "I envy her promotion" is more useful than "she is so annoying".
+2. Ask what exactly you want. Is it her job title, her confidence, her freedom? The answer can surprise you.
+3. Ask whether it is reachable. The research suggests envy motivates when you believe you can improve. If it is reachable, make a plan. If it is not, let the comparison go.
+4. Watch for the malicious version. If you notice you want the other person to fail, or you are telling yourself their success was unfair, slow down. That is the kind of envy that tends to harm relationships and does nothing for you.
 
 Comparing yourself with others is something everyone does. Turning it into a plan, instead of resentment, is the part you can practice.

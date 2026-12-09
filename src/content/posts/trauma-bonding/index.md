@@ -32,14 +32,14 @@ The phrase has also picked up a looser everyday meaning: bonding with someone by
 
 Psychology Today describes a trauma bond as resting on a foundation of abuse, which can include threats, manipulation, control, shaming, gaslighting and sabotage, mixed with intermittent moments of calm and affection. This pattern of highs and lows increases the victim's attachment to the abuser and helps keep the relationship going.
 
-The key word is *intermittent*. If someone were cruel all the time, leaving would be an easier decision. Unpredictable kindness changes that. Each warm moment brings relief and hope that the "real" person is back, and the person being harmed may work harder and harder to earn those moments.
+The key word is intermittent. If someone were cruel all the time, leaving would be an easier decision. Unpredictable kindness changes that. Each warm moment brings relief and hope that the "real" person is back, and the person being harmed may work harder and harder to earn those moments.
 
 People who have been in these relationships often describe a cycle like this:
 
-1. **Tension builds.** You feel you are walking on eggshells.
-2. **Harm happens.** An outburst, threat, insult or act of control.
-3. **Reconciliation.** Apologies, affection, gifts or promises to change.
-4. **Calm.** Things seem fine for a while, and the harm feels like an exception.
+1. Tension builds. You feel you are walking on eggshells.
+2. Harm happens. An outburst, threat, insult or act of control.
+3. Reconciliation. Apologies, affection, gifts or promises to change.
+4. Calm. Things seem fine for a while, and the harm feels like an exception.
 
 ## What the research shows
 
@@ -53,11 +53,11 @@ This is one of the few direct studies of trauma bonding. Much of what is written
 
 Psychology Today lists several signs, including:
 
-- **You don't like the person, but you can't let go.** You may feel angry with them but know it is unsafe to say so, or have physical reactions when they are near or touch you.
-- **The relationship runs on guilt and shame.** When you speak up for your needs, you are told you are selfish or demanding.
-- **You're not sure you would leave even if things got worse.** The longer the abuse goes on, the more normal it can feel.
-- **You are adored, then devalued.** You swing between being someone who "can do no wrong" and someone who "can do no right".
-- **You are always on guard.** You feel like you are walking on eggshells.
+- You don't like the person, but you can't let go. You may feel angry with them but know it is unsafe to say so, or have physical reactions when they are near or touch you.
+- The relationship runs on guilt and shame. When you speak up for your needs, you are told you are selfish or demanding.
+- You're not sure you would leave even if things got worse. The longer the abuse goes on, the more normal it can feel.
+- You are adored, then devalued. You swing between being someone who "can do no wrong" and someone who "can do no right".
+- You are always on guard. You feel like you are walking on eggshells.
 
 People also describe defending the person to friends and family, hiding what happens, feeling you are the only one who understands them, and returning after promising yourself you would not.
 
@@ -65,21 +65,21 @@ People also describe defending the person to friends and family, hiding what hap
 
 People in trauma bonds often hear, or tell themselves, "Why don't you just leave?" The research points to why that question misses the point:
 
-- **The bond is built by the pattern, not by weakness.** Dutton and Painter's findings link attachment to the relationship's dynamics, not to the victim's character.
-- **Power imbalances trap people.** Money, housing, children, immigration status or isolation from friends can make leaving genuinely dangerous or difficult.
-- **Self-doubt is part of the abuse.** Constant blame and denial can make you question your own memory and judgment. Our article on [gaslighting](post:what-is-gaslighting) explains how that works.
-- **Relationships often start intensely.** Many abusive relationships begin with an overwhelming rush of affection, which becomes the memory people hold on to. See our guide to [love bombing](post:love-bombing).
+- The bond is built by the pattern, not by weakness. Dutton and Painter's findings link attachment to the relationship's dynamics, not to the victim's character.
+- Power imbalances trap people. Money, housing, children, immigration status or isolation from friends can make leaving genuinely dangerous or difficult.
+- Self-doubt is part of the abuse. Constant blame and denial can make you question your own memory and judgment. Our article on [gaslighting](post:what-is-gaslighting) explains how that works.
+- Relationships often start intensely. Many abusive relationships begin with an overwhelming rush of affection, which becomes the memory people hold on to. See our guide to [love bombing](post:love-bombing).
 
 ## Breaking a trauma bond
 
 There is no single route, and leaving an abusive relationship can be the most dangerous time, so safety planning matters. Steps people commonly find helpful include:
 
-- **Name the pattern.** Writing down what happens, including the cycle of harm and reconciliation, can make it harder for the good moments to erase the bad ones.
-- **Reconnect with people you trust.** Abusive relationships often isolate people. Friends and family can offer an outside view and practical support.
-- **Talk to a domestic violence service.** They can help you plan for safety, whether or not you are ready to leave. In the United States, [The National Domestic Violence Hotline](https://www.thehotline.org/) is available by calling 1-800-799-7233 or texting START to 88788.
-- **Limit contact if you can.** After leaving, cutting or reducing contact gives the attachment a chance to fade. Dutton and Painter found it does weaken over time, even if slowly.
-- **Get professional support.** A therapist experienced in abuse and trauma can help you understand the bond and rebuild trust in your own judgment.
-- **Expect mixed feelings.** Missing someone who hurt you is a normal part of recovery, not a sign you made the wrong choice.
+- Name the pattern. Writing down what happens, including the cycle of harm and reconciliation, can make it harder for the good moments to erase the bad ones.
+- Reconnect with people you trust. Abusive relationships often isolate people. Friends and family can offer an outside view and practical support.
+- Talk to a domestic violence service. They can help you plan for safety, whether or not you are ready to leave. In the United States, [The National Domestic Violence Hotline](https://www.thehotline.org/) is available by calling 1-800-799-7233 or texting START to 88788.
+- Limit contact if you can. After leaving, cutting or reducing contact gives the attachment a chance to fade. Dutton and Painter found it does weaken over time, even if slowly.
+- Get professional support. A therapist experienced in abuse and trauma can help you understand the bond and rebuild trust in your own judgment.
+- Expect mixed feelings. Missing someone who hurt you is a normal part of recovery, not a sign you made the wrong choice.
 
 Psychology Today puts it simply: with support, healing is always possible.
 

@@ -58,10 +58,10 @@ In 2015, Stefan Roth, Thomas Robbert and Lennart Straus pooled 98 results from e
 
 Researchers have suggested several reasons, and more than one is probably at work:
 
-- **We hate waste.** In a 1999 review, Arkes and Peter Ayton argued that the sunk cost effect may come from overapplying a useful rule: "don't waste". Because the rule is usually sensible, people apply it even when it no longer fits.
-- **Quitting feels like a loss.** Walking away turns a cost into a confirmed loss. Arkes and Blumer linked the effect to prospect theory, which describes how losses weigh more heavily than gains of the same size.
-- **We want to look consistent.** Changing course can feel like admitting a mistake, to others and to yourself. This links to [cognitive dissonance](post:cognitive-dissonance), the discomfort of holding two clashing beliefs such as "I make good decisions" and "this decision was bad".
-- **Hope.** After so much effort, it is easy to believe success is just around the corner.
+- We hate waste. In a 1999 review, Arkes and Peter Ayton argued that the sunk cost effect may come from overapplying a useful rule: "don't waste". Because the rule is usually sensible, people apply it even when it no longer fits.
+- Quitting feels like a loss. Walking away turns a cost into a confirmed loss. Arkes and Blumer linked the effect to prospect theory, which describes how losses weigh more heavily than gains of the same size.
+- We want to look consistent. Changing course can feel like admitting a mistake, to others and to yourself. This links to [cognitive dissonance](post:cognitive-dissonance), the discomfort of holding two clashing beliefs such as "I make good decisions" and "this decision was bad".
+- Hope. After so much effort, it is easy to believe success is just around the corner.
 
 Arkes and Ayton also noted something surprising: there is little good evidence that animals commit the sunk cost fallacy in the way humans do. In biology the same pattern is sometimes called the "Concorde fallacy", after the supersonic airliner that governments kept funding long after its commercial prospects were doubtful.
 
@@ -69,20 +69,20 @@ Arkes and Ayton also noted something surprising: there is little good evidence t
 
 Not every decision to continue is a fallacy. What you have already invested can be a reasonable factor when it tells you something about the future:
 
-- **You are close to the finish.** Three months from completing a degree is a different decision from three months in.
-- **You have learned something.** Experience may make the next stage cheaper or more likely to succeed.
-- **Leaving has its own costs.** Breaking a contract or letting people down can be real future costs, not sunk ones.
+- You are close to the finish. Three months from completing a degree is a different decision from three months in.
+- You have learned something. Experience may make the next stage cheaper or more likely to succeed.
+- Leaving has its own costs. Breaking a contract or letting people down can be real future costs, not sunk ones.
 
-The mistake is narrower: continuing *because* the money or time has been spent, rather than because the future looks worth it.
+The mistake is narrower: continuing because the money or time has been spent, rather than because the future looks worth it.
 
 ## A simple test for deciding
 
 When you are unsure whether to keep going, try these questions:
 
-1. **The fresh-start question.** "If I were starting from zero today, knowing what I know now, would I choose this?" If the answer is clearly no, the past investment is probably doing the deciding.
-2. **The future-only question.** List only the costs and benefits from here on. Leave out anything you cannot get back.
-3. **The outside view.** Ask someone with no stake in the original decision what they would do. They are not burdened by having made the first choice.
-4. **The stopping rule.** For new projects, decide in advance what would make you stop, such as a budget limit or a date, before you are invested.
-5. **Separate the decision from your identity.** Ending something that is not working is not proof you are bad at decisions. Good decisions can still turn out badly.
+1. The fresh-start question. "If I were starting from zero today, knowing what I know now, would I choose this?" If the answer is clearly no, the past investment is probably doing the deciding.
+2. The future-only question. List only the costs and benefits from here on. Leave out anything you cannot get back.
+3. The outside view. Ask someone with no stake in the original decision what they would do. They are not burdened by having made the first choice.
+4. The stopping rule. For new projects, decide in advance what would make you stop, such as a budget limit or a date, before you are invested.
+5. Separate the decision from your identity. Ending something that is not working is not proof you are bad at decisions. Good decisions can still turn out badly.
 
 The same pull to keep going can show up with tasks you dread rather than ones you are invested in. If that sounds familiar, our article on [why we procrastinate](post:why-do-i-procrastinate) looks at the emotional side of putting things off.

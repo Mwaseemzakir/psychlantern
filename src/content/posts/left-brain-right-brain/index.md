@@ -26,7 +26,7 @@ sources:
 ---
 The idea that people are either "left-brained" (logical, analytical, verbal) or "right-brained" (creative, intuitive, artistic) is a myth, built on a real discovery. The two halves of the brain do specialize in some tasks. But brain imaging research has found no evidence that individuals rely more on one whole hemisphere than the other, or that this explains personality or learning style.
 
-The myth is everywhere: in personality quizzes, career advice and even classrooms. Here is where it came from, what the research actually shows, and why it matters.
+The myth is everywhere: in personality quizzes, career advice and even classrooms.
 
 ## Where the idea came from
 
@@ -58,7 +58,7 @@ Their findings:
 - Their data were not consistent with people having a "left-brained" or "right-brained" brain overall. Someone with a strongly left-lateralized language network was not more left-lateralized everywhere else.
 - There were small increases in lateralization with age, and no differences between males and females.
 
-In short: your brain has specialized regions on both sides, and everyone uses both.
+Your brain has specialized regions on both sides, and everyone uses both.
 
 ## Why the myth matters
 
@@ -80,7 +80,7 @@ If you want a scientifically grounded way to think about how people differ, pers
 
 ## What to take away
 
-- **Hemispheres specialize, people don't.** Some functions lean to one side, but no one is left-brained or right-brained as a whole.
-- **Quizzes measure preferences, not brains.** An online test that labels you right-brained is describing how you see yourself.
-- **Skills can be developed.** Believing your brain type rules out math or art is a fixed belief worth questioning, as our article on [growth mindset](post:growth-mindset) explores.
-- **Be skeptical of brain-based labels.** When a product or program claims to target one side of your brain, ask what evidence supports it.
+- Hemispheres specialize, people don't. Some functions lean to one side, but no one is left-brained or right-brained as a whole.
+- Quizzes measure preferences, not brains. An online test that labels you right-brained is describing how you see yourself.
+- Skills can be developed. Believing your brain type rules out math or art is a fixed belief worth questioning, as our article on [growth mindset](post:growth-mindset) explores.
+- Be skeptical of brain-based labels. When a product or program claims to target one side of your brain, ask what evidence supports it.

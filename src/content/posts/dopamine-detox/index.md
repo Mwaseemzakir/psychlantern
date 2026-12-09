@@ -77,10 +77,10 @@ That is a useful finding. A break changed habits and mood, and the change partly
 
 If you want to try something like a dopamine detox, here is a version that matches the evidence:
 
-1. **Target specific habits, not pleasure in general.** Pick the behaviors that feel compulsive and are causing you problems, such as late-night scrolling, rather than cutting out food, music or people.
-2. **Remove the cues.** Turn off notifications, log out of apps or leave your phone in another room for set periods.
-3. **Start small.** A few phone-free hours each evening is a realistic starting point.
-4. **Replace, do not just remove.** Fill the time with things you value, such as seeing people, being outside or a hobby.
-5. **Keep the social contact.** Talking to people was never meant to be part of the fast, and connection is good for you.
+1. Target specific habits, not pleasure in general. Pick the behaviors that feel compulsive and are causing you problems, such as late-night scrolling, rather than cutting out food, music or people.
+2. Remove the cues. Turn off notifications, log out of apps or leave your phone in another room for set periods.
+3. Start small. A few phone-free hours each evening is a realistic starting point.
+4. Replace, do not just remove. Fill the time with things you value, such as seeing people, being outside or a hobby.
+5. Keep the social contact. Talking to people was never meant to be part of the fast, and connection is good for you.
 
 If a behavior such as gaming, gambling, shopping or substance use feels genuinely out of your control, a detox is not enough. Please talk to a doctor or a specialist service, or see our [crisis resources](/disclaimer/#crisis).

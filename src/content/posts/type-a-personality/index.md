@@ -72,7 +72,7 @@ When researchers broke Type A into its parts, one stood out. Hostility and anger
 
 In 2009, Yoichi Chida and Andrew Steptoe of University College London combined the prospective studies on this question in a meta-analysis. In initially healthy people, anger and hostility were linked to about a 19 percent higher rate of heart disease events, and the link was stronger in men than in women.
 
-There are important caveats. The authors found signs of publication bias, and when studies accounted for behaviors such as smoking, exercise and weight, the link was no longer significant. That suggests hostility may raise risk partly *through* those habits. Either way, it is a modest effect, much smaller than smoking or high blood pressure.
+There are important caveats. The authors found signs of publication bias, and when studies accounted for behaviors such as smoking, exercise and weight, the link was no longer significant. That suggests hostility may raise risk partly through those habits. Either way, it is a modest effect, much smaller than smoking or high blood pressure.
 
 ## Type A today
 
@@ -84,9 +84,9 @@ As an everyday description, "Type A" is still handy shorthand for someone driven
 
 Being ambitious and organized is not a health problem. The research points to a few things worth watching:
 
-- **Notice anger more than ambition.** If you are often irritated, cynical about other people or quick to blow up, that is the part linked to health. Our article on [stress vs anxiety](post:stress-vs-anxiety) explains how ongoing stress affects the body.
-- **Watch the habits around the pressure.** Smoking, skipped exercise and poor sleep may matter more than personality itself.
-- **Separate drive from hurry.** Working hard is fine. Constant rushing, interrupting and multitasking are optional, and often slow you down.
-- **Check for burnout.** Driven people sometimes push past the point where work stress is manageable. See our article on [burnout](post:burnout) for the signs.
+- Notice anger more than ambition. If you are often irritated, cynical about other people or quick to blow up, that is the part linked to health. Our article on [stress vs anxiety](post:stress-vs-anxiety) explains how ongoing stress affects the body.
+- Watch the habits around the pressure. Smoking, skipped exercise and poor sleep may matter more than personality itself.
+- Separate drive from hurry. Working hard is fine. Constant rushing, interrupting and multitasking are optional, and often slow you down.
+- Check for burnout. Driven people sometimes push past the point where work stress is manageable. See our article on [burnout](post:burnout) for the signs.
 
 The original Type A story was too simple. Ambition will not break your heart. Long-term hostility, stress and the habits that come with them are a better thing to keep an eye on.

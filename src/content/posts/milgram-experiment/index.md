@@ -55,7 +55,7 @@ His findings:
 
 - Obedience rates were only slightly lower than Milgram's 45 years earlier.
 - Seeing someone else refuse did not reduce obedience, contrary to what he expected.
-- **Men and women did not differ.**
+- Men and women did not differ.
 - There was some evidence that people higher in empathy, and people with a stronger desire for control, responded differently.
 
 In 2017, a team led by Dariusz Doliński used a similar approach in Poland and found obedience levels similarly high to those in Milgram's original studies.
@@ -84,9 +84,9 @@ Milgram's study is also a landmark in research ethics. Participants were deceive
 
 ## What we can take from it
 
-- **Situations shape behavior powerfully.** Ordinary, decent people did things in the lab that most would predict they never would.
-- **Obedience is not automatic.** A large minority refused, and obedience varied with the situation, which shows that resistance is possible.
-- **Beliefs about the cause matter.** If people obey because they think they are doing good, questioning the cause may be as important as questioning the order.
-- **Discomfort is a signal.** Many participants were clearly distressed but kept going. Noticing that conflict, and acting on it, is one of the study's most practical lessons.
+- Situations shape behavior powerfully. Ordinary, decent people did things in the lab that most would predict they never would.
+- Obedience is not automatic. A large minority refused, and obedience varied with the situation, which shows that resistance is possible.
+- Beliefs about the cause matter. If people obey because they think they are doing good, questioning the cause may be as important as questioning the order.
+- Discomfort is a signal. Many participants were clearly distressed but kept going. Noticing that conflict, and acting on it, is one of the study's most practical lessons.
 
 Related research on why people fail to act in emergencies when others are present is covered in our article on [the bystander effect](post:bystander-effect).

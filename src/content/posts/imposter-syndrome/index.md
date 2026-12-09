@@ -25,7 +25,7 @@ sources:
   - title: "Kruger and Dunning (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology, 77(6), 1121 to 1134."
     url: "https://doi.org/10.1037/0022-3514.77.6.1121"
 ---
-**Imposter syndrome is the persistent belief that you are not as capable as others think, and that sooner or later you will be found out as a fraud, despite real evidence of your success.** The American Psychological Association describes it as a situation in which highly accomplished people paradoxically believe they are frauds who will eventually fail and be unmasked as incompetent.
+Imposter syndrome is the persistent belief that you are not as capable as others think, and that sooner or later you will be found out as a fraud, despite real evidence of your success. The American Psychological Association describes it as a situation in which highly accomplished people paradoxically believe they are frauds who will eventually fail and be unmasked as incompetent.
 
 If you have ever got a promotion and thought "they made a mistake", or put a success down to luck, timing or other people, you know the feeling.
 
@@ -55,7 +55,7 @@ So it is more than a passing doubt. When it is strong and persistent, it can aff
 
 ## An important gap: there is little research on treatment
 
-Here is something most articles on imposter syndrome do not mention. Bravata's review found no published studies evaluating treatments for it. That does not mean nothing helps. It means the tips you read online, including the ones below, are sensible suggestions based on related research rather than proven cures.
+Bravata's review found no published studies evaluating treatments for it. That does not mean nothing helps. It means the tips you read online, including the ones below, are sensible suggestions based on related research rather than proven cures.
 
 ## Imposter syndrome and the Dunning-Kruger effect
 
@@ -67,10 +67,10 @@ So doubting yourself is not evidence that you are bad at something.
 
 These are not tested treatments, but they are grounded in what we know about self-assessment and anxious thinking:
 
-1. **Name it.** Simply recognizing "this is the imposter feeling" can create some distance from it. The feeling is common among very capable people.
-2. **Separate feelings from facts.** Feeling like a fraud is not evidence that you are one. Ask what the actual evidence says.
-3. **Keep a record of evidence.** Write down your achievements, positive feedback and problems you solved. Clance and Imes noted that people explain successes away, so having them on paper makes them harder to dismiss.
-4. **Watch how you explain success.** If you put every success down to luck and every mistake down to yourself, try explaining both in the same way.
-5. **Talk about it.** You may find that colleagues you admire feel the same way. A mentor can offer a more realistic view of your work.
-6. **Let "good enough" be good enough.** Over-preparing to avoid being found out can be exhausting.
-7. **Get support if it is heavy.** If imposter feelings come with ongoing anxiety, low mood or burnout, a therapist can help. If you need help right now, see our [crisis resources](/disclaimer/#crisis).
+1. Name it. Simply recognizing "this is the imposter feeling" can create some distance from it. The feeling is common among very capable people.
+2. Separate feelings from facts. Feeling like a fraud is not evidence that you are one. Ask what the actual evidence says.
+3. Keep a record of evidence. Write down your achievements, positive feedback and problems you solved. Clance and Imes noted that people explain successes away, so having them on paper makes them harder to dismiss.
+4. Watch how you explain success. If you put every success down to luck and every mistake down to yourself, try explaining both in the same way.
+5. Talk about it. You may find that colleagues you admire feel the same way. A mentor can offer a more realistic view of your work.
+6. Let "good enough" be good enough. Over-preparing to avoid being found out can be exhausting.
+7. Get support if it is heavy. If imposter feelings come with ongoing anxiety, low mood or burnout, a therapist can help. If you need help right now, see our [crisis resources](/disclaimer/#crisis).

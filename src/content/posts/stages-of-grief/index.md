@@ -105,6 +105,6 @@ The NHS suggests several things that can help:
 - Consider peer support from others who have been through a similar loss.
 - Look after your body: regular exercise can improve mood and sleep, and regular meals help keep your energy steady.
 - Set small, achievable targets rather than trying to do everything at once.
-- **Remind yourself you are not alone.** Grief can feel isolating, and our article on [why we feel lonely](post:why-do-i-feel-lonely) looks at that side of it.
+- Remind yourself you are not alone. Grief can feel isolating, and our article on [why we feel lonely](post:why-do-i-feel-lonely) looks at that side of it.
 
 Grief also affects the body. The stress of a loss can bring sleeplessness, tension and exhaustion, as explained in our guide to [stress vs anxiety](post:stress-vs-anxiety). Being kind to yourself about those effects is part of grieving, not a distraction from it.

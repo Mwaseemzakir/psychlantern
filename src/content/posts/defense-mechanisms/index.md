@@ -100,10 +100,10 @@ So the picture is mixed. Some classic defenses are well supported in modified, e
 
 You do not need a psychoanalyst to notice defenses in yourself. A few signs:
 
-- **Your reaction is bigger than the situation.** Strong anger at a small comment may point to something else underneath.
-- **You keep explaining.** Long, elaborate justifications can be rationalization at work.
-- **You see the same flaw everywhere.** If everyone around you seems selfish or dishonest, it is worth asking whether you are projecting.
-- **You avoid a subject completely.** Changing the topic every time something comes up can be a form of denial.
+- Your reaction is bigger than the situation. Strong anger at a small comment may point to something else underneath.
+- You keep explaining. Long, elaborate justifications can be rationalization at work.
+- You see the same flaw everywhere. If everyone around you seems selfish or dishonest, it is worth asking whether you are projecting.
+- You avoid a subject completely. Changing the topic every time something comes up can be a form of denial.
 
 Defenses are closely related to other ways the mind protects our self-image. Our article on [cognitive dissonance](post:cognitive-dissonance) covers how we justify choices that clash with our values, and [confirmation bias](post:confirmation-bias) shows how we filter information to protect what we already believe.
 

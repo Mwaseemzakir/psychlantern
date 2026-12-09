@@ -28,11 +28,11 @@ sources:
 ---
 Maslow's hierarchy of needs is a theory of motivation proposed by the psychologist Abraham Maslow in 1943. It says people have five kinds of basic needs, arranged roughly in order of priority:
 
-1. **Physiological needs:** food, water, sleep and other bodily needs.
-2. **Safety needs:** security, stability and protection from harm.
-3. **Love and belonging:** affection, relationships and being part of a group.
-4. **Esteem:** respect from others and self-respect.
-5. **Self-actualization:** becoming the person you are capable of being.
+1. Physiological needs: food, water, sleep and other bodily needs.
+2. Safety needs: security, stability and protection from harm.
+3. Love and belonging: affection, relationships and being part of a group.
+4. Esteem: respect from others and self-respect.
+5. Self-actualization: becoming the person you are capable of being.
 
 The core idea is that when lower needs are unmet, they dominate a person's attention. As they are satisfied, higher needs come to the fore.
 
@@ -50,11 +50,11 @@ Why does this matter? Because the pyramid suggests something Maslow himself reje
 
 Maslow's original paper, published in the journal *Psychological Review*, is clear that the hierarchy is flexible.
 
-**It is not a fixed order.** He wrote: "We have spoken so far as if this hierarchy were a fixed order but actually it is not nearly as rigid as we may have implied." He also noted that reversals of the usual order are sometimes seen.
+It is not a fixed order. He wrote: "We have spoken so far as if this hierarchy were a fixed order but actually it is not nearly as rigid as we may have implied." He also noted that reversals of the usual order are sometimes seen.
 
-**Needs do not have to be fully met first.** He warned against "the false impression that a need must be satisfied 100 per cent before the next need emerges." Instead, he described each need as emerging gradually as the one below it is partly satisfied.
+Needs do not have to be fully met first. He warned against "the false impression that a need must be satisfied 100 per cent before the next need emerges." Instead, he described each need as emerging gradually as the one below it is partly satisfied.
 
-**Most people are partly satisfied at every level at once.** To illustrate, Maslow offered what he called arbitrary figures: the average person might be satisfied about 85% in physiological needs, 70% in safety, 50% in love, 40% in esteem and 10% in self-actualization. In other words, everyone is working on several levels at the same time.
+Most people are partly satisfied at every level at once. To illustrate, Maslow offered what he called arbitrary figures: the average person might be satisfied about 85% in physiological needs, 70% in safety, 50% in love, 40% in esteem and 10% in self-actualization. Everyone is working on several levels at the same time.
 
 So a more accurate picture is less like a staircase and more like overlapping waves, with lower needs usually, but not always, taking priority.
 
@@ -66,7 +66,7 @@ The most useful test comes from a 2011 study by Louis Tay and Ed Diener, using s
 
 - Meeting needs was consistently linked with well-being in every region of the world.
 - Different needs were linked with different kinds of well-being. Basic needs were most strongly linked with how people evaluated their lives overall, while social and respect needs were most strongly linked with positive feelings day to day.
-- Crucially, the link between a need and well-being was largely independent of whether other needs were met. In other words, meeting a social need, for example, was linked with well-being whether or not basic needs were fully met.
+- The link between a need and well-being was largely independent of whether other needs were met. Meeting a social need, for example, was linked with well-being whether or not basic needs were fully met.
 
 That last finding is a direct challenge to the idea that you must satisfy lower needs before higher ones can matter.
 
@@ -76,8 +76,8 @@ Some researchers have tried to rebuild the hierarchy rather than abandon it. In 
 
 ## Using Maslow's ideas well
 
-- **At work:** Maslow's theory suggests that people struggling with insecurity, such as unstable income or an unsafe workplace, will find it harder to focus on growth. But that does not mean meaning, respect and relationships do not matter to them. Tay and Diener's findings suggest all of these needs matter at once. Our guide to [burnout](post:burnout) looks at how unmet needs at work, such as recognition and fairness, contribute to exhaustion.
-- **In your own life:** If you feel stuck, it can help to ask which needs are going unmet. Is it rest, security, connection, respect or purpose? Often more than one.
-- **When reading about Maslow:** Be wary of the strict pyramid. Maslow himself described something far more flexible.
+- At work: Maslow's theory suggests that people struggling with insecurity, such as unstable income or an unsafe workplace, will find it harder to focus on growth. But that does not mean meaning, respect and relationships do not matter to them. Tay and Diener's findings suggest all of these needs matter at once. Our guide to [burnout](post:burnout) looks at how unmet needs at work, such as recognition and fairness, contribute to exhaustion.
+- In your own life: If you feel stuck, it can help to ask which needs are going unmet. Is it rest, security, connection, respect or purpose? Often more than one.
+- When reading about Maslow: Be wary of the strict pyramid. Maslow himself described something far more flexible.
 
 For a related look at whether money meets our needs for happiness, see our article [does money buy happiness?](post:does-money-buy-happiness)

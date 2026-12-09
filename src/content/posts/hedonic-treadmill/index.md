@@ -54,11 +54,11 @@ As psychologist Richard Lucas summarized it in 2007, the dominant models suggest
 
 In 2006, Ed Diener, Richard Lucas and Christie Napa Scollon reviewed the newer evidence in *American Psychologist* and argued that five revisions to the treadmill model were needed:
 
-1. **Set points are not neutral.** Most people's baseline is mildly positive, not emotionally flat.
+1. Set points are not neutral. Most people's baseline is mildly positive, not emotionally flat.
 2. People have different set points, partly depending on temperament.
-3. **One person can have several set points.** Pleasant feelings, unpleasant feelings and overall life satisfaction can move in different directions.
-4. **Set points can change.** Perhaps most important, well-being can shift lastingly under some conditions.
-5. **People differ in how they adapt.** After the same event, some people's baseline changes and others' does not.
+3. One person can have several set points. Pleasant feelings, unpleasant feelings and overall life satisfaction can move in different directions.
+4. Set points can change. Perhaps most important, well-being can shift lastingly under some conditions.
+5. People differ in how they adapt. After the same event, some people's baseline changes and others' does not.
 
 The authors saw these revisions as hopeful: they mean that reducing misery and increasing happiness is possible, not futile.
 
@@ -76,9 +76,9 @@ In 2012, Maike Luhmann and colleagues pooled long-term data from 188 publication
 
 A fair summary:
 
-- **Adaptation is real and common.** Many changes, especially material ones, feel less exciting over time.
-- **It is not complete or inevitable.** Some events change well-being for years, and people differ in how they adapt.
-- **Happiness can change.** The set point is a tendency, not a life sentence.
+- Adaptation is real and common. Many changes, especially material ones, feel less exciting over time.
+- It is not complete or inevitable. Some events change well-being for years, and people differ in how they adapt.
+- Happiness can change. The set point is a tendency, not a life sentence.
 
 This matters for money in particular. Our article on [whether money buys happiness](post:does-money-buy-happiness) covers what the research says about income, spending and well-being.
 
@@ -86,12 +86,12 @@ This matters for money in particular. Our article on [whether money buys happine
 
 If adaptation dulls the pleasure of good things, a few approaches work with it rather than against it:
 
-**Add variety.** Habituation is about repetition. Changing how you do something you enjoy, such as a new walking route or a different way of cooking a favorite meal, keeps it from fading into the background.
+Add variety. Habituation is about repetition. Changing how you do something you enjoy, such as a new walking route or a different way of cooking a favorite meal, keeps it from fading into the background.
 
-**Notice ordinary pleasures.** The lottery study suggests big peaks can make small pleasures seem smaller. Deliberately paying attention to everyday good moments pushes back against that.
+Notice ordinary pleasures. The lottery study suggests big peaks can make small pleasures seem smaller. Deliberately paying attention to everyday good moments pushes back against that.
 
-**Be wary of "when I have X, I'll be happy".** The treadmill predicts that most purchases and milestones will feel normal soon after you reach them.
+Be wary of "when I have X, I'll be happy". The treadmill predicts that most purchases and milestones will feel normal soon after you reach them.
 
-**Invest in what you return to.** Relationships, meaningful work and growing skills offer new experiences over time rather than a single spike. Activities that absorb you, as described in our article on [flow](post:flow-state), are one example.
+Invest in what you return to. Relationships, meaningful work and growing skills offer new experiences over time rather than a single spike. Activities that absorb you, as described in our article on [flow](post:flow-state), are one example.
 
-**Remember it works both ways.** Adaptation is also why people often cope with setbacks better than they expect. If a difficult change is still weighing on you after a long time, though, that is a good reason to talk to someone. Lucas's work shows that some losses do not simply fade on their own, and support can make a difference. If you are struggling to cope, see our [crisis resources](/disclaimer/#crisis).
+Remember it works both ways. Adaptation is also why people often cope with setbacks better than they expect. If a difficult change is still weighing on you after a long time, though, that is a good reason to talk to someone. Lucas's work shows that some losses do not simply fade on their own, and support can make a difference. If you are struggling to cope, see our [crisis resources](/disclaimer/#crisis).

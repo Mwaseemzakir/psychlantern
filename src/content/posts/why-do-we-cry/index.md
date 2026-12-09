@@ -60,7 +60,7 @@ Crying was less likely to help when people tried to hold it back or felt ashamed
 
 ### The dip and the rebound
 
-There was a puzzle in the research. People generally *remember* crying as helpful, but lab studies kept finding that people felt *worse* right after crying at a sad film.
+There was a puzzle in the research. People generally remember crying as helpful, but lab studies kept finding that people felt worse right after crying at a sad film.
 
 In 2015, Gračanin and colleagues tested both answers in one study. They showed emotional films to 60 people and measured their mood before, straight after, and 20 and 90 minutes later. Of those, 28 cried.
 
@@ -73,7 +73,7 @@ So both camps were right. Crying first deepens the feeling, then mood recovers a
 ## Myths about crying
 
 - "Tears flush out toxins." This claim is widely repeated, but there is no good evidence that emotional tears remove toxins from the body in a way that matters. The benefits researchers have found come from calming effects and from support.
-- "Crying is a sign of weakness." Crying is a normal human response to strong emotion, and suppressing it was linked to *less* relief in the 2008 study.
+- "Crying is a sign of weakness." Crying is a normal human response to strong emotion, and suppressing it was linked to less relief in the 2008 study.
 - "You should always let it all out." A good cry can help, but crying alone, with shame, or about a problem that cannot be resolved may not leave you feeling better. Support and understanding seem to matter as much as the tears themselves.
 
 ## When crying is a concern

@@ -64,9 +64,9 @@ In a 2014 review, Paulhus described these as "socially aversive" traits in the s
 
 Research has since pushed the idea in two directions.
 
-**Adding a fourth trait.** Paulhus and his research group proposed adding everyday sadism, the enjoyment of other people's suffering, to make a "Dark Tetrad". They argued that because the four traits overlap, they should be studied together.
+Adding a fourth trait. Paulhus and his research group proposed adding everyday sadism, the enjoyment of other people's suffering, to make a "Dark Tetrad". They argued that because the four traits overlap, they should be studied together.
 
-**Finding what they share.** In 2018, Morten Moshagen, Benjamin Hilbig and Ingo Zettler proposed a single Dark Factor of Personality, which they called D. They defined it as the tendency to maximize your own benefit while disregarding, accepting or even deliberately causing harm to others, along with beliefs that justify doing so. In four studies with more than 2,500 people, they found that many dark traits, including the Dark Triad, can be seen as specific versions of this common core.
+Finding what they share. In 2018, Morten Moshagen, Benjamin Hilbig and Ingo Zettler proposed a single Dark Factor of Personality, which they called D. They defined it as the tendency to maximize your own benefit while disregarding, accepting or even deliberately causing harm to others, along with beliefs that justify doing so. In four studies with more than 2,500 people, they found that many dark traits, including the Dark Triad, can be seen as specific versions of this common core.
 
 ## What the research shows
 
@@ -87,9 +87,9 @@ The most common research tool is the Short Dark Triad (SD3), developed by Daniel
 
 Some things to keep in mind if you take an online version:
 
-- **It measures tendencies, not types.** A higher score means more of a trait, not that you are "a psychopath".
-- **Self-report has limits.** People are not always accurate judges of themselves, and some people high in these traits may not answer honestly.
-- **It does not diagnose anything.** Only a qualified professional can assess a personality disorder.
+- It measures tendencies, not types. A higher score means more of a trait, not that you are "a psychopath".
+- Self-report has limits. People are not always accurate judges of themselves, and some people high in these traits may not answer honestly.
+- It does not diagnose anything. Only a qualified professional can assess a personality disorder.
 
 ## Spotting dark traits in others
 

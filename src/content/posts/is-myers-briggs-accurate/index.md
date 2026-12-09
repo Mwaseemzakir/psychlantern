@@ -26,7 +26,7 @@ sources:
   - title: "Stein and Swan (2019). Evaluating the validity of Myers-Briggs Type Indicator theory: A teaching tool and window into intuitive psychology. Social and Personality Psychology Compass, 13(2), e12434."
     url: "https://doi.org/10.1111/spc3.12434"
 ---
-**The Myers-Briggs Type Indicator (MBTI) measures some real differences between people, but the way it sorts everyone into one of 16 types is not well supported by research.** Its four scales overlap with traits that psychologists do measure. The problem is the step of turning those scales into fixed, either/or categories.
+The Myers-Briggs Type Indicator (MBTI) measures some real differences between people, but the way it sorts everyone into one of 16 types is not well supported by research. Its four scales overlap with traits that psychologists do measure. The problem is the step of turning those scales into fixed, either/or categories.
 
 That distinction explains most of the confusion. It is why some people find their type strikingly accurate, why others get a different type when they retake it, and why personality researchers tend to prefer other tools.
 
@@ -49,7 +49,7 @@ One letter from each pair gives your four-letter type, such as INTJ or ESFP, for
 
 ### The scales do measure something
 
-The MBTI is not random. In a 2002 analysis that pooled reliability results from many studies, Robert and Mary Margaret Capraro found that MBTI scores generally showed strong internal consistency and test-retest reliability, although results varied from study to study. In other words, the underlying scores are fairly consistent.
+The MBTI is not random. In a 2002 analysis that pooled reliability results from many studies, Robert and Mary Margaret Capraro found that MBTI scores generally showed strong internal consistency and test-retest reliability, although results varied from study to study. The underlying scores are fairly consistent.
 
 The scales also line up with established traits. In a well-known 1989 study, Robert McCrae and Paul Costa compared the MBTI with the five-factor model of personality, the Big Five. They found that four MBTI scales matched four of the Big Five traits:
 
@@ -79,9 +79,9 @@ The Myers-Briggs Company points out that the MBTI has been updated over time by 
 
 People often read their MBTI type description and feel deeply understood. There are a few reasons this can happen even if the types are not real categories:
 
-- **The descriptions are positive.** Every type is presented as having strengths, which makes the results pleasant to accept.
-- **You supplied the answers.** The test reflects back how you describe yourself, so it naturally sounds like you.
-- **We notice hits and forget misses.** Details that fit stand out more than those that do not, a pattern explored in our article on [confirmation bias](post:confirmation-bias).
+- The descriptions are positive. Every type is presented as having strengths, which makes the results pleasant to accept.
+- You supplied the answers. The test reflects back how you describe yourself, so it naturally sounds like you.
+- We notice hits and forget misses. Details that fit stand out more than those that do not, a pattern explored in our article on [confirmation bias](post:confirmation-bias).
 
 ## MBTI vs the Big Five
 
@@ -100,7 +100,7 @@ The MBTI can still have value as a conversation starter. Talking about whether y
 
 Where it goes wrong is when the type is treated as a fixed fact about a person:
 
-- **Don't use it to hire or reject people.** Pittenger's review is one of several to caution against strong inferences from the four-letter type.
-- **Don't let it box you in.** If you score near the middle on a scale, you have both tendencies, and the letter tells you little.
-- **Look at the scores, not just the letters.** How strongly you lean matters more than which side you land on.
-- **Expect change.** Retaking it and getting a different type is not a mistake on your part. It reflects how the test is built.
+- Don't use it to hire or reject people. Pittenger's review is one of several to caution against strong inferences from the four-letter type.
+- Don't let it box you in. If you score near the middle on a scale, you have both tendencies, and the letter tells you little.
+- Look at the scores, not just the letters. How strongly you lean matters more than which side you land on.
+- Expect change. Retaking it and getting a different type is not a mistake on your part. It reflects how the test is built.

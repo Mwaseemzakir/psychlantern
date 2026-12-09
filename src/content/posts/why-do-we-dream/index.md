@@ -35,9 +35,7 @@ sources:
   - title: "Walker and van der Helm (2009). Overnight therapy? The role of sleep in emotional brain processing. Psychological Bulletin, 135(5), 731 to 748."
     url: "https://doi.org/10.1037/a0016570"
 ---
-**Nobody knows for certain why we dream.** That is the honest answer. Scientists have several well-developed theories, and the evidence suggests dreaming is linked to memory, emotion and the way the sleeping brain keeps working. But no single theory explains everything, and some researchers think dreams may have no purpose of their own at all.
-
-Here is what the main theories say, what experiments have found, and what dreams can and cannot tell you.
+Nobody knows for certain why we dream. Scientists have several well-developed theories, and the evidence suggests dreaming is linked to memory, emotion and the way the sleeping brain keeps working. But no single theory explains everything, and some researchers think dreams may have no purpose of their own at all.
 
 ## When and where dreams happen
 

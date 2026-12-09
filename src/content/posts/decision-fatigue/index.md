@@ -31,7 +31,7 @@ sources:
 ---
 Decision fatigue is the idea that making lots of decisions wears you out, so your later choices get worse. After a long day of choosing, the theory goes, you are more likely to take shortcuts, put things off or simply go with whatever is easiest.
 
-It is a popular explanation for impulse buys at the end of a shopping trip and for why some executives wear the same outfit every day. But the research behind the strong version of the idea has run into serious trouble, including its most famous study. Here is what holds up and what does not.
+It is a popular explanation for impulse buys at the end of a shopping trip and for why some executives wear the same outfit every day. But the research behind the strong version of the idea has run into serious trouble, including its most famous study.
 
 ## The hungry judges study
 
@@ -49,11 +49,11 @@ The authors suggested that as judges grew mentally tired, they fell back on the 
 
 The finding was challenged almost immediately.
 
-**The order of cases was not random.** In a reply published the same year, Keren Weinshall-Margel and John Shapard, who had looked at how the Israeli parole boards worked, pointed out that the boards tried to finish all cases from one prison before a break. They also found that prisoners without a lawyer tended to be heard last in a session, and were much less likely to be granted parole. If weaker cases come at the end, the falling approval rate may reflect the cases, not the judges' fatigue.
+The order of cases was not random. In a reply published the same year, Keren Weinshall-Margel and John Shapard, who had looked at how the Israeli parole boards worked, pointed out that the boards tried to finish all cases from one prison before a break. They also found that prisoners without a lawyer tended to be heard last in a session, and were much less likely to be granted parole. If weaker cases come at the end, the falling approval rate may reflect the cases, not the judges' fatigue.
 
-**Rational planning could create the same pattern.** In 2016, psychologist Andreas Glöckner ran computer simulations. Granting parole takes longer than refusing it. A judge who simply avoids starting a long case just before a break would produce a similar drop in approvals, with no fatigue involved. Glöckner concluded that the effect was overestimated.
+Rational planning could create the same pattern. In 2016, psychologist Andreas Glöckner ran computer simulations. Granting parole takes longer than refusing it. A judge who simply avoids starting a long case just before a break would produce a similar drop in approvals, with no fatigue involved. Glöckner concluded that the effect was overestimated.
 
-**The effect was implausibly large.** Critics noted that a swing from about 65 percent to near zero would be one of the biggest effects in all of psychology, far larger than lab studies of mental fatigue suggest. Big effects from small causes are a warning sign.
+The effect was implausibly large. Critics noted that a swing from about 65 percent to near zero would be one of the biggest effects in all of psychology, far larger than lab studies of mental fatigue suggest. Big effects from small causes are a warning sign.
 
 The original authors replied that their results held up even after accounting for case order and lawyers. None of this proves judges never get tired. But the famous graph is no longer the clean evidence it once seemed, and researchers still disagree about how much of it reflects fatigue.
 
@@ -69,20 +69,20 @@ If ego depletion is much weaker than once thought, the strong version of decisio
 
 That does not mean the experience is imaginary. A more modest version fits the evidence better:
 
-- **People get tired.** After hours of demanding work, concentration and mood can dip, and that can affect decisions.
-- **Motivation shifts.** After a long run of effortful tasks, people may become less willing to keep putting in effort, which is not the same as running out of a resource.
-- **Defaults are tempting.** When choices are hard and stakes feel low, people tend to accept the default or postpone the choice. That is true whether they are "depleted" or not.
-- **Hunger and sleep matter.** Being hungry or short on sleep makes many tasks harder.
+- People get tired. After hours of demanding work, concentration and mood can dip, and that can affect decisions.
+- Motivation shifts. After a long run of effortful tasks, people may become less willing to keep putting in effort, which is not the same as running out of a resource.
+- Defaults are tempting. When choices are hard and stakes feel low, people tend to accept the default or postpone the choice. That is true whether they are "depleted" or not.
+- Hunger and sleep matter. Being hungry or short on sleep makes many tasks harder.
 
 ## Making decisions easier
 
 You do not need to settle the science to make your decisions less draining.
 
-1. **Cut trivial decisions.** Routines for meals, clothes or regular purchases reduce the number of small choices you face. Our guide on [how long it takes to form a habit](post:how-long-does-it-take-to-form-a-habit) explains how routines become automatic.
-2. **Put important decisions early, or after a break.** Whatever the cause, people often feel sharper when rested.
-3. **Set rules in advance.** Decide once how you will handle recurring choices, such as "I don't buy anything over $100 the same day I see it".
-4. **Limit options where you can.** Too many choices can make deciding harder in some situations, a pattern researchers call choice overload.
-5. **Notice the default.** When you are tired, ask whether you are choosing the easiest option because it is best or because it is easiest.
-6. **Take real breaks.** Eating, moving and stepping away help with concentration, which helps with decisions.
+1. Cut trivial decisions. Routines for meals, clothes or regular purchases reduce the number of small choices you face. Our guide on [how long it takes to form a habit](post:how-long-does-it-take-to-form-a-habit) explains how routines become automatic.
+2. Put important decisions early, or after a break. Whatever the cause, people often feel sharper when rested.
+3. Set rules in advance. Decide once how you will handle recurring choices, such as "I don't buy anything over $100 the same day I see it".
+4. Limit options where you can. Too many choices can make deciding harder in some situations, a pattern researchers call choice overload.
+5. Notice the default. When you are tired, ask whether you are choosing the easiest option because it is best or because it is easiest.
+6. Take real breaks. Eating, moving and stepping away help with concentration, which helps with decisions.
 
 Decision fatigue is a useful way to describe a real feeling. Just be cautious about the dramatic claims, including the one about hungry judges.

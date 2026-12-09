@@ -29,7 +29,7 @@ sources:
   - title: "Jacques-Hamilton, Sun and Smillie (2019). Costs and benefits of acting extraverted: A randomized controlled trial. Journal of Experimental Psychology: General, 148(9), 1538 to 1556."
     url: "https://doi.org/10.1037/xge0000516"
 ---
-**Introversion and extraversion are two ends of a single personality scale.** Extraverts direct their interests and energy toward the outer world of people and things. Introverts direct theirs toward their inner world of thoughts and feelings. That is how the American Psychological Association describes them, and it adds an important detail: both exist on a continuum. Most people are not purely one or the other.
+Introversion and extraversion are two ends of a single personality scale. Extraverts direct their interests and energy toward the outer world of people and things. Introverts direct theirs toward their inner world of thoughts and feelings. That is how the American Psychological Association describes them, and it adds an important detail: both exist on a continuum. Most people are not purely one or the other.
 
 The ideas go back to Carl Jung, but today extraversion is studied as one of the Big Five personality traits, measured as a score rather than a type.
 
@@ -74,7 +74,7 @@ A 2019 randomized trial by Rowan Jacques-Hamilton and colleagues tested this in 
 
 Overall, acting extraverted raised positive mood and feelings of authenticity. But it was not the same for everyone. More introverted participants got smaller mood boosts, and also reported more negative emotion, more tiredness and feeling less like themselves.
 
-The takeaway is balanced: stretching outside your comfort zone can feel good, but forcing yourself to act against your nature all the time has real costs, especially for introverts.
+Stretching outside your comfort zone can feel good, but forcing yourself to act against your nature all the time has real costs, especially for introverts.
 
 ## Making it work for you
 

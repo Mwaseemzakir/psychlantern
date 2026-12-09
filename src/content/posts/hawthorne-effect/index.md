@@ -63,18 +63,18 @@ The authors concluded that research participation effects do exist, but that the
 
 Several reasons are plausible, and more than one may apply:
 
-- **Wanting to look good.** People act in line with what they think the observer approves of.
-- **Paying more attention.** Being studied can make people more aware of their own behavior, which can change it.
-- **Feeling valued.** Attention and interest from others can raise motivation, the original Hawthorne explanation.
-- **Feedback.** In many workplace studies, people learn how they are doing, which can itself improve performance.
+- Wanting to look good. People act in line with what they think the observer approves of.
+- Paying more attention. Being studied can make people more aware of their own behavior, which can change it.
+- Feeling valued. Attention and interest from others can raise motivation, the original Hawthorne explanation.
+- Feedback. In many workplace studies, people learn how they are doing, which can itself improve performance.
 
 ## What it means at work
 
 The Hawthorne story is often used to argue that simply paying attention to employees boosts productivity. The evidence does not support a dramatic version of that. But a few sensible points follow:
 
-- **Measuring changes things.** When you start tracking something, such as output, steps or spending, behavior may change because of the tracking itself. That can be useful, but early improvements may fade once the novelty wears off.
-- **Be careful judging new initiatives.** If performance rises after a change at work, part of the rise may come from the attention and novelty, not the change itself. Comparing with a group that gets the same attention but not the change gives a fairer test.
-- **Being watched is not the same as being supported.** Constant monitoring can feel like distrust. Interest, feedback and recognition are more likely to help than surveillance. Our article on [burnout](post:burnout) looks at how working conditions affect wellbeing.
-- **Know your own observer effect.** If you work better when someone checks in, use it: share goals with a colleague or friend who will ask how it went.
+- Measuring changes things. When you start tracking something, such as output, steps or spending, behavior may change because of the tracking itself. That can be useful, but early improvements may fade once the novelty wears off.
+- Be careful judging new initiatives. If performance rises after a change at work, part of the rise may come from the attention and novelty, not the change itself. Comparing with a group that gets the same attention but not the change gives a fairer test.
+- Being watched is not the same as being supported. Constant monitoring can feel like distrust. Interest, feedback and recognition are more likely to help than surveillance. Our article on [burnout](post:burnout) looks at how working conditions affect wellbeing.
+- Know your own observer effect. If you work better when someone checks in, use it: share goals with a colleague or friend who will ask how it went.
 
 The Hawthorne effect is a good reminder that people are not machines that respond only to light levels and pay rates. It is also a reminder to check the data behind famous findings. Like several other famous studies, it turned out to be more complicated than the story everyone learned.

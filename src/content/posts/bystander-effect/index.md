@@ -54,7 +54,7 @@ But they also found that the effect is weaker when:
 - a perpetrator is present, and
 - helping carries a physical cost.
 
-Their explanation is that dangerous emergencies are recognized faster and more clearly as real emergencies, which pushes people to act. They also found that other bystanders can make helping *more* likely when they provide physical support, for example when the bystanders are not strangers to each other.
+Their explanation is that dangerous emergencies are recognized faster and more clearly as real emergencies, which pushes people to act. They also found that other bystanders can make helping more likely when they provide physical support, for example when the bystanders are not strangers to each other.
 
 ## What real CCTV footage shows
 
@@ -64,8 +64,8 @@ They found that in 9 out of 10 conflicts, at least one bystander did something t
 
 How does this fit with the bystander effect? The two findings answer different questions:
 
-- Lab studies ask: is *each individual* less likely to help when others are around? Usually, yes.
-- The CCTV study asks: will *someone* help? Usually, yes, because more people means more potential helpers, even if each one is a little less likely to act.
+- Lab studies ask: is each individual less likely to help when others are around? Usually, yes.
+- The CCTV study asks: will someone help? Usually, yes, because more people means more potential helpers, even if each one is a little less likely to act.
 
 The authors argue that psychology should change the story from "nobody helps" to understanding what makes help succeed.
 
@@ -73,14 +73,14 @@ The authors argue that psychology should change the story from "nobody helps" to
 
 The research points to a few practical steps. They work by removing the confusion and diffused responsibility that slow people down:
 
-- **Make it clear that it is an emergency.** Ambiguity is one of the main reasons people hesitate. Say plainly what is happening.
-- **Pick one person.** Point to someone specific and give them a task: "You in the blue jacket, call an ambulance." That puts the responsibility on one person instead of spreading it across everyone.
-- **Ask for something specific.** A clear request is easier to act on than a general call for help.
+- Make it clear that it is an emergency. Ambiguity is one of the main reasons people hesitate. Say plainly what is happening.
+- Pick one person. Point to someone specific and give them a task: "You in the blue jacket, call an ambulance." That puts the responsibility on one person instead of spreading it across everyone.
+- Ask for something specific. A clear request is easier to act on than a general call for help.
 
 ## If you are a bystander
 
-- **Assume it is real.** If you are unsure whether someone needs help, check. Other people's calm may only mean they are unsure too.
-- **Do not wait for someone else.** Remember that everyone else may be thinking the same thing.
-- **Help safely.** Helping can be calling emergency services, getting a staff member or security guard, or staying with the person, not only stepping into danger yourself.
+- Assume it is real. If you are unsure whether someone needs help, check. Other people's calm may only mean they are unsure too.
+- Do not wait for someone else. Remember that everyone else may be thinking the same thing.
+- Help safely. Helping can be calling emergency services, getting a staff member or security guard, or staying with the person, not only stepping into danger yourself.
 
 The same psychology that can freeze a crowd can be undone by a single person who acts first.

@@ -24,7 +24,7 @@ sources:
   - title: "Lord, Lepper and Preston (1984). Considering the opposite: A corrective strategy for social judgment. Journal of Personality and Social Psychology, 47(6), 1231 to 1243."
     url: "https://doi.org/10.1037/0022-3514.47.6.1231"
 ---
-**Confirmation bias is the tendency to look for, interpret and remember information in a way that supports what you already believe.** The American Psychological Association defines it as gathering evidence that confirms your expectations, by emphasizing or seeking out supporting evidence while dismissing or failing to look for evidence against.
+Confirmation bias is the tendency to look for, interpret and remember information in a way that supports what you already believe. The American Psychological Association defines it as gathering evidence that confirms your expectations, by emphasizing or seeking out supporting evidence while dismissing or failing to look for evidence against.
 
 The psychologist Raymond Nickerson, in a widely cited 1998 review, called it "a ubiquitous phenomenon in many guises". His review shows it at work in many practical settings, and in everyday life it is easy to spot once you know what to look for.
 
@@ -32,8 +32,8 @@ The psychologist Raymond Nickerson, in a widely cited 1998 review, called it "a 
 
 It helps to see that confirmation bias works at more than one stage:
 
-1. **What you look for.** You search for information that could prove you right, rather than information that could prove you wrong.
-2. **How you interpret it.** You accept supporting evidence easily and pick apart evidence against you.
+1. What you look for. You search for information that could prove you right, rather than information that could prove you wrong.
+2. How you interpret it. You accept supporting evidence easily and pick apart evidence against you.
 
 ## The 2-4-6 experiment: looking only for "yes"
 
@@ -41,11 +41,11 @@ In 1960, the psychologist Peter Wason gave people a simple puzzle. He told them 
 
 A typical approach was to form a guess, such as "numbers going up by two", and then tested it with examples that fitted their guess: 8, 10, 12, then 20, 22, 24. Each time they heard "yes", so they grew confident.
 
-The actual rule was simply any three numbers in increasing order. Sequences like 1, 2, 3 or 5, 17, 100 would also have fitted. The way to find that out was to test a sequence that should *fail* under your guess. Few people did.
+The actual rule was simply any three numbers in increasing order. Sequences like 1, 2, 3 or 5, 17, 100 would also have fitted. The way to find that out was to test a sequence that should fail under your guess. Few people did.
 
 In Wason's study, only 6 of the 29 participants found the correct rule without first announcing a wrong one. Those who announced two or more wrong rules, he found, were unable or unwilling to test their ideas in a way that could disprove them.
 
-The lesson is subtle. People were not being irrational in an obvious way. They were collecting evidence carefully. It was just the wrong evidence, the kind that could only say "yes".
+People were not being irrational in an obvious way. They collected evidence carefully, but it was the wrong evidence, the kind that could only say "yes".
 
 ## The death penalty study: the same evidence, opposite conclusions
 
@@ -55,27 +55,27 @@ You might expect mixed evidence to make both sides a little less certain. It did
 
 ## Everyday confirmation bias
 
-- **First impressions.** If you decide early that someone is unreliable, you notice their late replies and forget their prompt ones.
-- **Health and products.** When you believe a remedy works, you remember the times you felt better after it and not the times you did not.
-- **News and social media.** It is easy to follow sources that agree with you and to see opposing stories as biased.
-- **Self-image.** People notice evidence that fits how they see themselves, which is one reason self-assessment is hard. Our article on [the Dunning-Kruger effect](post:dunning-kruger-effect) looks at this.
-- **Decisions you have already made.** After choosing, people tend to seek information that supports the choice, which ties confirmation bias closely to [cognitive dissonance](post:cognitive-dissonance).
+- First impressions. If you decide early that someone is unreliable, you notice their late replies and forget their prompt ones.
+- Health and products. When you believe a remedy works, you remember the times you felt better after it and not the times you did not.
+- News and social media. It is easy to follow sources that agree with you and to see opposing stories as biased.
+- Self-image. People notice evidence that fits how they see themselves, which is one reason self-assessment is hard. Our article on [the Dunning-Kruger effect](post:dunning-kruger-effect) looks at this.
+- Decisions you have already made. After choosing, people tend to seek information that supports the choice, which ties confirmation bias closely to [cognitive dissonance](post:cognitive-dissonance).
 
 ## The fix that works: consider the opposite
 
 Simply telling yourself to "be objective" does not help much. In 1984, Lord, Lepper and Elizabeth Preston tested this directly. They compared two instructions:
 
-- **Be as fair and unbiased as possible.**
+- Be as fair and unbiased as possible.
 - Consider the opposite: actively think about how you would judge the evidence if it had pointed the other way, or how the opposite conclusion might be true.
 
 Across two experiments, the consider-the-opposite strategy reduced bias more than the instruction to be fair and unbiased.
 
 Here is how to use that in daily life:
 
-1. **Ask what would change your mind.** Before you look at evidence, decide what result would make you think you were wrong. If nothing could, you are not testing the belief.
-2. **Test your guess the way Wason's puzzle needed.** Look for the example that should fail if you are right.
-3. **Flip the source.** If an article supports your view, imagine the same quality of evidence supporting the other side. Would you still find it convincing?
-4. **Steelman, not strawman.** Try to state the opposing view so well that someone who holds it would agree with your summary.
-5. **Seek out a thoughtful disagreer.** One person who sees things differently, and whom you respect, is worth a lot of agreement.
+1. Ask what would change your mind. Before you look at evidence, decide what result would make you think you were wrong. If nothing could, you are not testing the belief.
+2. Test your guess the way Wason's puzzle needed. Look for the example that should fail if you are right.
+3. Flip the source. If an article supports your view, imagine the same quality of evidence supporting the other side. Would you still find it convincing?
+4. Steelman, not strawman. Try to state the opposing view so well that someone who holds it would agree with your summary.
+5. Seek out a thoughtful disagreer. One person who sees things differently, and whom you respect, is worth a lot of agreement.
 
 Confirmation bias cannot be switched off, but it can be caught. The habit of asking "how might I be wrong?" is one of the most valuable thinking skills there is.

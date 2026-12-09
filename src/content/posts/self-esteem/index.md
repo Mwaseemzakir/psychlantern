@@ -37,10 +37,10 @@ In the 1980s and 1990s, schools and governments, especially in the United States
 
 Their conclusions were a surprise to many:
 
-- **School performance:** High self-esteem did not seem to cause good grades. If anything, doing well in school partly raised self-esteem.
-- **Relationships:** People with high self-esteem *believed* they were more likable and made better impressions, but objective measures mostly did not back that up.
-- **Healthy behavior:** High self-esteem did not stop young people from smoking, drinking or using drugs.
-- **The real benefits:** People with high self-esteem were happier and more willing to take initiative, and they persisted longer after failure.
+- School performance: High self-esteem did not seem to cause good grades. If anything, doing well in school partly raised self-esteem.
+- Relationships: People with high self-esteem believed they were more likable and made better impressions, but objective measures mostly did not back that up.
+- Healthy behavior: High self-esteem did not stop young people from smoking, drinking or using drugs.
+- The real benefits: People with high self-esteem were happier and more willing to take initiative, and they persisted longer after failure.
 
 The message was that self-esteem is more a result of doing well than a cause of it, and that simply praising children to raise their self-esteem was unlikely to work.
 
@@ -48,7 +48,7 @@ The message was that self-esteem is more a result of doing well than a cause of 
 
 That was not the final word. In 2022, Ulrich Orth and Richard Robins reviewed the research that had accumulated since, especially long-term studies that follow people for years. They argued that high self-esteem does predict somewhat better later outcomes in areas such as relationships, work and health, even after accounting for where people started. The effects are modest, but real.
 
-Baumeister and Vohs, revisiting their own 2003 review, have also written that the authors' views shifted over time. A fair summary today: self-esteem is not a magic key, but it is more than just a pleasant feeling.
+Baumeister and Vohs, revisiting their own 2003 review, have also written that the authors' views shifted over time. Today the picture is that self-esteem is not a magic key, but it is more than just a pleasant feeling.
 
 ## Self-esteem and depression
 
@@ -81,10 +81,10 @@ Healthy self-esteem tends to be stable and quiet: you accept your strengths and 
 
 The research suggests that self-esteem tends to follow from how we live and how we treat ourselves, more than from telling ourselves we are great. Some practical directions:
 
-- **Do things that matter to you.** Self-esteem partly follows achievement and effort. Working toward goals you care about, even small ones, gives your sense of worth something real to stand on.
-- **Watch the inner critic.** Notice harsh self-talk and ask whether you would say the same to a friend. Our article on [imposter syndrome](post:imposter-syndrome) looks at how capable people can still doubt themselves.
-- **Spend time with people who respect you.** Relationships in which you feel valued and accepted shape how you see yourself.
-- **Separate your worth from single outcomes.** A failure is an event, not a verdict on you as a person. A [growth mindset](post:growth-mindset) approach to setbacks can help.
-- **Be cautious with empty praise.** For yourself and for children, specific, honest feedback about effort and progress is more useful than constant general praise.
+- Do things that matter to you. Self-esteem partly follows achievement and effort. Working toward goals you care about, even small ones, gives your sense of worth something real to stand on.
+- Watch the inner critic. Notice harsh self-talk and ask whether you would say the same to a friend. Our article on [imposter syndrome](post:imposter-syndrome) looks at how capable people can still doubt themselves.
+- Spend time with people who respect you. Relationships in which you feel valued and accepted shape how you see yourself.
+- Separate your worth from single outcomes. A failure is an event, not a verdict on you as a person. A [growth mindset](post:growth-mindset) approach to setbacks can help.
+- Be cautious with empty praise. For yourself and for children, specific, honest feedback about effort and progress is more useful than constant general praise.
 
 If low self-esteem comes with persistent sadness, hopelessness or anxiety, talking to a doctor or mental health professional is a good step. Low self-esteem can be a risk factor for depression, and support helps.

@@ -52,10 +52,10 @@ This was a survey, so it shows links, not causes. Later researchers have also qu
 
 Several things seem to come together late at night:
 
-- **The day had no free time.** Long working hours, caring for children or others, and commuting can leave the late evening as the only unscheduled time.
-- **It feels like freedom.** Staying up is one of the few things nobody else controls. That makes it feel like a small act of independence.
-- **Tired brains choose easy rewards.** At the end of the day, the easiest options are the most stimulating: a feed, a show, a game. They are designed to keep going, with no natural stopping point.
-- **Bed means tomorrow.** Going to sleep brings the next demanding day closer. Putting it off can be a way of avoiding that feeling, much like other kinds of [procrastination](post:why-do-i-procrastinate), which research describes as a way of managing unpleasant emotions.
+- The day had no free time. Long working hours, caring for children or others, and commuting can leave the late evening as the only unscheduled time.
+- It feels like freedom. Staying up is one of the few things nobody else controls. That makes it feel like a small act of independence.
+- Tired brains choose easy rewards. At the end of the day, the easiest options are the most stimulating: a feed, a show, a game. They are designed to keep going, with no natural stopping point.
+- Bed means tomorrow. Going to sleep brings the next demanding day closer. Putting it off can be a way of avoiding that feeling, much like other kinds of [procrastination](post:why-do-i-procrastinate), which research describes as a way of managing unpleasant emotions.
 
 ## The cost
 
@@ -69,11 +69,11 @@ There is an irony here too. Late-night free time often does not feel restful, an
 
 The goal is not to give up free time. It is to get it in a way that does not cost you sleep.
 
-1. **Find "me time" earlier.** If the problem is that the day has no space for you, add some, even 20 minutes after work or at lunch. The need does not go away, so meet it before bedtime.
-2. **Decide what your free time is for.** Choose in advance: a chapter of a book, a call with a friend, a hobby. Something with a natural end is easier to stop than whatever autoplay offers next.
-3. **Set a "start winding down" time, not just a bedtime.** An alarm 30 to 45 minutes before bed is a cue to begin the routine, which is easier than stopping abruptly at the deadline.
-4. **Put endless apps out of reach.** Charge your phone outside the bedroom, or use a timer that locks certain apps after a set hour. Changing the cue works better than relying on willpower late at night. Our article on [breaking a bad habit](post:how-to-break-a-bad-habit) explains why.
-5. **Move bedtime in small steps.** If you usually sleep at 1 a.m., aim for 12:45 for a week, then 12:30. Small changes are easier to keep.
-6. **Look at the bigger pattern.** If you are staying up late because every day leaves you depleted, that may be a sign of overload. Our article on [burnout](post:burnout) covers the signs of long-term work stress.
+1. Find "me time" earlier. If the problem is that the day has no space for you, add some, even 20 minutes after work or at lunch. The need does not go away, so meet it before bedtime.
+2. Decide what your free time is for. Choose in advance: a chapter of a book, a call with a friend, a hobby. Something with a natural end is easier to stop than whatever autoplay offers next.
+3. Set a "start winding down" time, not just a bedtime. An alarm 30 to 45 minutes before bed is a cue to begin the routine, which is easier than stopping abruptly at the deadline.
+4. Put endless apps out of reach. Charge your phone outside the bedroom, or use a timer that locks certain apps after a set hour. Changing the cue works better than relying on willpower late at night. Our article on [breaking a bad habit](post:how-to-break-a-bad-habit) explains why.
+5. Move bedtime in small steps. If you usually sleep at 1 a.m., aim for 12:45 for a week, then 12:30. Small changes are easier to keep.
+6. Look at the bigger pattern. If you are staying up late because every day leaves you depleted, that may be a sign of overload. Our article on [burnout](post:burnout) covers the signs of long-term work stress.
 
 If you go to bed on time and still cannot sleep, that is a different problem from bedtime procrastination. Ongoing trouble falling or staying asleep is worth raising with a doctor.

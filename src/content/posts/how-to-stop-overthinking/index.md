@@ -42,7 +42,7 @@ One classic set of experiments shows the effect clearly. In 1995, Sonja Lyubomir
 
 The people who had been feeling low but distracted themselves solved problems as well as people who were not feeling low at all.
 
-In other words, thinking harder about a problem while you are in a low mood can make you worse at solving it.
+Thinking harder about a problem while you are in a low mood can make you worse at solving it.
 
 The same review notes that rumination is linked not only with depression but with anxiety, binge eating, binge drinking and self-harm. That is a reason to take a persistent overthinking habit seriously.
 

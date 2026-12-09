@@ -28,7 +28,7 @@ sources:
 ---
 For about two decades, one of the most popular ideas in psychology was that willpower is like a muscle or a fuel tank: every act of self-control uses some up, and once it is depleted you are more likely to give in to the next temptation. Psychologists called this ego depletion.
 
-It is a satisfying explanation for why you eat badly after a stressful day. But when researchers tried to repeat the key experiments on a large scale, the effect largely disappeared. Here is what happened, and what the research now suggests about self-control.
+It is a satisfying explanation for why you eat badly after a stressful day. But when researchers tried to repeat the key experiments on a large scale, the effect largely disappeared.
 
 ## The radish experiment
 
@@ -42,14 +42,14 @@ Many studies followed, enough for a meta-analysis to report a medium-sized effec
 
 In the 2010s, psychology went through a period of testing whether its famous findings could be repeated, often using preregistration, where researchers commit to their methods and analysis before collecting data.
 
-- **2016:** Martin Hagger and colleagues coordinated 23 laboratories with 2,141 participants, all following the same ego-depletion procedure. The overall effect was close to zero (d = 0.04), small enough that it could not be distinguished from no effect at all.
-- **2021:** A second project, led by Kathleen Vohs, who had herself co-authored self-control research with Baumeister, ran a test across 36 laboratories with 3,531 participants. The preregistered result was again not significant (d = 0.06). Their analysis found the data were about four times more likely if there were no depletion effect than if there were a modest one.
+- 2016: Martin Hagger and colleagues coordinated 23 laboratories with 2,141 participants, all following the same ego-depletion procedure. The overall effect was close to zero (d = 0.04), small enough that it could not be distinguished from no effect at all.
+- 2021: A second project, led by Kathleen Vohs, who had herself co-authored self-control research with Baumeister, ran a test across 36 laboratories with 3,531 participants. The preregistered result was again not significant (d = 0.06). Their analysis found the data were about four times more likely if there were no depletion effect than if there were a modest one.
 
 When researchers who have worked on an idea themselves run a large, careful test and find little or nothing, that is meaningful. It does not prove mental fatigue is imaginary. The 2021 project's exploratory analysis hinted that the effect might be larger for people who reported more fatigue. But the strong claim that willpower runs out like fuel after a small act of self-control is no longer well supported.
 
 ## Beliefs about willpower may matter
 
-A 2010 study by Veronika Job, Carol Dweck and Gregory Walton added an interesting twist. They found that people who believed willpower was not a limited resource did not show the depletion effect after a demanding task. In a longer study, students' beliefs about willpower also predicted how they ate, procrastinated and pursued their goals during demanding periods.
+A 2010 study by Veronika Job, Carol Dweck and Gregory Walton added a complication. They found that people who believed willpower was not a limited resource did not show the depletion effect after a demanding task. In a longer study, students' beliefs about willpower also predicted how they ate, procrastinated and pursued their goals during demanding periods.
 
 The authors suggested that reduced self-control after hard work may reflect people's beliefs about willpower more than an actual drained resource. This finding has its own limits, but it suggests that telling yourself "I'm out of willpower" may not be harmless.
 
@@ -67,14 +67,14 @@ The study also found that the situation mattered a lot, especially later in the 
 
 The most practical finding comes from a 2015 series of six studies by Brian Galla and Angela Duckworth, with over 2,200 participants. People with high self-control reported less effortful resistance in daily life, not more. What explained their better outcomes was partly their beneficial habits, such as regular exercise, consistent sleep, healthy snacking and study routines.
 
-In other words, people who seem to have great willpower are often not resisting temptation all day. They have arranged their lives so they do not have to.
+People who seem to have great willpower are often not resisting temptation all day. They have arranged their lives so they do not have to.
 
 ## What to do instead of relying on willpower
 
-1. **Build habits for the things that matter.** Repeating a behavior in the same context makes it automatic over time. Our guide to [forming habits](post:how-long-does-it-take-to-form-a-habit) explains how.
-2. **Change the situation, not just your resolve.** Hofmann's study showed how much context matters. Keep temptations out of easy reach and avoid situations where giving in is the default.
-3. **Plan ahead with if-then rules.** Decide what you will do before the moment of temptation, so you are not deciding under pressure.
-4. **Watch how you talk to yourself.** "I've used up all my willpower today" may become a self-fulfilling excuse.
-5. **Rest when you are genuinely tired.** Fatigue is real, even if willpower is not a fuel tank.
+1. Build habits for the things that matter. Repeating a behavior in the same context makes it automatic over time. Our guide to [forming habits](post:how-long-does-it-take-to-form-a-habit) explains how.
+2. Change the situation, not just your resolve. Hofmann's study showed how much context matters. Keep temptations out of easy reach and avoid situations where giving in is the default.
+3. Plan ahead with if-then rules. Decide what you will do before the moment of temptation, so you are not deciding under pressure.
+4. Watch how you talk to yourself. "I've used up all my willpower today" may become a self-fulfilling excuse.
+5. Rest when you are genuinely tired. Fatigue is real, even if willpower is not a fuel tank.
 
 For the other side of the problem, see our guide to [breaking bad habits](post:how-to-break-a-bad-habit).

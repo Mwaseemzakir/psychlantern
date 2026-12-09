@@ -22,9 +22,9 @@ sources:
   - title: "Harmon-Jones and Mills (2019). An introduction to cognitive dissonance theory and an overview of current perspectives on the theory. In Cognitive Dissonance: Reexamining a Pivotal Theory in Psychology (2nd ed.). American Psychological Association."
     url: "https://doi.org/10.1037/0000135-001"
 ---
-**Cognitive dissonance is the uncomfortable tension you feel when two of your beliefs clash, or when you act in a way that goes against what you believe.** The American Psychological Association describes it as an unpleasant state, similar in some ways to hunger, that creates a drive to make the inconsistency go away.
+Cognitive dissonance is the uncomfortable tension you feel when two of your beliefs clash, or when you act in a way that goes against what you believe. The American Psychological Association describes it as an unpleasant state, similar in some ways to hunger, that creates a drive to make the inconsistency go away.
 
-The idea was first described by the psychologist Leon Festinger in the 1950s. Its most surprising insight is about *how* people get rid of that discomfort: very often, instead of changing what they do, they change what they believe.
+The idea was first described by the psychologist Leon Festinger in the 1950s. Its most surprising insight is about how people get rid of that discomfort: very often, instead of changing what they do, they change what they believe.
 
 ## The $1 experiment
 
@@ -58,10 +58,10 @@ If you have ever felt more certain about a decision right after making it, wheth
 
 Once you know what dissonance looks like, it is easy to spot:
 
-- **Health habits.** Someone who knows smoking is harmful but keeps smoking may tell themselves "my grandfather smoked and lived to 90" or "stress is worse for you anyway".
-- **Spending.** After a big purchase, people often focus on its good points and avoid reviews that criticize it.
-- **Effort.** If you worked very hard to get into a group or earn a qualification, it is uncomfortable to think it was not worth it, so you may value it more.
-- **Values and actions.** Someone who cares about the environment but takes many flights may decide that individual choices do not really matter.
+- Health habits. Someone who knows smoking is harmful but keeps smoking may tell themselves "my grandfather smoked and lived to 90" or "stress is worse for you anyway".
+- Spending. After a big purchase, people often focus on its good points and avoid reviews that criticize it.
+- Effort. If you worked very hard to get into a group or earn a qualification, it is uncomfortable to think it was not worth it, so you may value it more.
+- Values and actions. Someone who cares about the environment but takes many flights may decide that individual choices do not really matter.
 
 ## How people reduce dissonance
 
@@ -78,7 +78,7 @@ Brehm also predicted that new information supporting a choice would help people 
 
 Dissonance is not a flaw to be eliminated. It is a signal that something does not fit. A few ways to use it well:
 
-- **Notice the urge to justify.** When you catch yourself building an elaborate explanation for a choice, ask whether you would accept that reasoning from someone else.
-- **Choose the first option when you can.** Changing a behavior to match your values is harder than changing a belief, but it is the only option that removes the conflict for good.
-- **Hold decisions loosely at first.** Knowing that you will tend to favor a choice once it is made, gather opinions before deciding, not after.
-- **Use it for change.** Saying your values out loud, or committing to them publicly, can make acting against them more uncomfortable, which may help you stick to them.
+- Notice the urge to justify. When you catch yourself building an elaborate explanation for a choice, ask whether you would accept that reasoning from someone else.
+- Choose the first option when you can. Changing a behavior to match your values is harder than changing a belief, but it is the only option that removes the conflict for good.
+- Hold decisions loosely at first. Knowing that you will tend to favor a choice once it is made, gather opinions before deciding, not after.
+- Use it for change. Saying your values out loud, or committing to them publicly, can make acting against them more uncomfortable, which may help you stick to them.

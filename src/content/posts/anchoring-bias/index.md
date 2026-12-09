@@ -47,9 +47,9 @@ Tversky and Kahneman called this anchoring and adjustment: people start from the
 
 You might expect professionals to be protected by their knowledge. Studies suggest otherwise.
 
-**Real estate agents.** In 1987, Gregory Northcraft and Margaret Neale had real estate agents tour a house in Tucson, Arizona, and value it. Every agent saw the same house and the same information, except for the listing price. Agents given a listing price of $119,900 valued the house at about $114,000 on average. Agents given $149,900 valued it at about $129,000. Asked what influenced their judgment, few agents mentioned the listing price at all.
+Real estate agents. In 1987, Gregory Northcraft and Margaret Neale had real estate agents tour a house in Tucson, Arizona, and value it. Every agent saw the same house and the same information, except for the listing price. Agents given a listing price of $119,900 valued the house at about $114,000 on average. Agents given $149,900 valued it at about $129,000. Asked what influenced their judgment, few agents mentioned the listing price at all.
 
-**Judges.** In 2006, Birte Englich, Thomas Mussweiler and Fritz Strack asked experienced German legal professionals to sentence a fictional shoplifting case after rolling a pair of dice that were loaded to give either a high or a low number. Those who rolled the higher number gave longer sentences. A roll of the dice, which they knew was random, shaped a decision about someone's freedom.
+Judges. In 2006, Birte Englich, Thomas Mussweiler and Fritz Strack asked experienced German legal professionals to sentence a fictional shoplifting case after rolling a pair of dice that were loaded to give either a high or a low number. Those who rolled the higher number gave longer sentences. A roll of the dice, which they knew was random, shaped a decision about someone's freedom.
 
 ## How solid is it?
 
@@ -59,17 +59,17 @@ Many famous psychology findings have shrunk or disappeared when other researcher
 
 Researchers have proposed a few explanations, and more than one may be at work:
 
-- **Insufficient adjustment.** We start from the anchor and adjust until an answer seems reasonable, then stop too early.
-- **Selective thinking.** Considering whether the answer could be close to the anchor brings to mind reasons that it *could*, which makes the anchor seem more plausible. This is a cousin of [confirmation bias](post:confirmation-bias).
-- **Uncertainty.** When we do not know the answer, any number feels like a clue. The less we know, the more the anchor matters.
+- Insufficient adjustment. We start from the anchor and adjust until an answer seems reasonable, then stop too early.
+- Selective thinking. Considering whether the answer could be close to the anchor brings to mind reasons that it could, which makes the anchor seem more plausible. This is a cousin of [confirmation bias](post:confirmation-bias).
+- Uncertainty. When we do not know the answer, any number feels like a clue. The less we know, the more the anchor matters.
 
 ## Where it shows up with money
 
-- **"Original" prices.** A crossed-out higher price sets the reference point for what a discount is worth.
-- **Expensive options on the menu.** A very pricey item can make the next one down look reasonable.
-- **Salary talks.** The first number mentioned, whether yours, theirs or your current salary, shapes the range of what feels normal.
-- **House prices.** As the agents showed, listing prices pull valuations toward them.
-- **Investments.** The price you paid for a share can become an anchor for what you think it is "really" worth.
+- "Original" prices. A crossed-out higher price sets the reference point for what a discount is worth.
+- Expensive options on the menu. A very pricey item can make the next one down look reasonable.
+- Salary talks. The first number mentioned, whether yours, theirs or your current salary, shapes the range of what feels normal.
+- House prices. As the agents showed, listing prices pull valuations toward them.
+- Investments. The price you paid for a share can become an anchor for what you think it is "really" worth.
 
 ## Anchoring in negotiation
 
@@ -80,17 +80,17 @@ They also found an antidote. When the person receiving the first offer focused o
 Practical takeaways:
 
 - If you have done your research, consider going first with a confident, well-reasoned number.
-- **If they go first, do not negotiate from their number.** Restate your own target and the reasons for it.
+- If they go first, do not negotiate from their number. Restate your own target and the reasons for it.
 - Prepare your number before you see theirs, so you have your own anchor.
 
 ## How to resist anchoring
 
 Simply knowing about the bias does not reliably protect you, since experts in the studies above were affected without noticing. These habits help more:
 
-1. **Make your own estimate first.** Before looking at a price, a quote or someone else's guess, write down your own.
-2. **Consider the opposite.** Ask, "What are the reasons this number could be far too high, or far too low?" Actively arguing against the anchor weakens it.
-3. **Use outside reference points.** Compare prices across sellers, salaries across job listings, and house values across similar sales, rather than reacting to one number.
-4. **Be wary of numbers given to you by someone who benefits.** A seller's "original price" or an opening offer is not neutral information.
-5. **Slow down on big decisions.** Anchors work best when you decide quickly. Time to gather other information dilutes them.
+1. Make your own estimate first. Before looking at a price, a quote or someone else's guess, write down your own.
+2. Consider the opposite. Ask, "What are the reasons this number could be far too high, or far too low?" Actively arguing against the anchor weakens it.
+3. Use outside reference points. Compare prices across sellers, salaries across job listings, and house values across similar sales, rather than reacting to one number.
+4. Be wary of numbers given to you by someone who benefits. A seller's "original price" or an opening offer is not neutral information.
+5. Slow down on big decisions. Anchors work best when you decide quickly. Time to gather other information dilutes them.
 
 The first number is often the most powerful one in the room. You can choose to bring your own.

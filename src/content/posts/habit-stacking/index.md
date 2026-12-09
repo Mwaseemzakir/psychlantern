@@ -51,7 +51,7 @@ Most of your day already runs on a chain of these cues. Habit stacking borrows o
 
 Clear describes habit stacking as a special form of an implementation intention, a planning technique studied extensively by psychologist Peter Gollwitzer.
 
-A normal goal intention sounds like: "I want to exercise more." An implementation intention adds a specific *when* and *where* in an if-then form: "If it is 7 a.m. on a weekday, then I will go for a 20-minute walk." Gollwitzer argued that such plans work because they hand control of the behavior to the situation, so you no longer need to remember or decide in the moment.
+A normal goal intention sounds like: "I want to exercise more." An implementation intention adds a specific when and where in an if-then form: "If it is 7 a.m. on a weekday, then I will go for a 20-minute walk." Gollwitzer argued that such plans work because they hand control of the behavior to the situation, so you no longer need to remember or decide in the moment.
 
 The evidence for this is strong. In 2006, Gollwitzer and Paschal Sheeran pooled 94 independent tests and found that implementation intentions had a medium-to-large positive effect on reaching goals. They helped people start goal-directed behavior, stay on track despite distractions, and even let go of failing plans.
 
@@ -83,9 +83,9 @@ The anchor should match the new habit in timing, place and frequency. If you wan
 
 Good anchors are:
 
-- **Specific.** "After I sit down at my desk" works better than "in the morning".
-- **Consistent.** Pick something that happens every day, in roughly the same way.
-- **At a natural break.** Based on the flossing study, the end of an existing routine may be the best moment.
+- Specific. "After I sit down at my desk" works better than "in the morning".
+- Consistent. Pick something that happens every day, in roughly the same way.
+- At a natural break. Based on the flossing study, the end of an existing routine may be the best moment.
 
 ### 3. Make the new habit small
 
@@ -101,10 +101,10 @@ Once one stack is solid, you can add another link: "After I wipe the counter, I 
 
 ## Common mistakes
 
-- **Anchoring to something irregular.** "After I go to the gym" is a weak anchor if you don't go to the gym reliably yet.
-- **Making the new habit too big.** "After breakfast, I will run five miles" asks too much of a new link.
-- **Stacking too many at once.** A chain of six new habits tends to collapse at the first busy morning.
-- **Being too vague.** "After work, I will exercise" leaves too much room for decision. Say what, where and for how long.
+- Anchoring to something irregular. "After I go to the gym" is a weak anchor if you don't go to the gym reliably yet.
+- Making the new habit too big. "After breakfast, I will run five miles" asks too much of a new link.
+- Stacking too many at once. A chain of six new habits tends to collapse at the first busy morning.
+- Being too vague. "After work, I will exercise" leaves too much room for decision. Say what, where and for how long.
 
 ## How long until it sticks?
 

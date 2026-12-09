@@ -22,7 +22,7 @@ sources:
   - title: "Whillans, Dunn, Smeets, Bekkers and Norton (2017). Buying time promotes happiness. Proceedings of the National Academy of Sciences, 114(32), 8523 to 8527."
     url: "https://doi.org/10.1073/pnas.1706541114"
 ---
-**Yes, money is linked to happiness, and for most people the link does not stop at a particular income.** That is the conclusion of the latest research, and it overturns a famous claim that happiness levels off at around $75,000 a year.
+Yes, money is linked to happiness, and for most people the link does not stop at a particular income. That is the conclusion of the latest research, and it overturns a famous claim that happiness levels off at around $75,000 a year.
 
 But "does money buy happiness?" is really two questions, and the answer depends on which kind of happiness you mean, and on how you spend the money.
 
@@ -30,7 +30,7 @@ But "does money buy happiness?" is really two questions, and the answer depends 
 
 Researchers separate two things that people both call happiness:
 
-- **Life evaluation:** how satisfied you are with your life when you step back and think about it.
+- Life evaluation: how satisfied you are with your life when you step back and think about it.
 - Emotional well-being (or experienced well-being): how you actually feel from moment to moment: joy, stress, sadness, anger, affection.
 
 Money can affect these differently, which is how the famous $75,000 figure came about.
@@ -75,7 +75,7 @@ One possible reading: more money keeps helping most people feel better, but for 
 
 ## How you spend matters too
 
-Income is only part of the story. Research also shows that *how* you spend money affects how much happiness you get from it.
+Income is only part of the story. Research also shows that how you spend money affects how much happiness you get from it.
 
 ### Spend on other people
 
@@ -89,9 +89,9 @@ The authors suggest that buying time protects people from the harmful effects of
 
 ## What this means for you
 
-1. **Money matters, especially at lower incomes.** The 2010 study found that a lack of money makes life's setbacks harder to bear. Financial security is a real foundation for well-being.
-2. **There is probably no magic number.** For most people, more income continues to be linked with feeling better, not just being more satisfied.
-3. **But money is not everything.** If you are deeply unhappy, more income may not fix it. The 2010 study found that health, caregiving, loneliness and smoking were stronger predictors of daily emotions than income. Our article on [loneliness](post:why-do-i-feel-lonely) explains why connection matters for well-being.
-4. **Spend in ways that buy time and connection.** Paying to avoid chores you hate, or spending on people you care about, may give you more happiness than another possession.
+1. Money matters, especially at lower incomes. The 2010 study found that a lack of money makes life's setbacks harder to bear. Financial security is a real foundation for well-being.
+2. There is probably no magic number. For most people, more income continues to be linked with feeling better, not just being more satisfied.
+3. But money is not everything. If you are deeply unhappy, more income may not fix it. The 2010 study found that health, caregiving, loneliness and smoking were stronger predictors of daily emotions than income. Our article on [loneliness](post:why-do-i-feel-lonely) explains why connection matters for well-being.
+4. Spend in ways that buy time and connection. Paying to avoid chores you hate, or spending on people you care about, may give you more happiness than another possession.
 
 For a broader look at human needs and motivation, see our guide to [Maslow's hierarchy of needs](post:maslows-hierarchy-of-needs).

@@ -52,8 +52,8 @@ The labels can be misleading in everyday English, so here is what each one descr
 
 Two points help when reading a result:
 
-- **Low is not the same as bad.** A lower extraversion score describes someone quieter, not someone with poor social skills. A lower agreeableness score can mean someone who is comfortable pushing back.
-- **Neuroticism is not a diagnosis.** In personality research it is an ordinary trait that everyone has to some degree. A high score is not a mental health condition.
+- Low is not the same as bad. A lower extraversion score describes someone quieter, not someone with poor social skills. A lower agreeableness score can mean someone who is comfortable pushing back.
+- Neuroticism is not a diagnosis. In personality research it is an ordinary trait that everyone has to some degree. A high score is not a mental health condition.
 
 ## Traits, not types: how the Big Five differs from MBTI
 
@@ -61,8 +61,8 @@ Many people first meet personality psychology through the Myers-Briggs Type Indi
 
 In a 1989 study of 468 adults, Robert McCrae and Paul Costa compared MBTI results with a Big Five questionnaire. They found:
 
-- **The MBTI's four scales do measure something real.** Together they measured aspects of four of the five Big Five traits.
-- **There was no support for distinct types.** The study found no evidence that the MBTI captures either-or preferences or separate kinds of people. It works as four independent scales, which is how the Big Five already treats personality.
+- The MBTI's four scales do measure something real. Together they measured aspects of four of the five Big Five traits.
+- There was no support for distinct types. The study found no evidence that the MBTI captures either-or preferences or separate kinds of people. It works as four independent scales, which is how the Big Five already treats personality.
 
 That is a practical problem for type-based tests. If two people score just either side of the midpoint on a scale, a type test gives them opposite labels, even though they answered almost the same way. A trait model gives them almost the same score.
 
@@ -73,7 +73,7 @@ Research has linked the Big Five traits to dozens of outcomes in people's lives.
 - 87% of the findings replicated in the expected direction.
 - The repeated effects were, on average, 77% as strong as in the original studies.
 
-In other words, the research on what the Big Five predicts holds up reasonably well, though some of the original effects were overstated. Traits describe tendencies across many people. They do not decide what any one person will do.
+The research on what the Big Five predicts holds up reasonably well, though some of the original effects were overstated. Traits describe tendencies across many people. They do not decide what any one person will do.
 
 ## Can personality change?
 
@@ -90,11 +90,11 @@ So your score is a snapshot of where you are now, not a fixed label for life.
 
 A 2015 meta-analysis by Tena Vukasović and Denis Bratko, covering more than 100,000 people, estimated that about 40% of the differences in personality between people are linked to genetic differences, and about 60% to environmental ones. Twin studies gave a higher estimate (47%) than family and adoption studies (22%).
 
-That figure is often misread. It does not mean 40% of *your* personality comes from your genes. It describes how much of the variation across a whole population is associated with genetic differences.
+That figure is often misread. It does not mean 40% of your personality comes from your genes. It describes how much of the variation across a whole population is associated with genetic differences.
 
 ## How to take a Big Five test you can trust
 
-- **Use a test built on research.** The International Personality Item Pool (IPIP) publishes public-domain questionnaires that measure the five major factors, free to use without permission. Look for a test that names its source, such as the IPIP, rather than one that gives no basis for its questions.
-- **Answer as you usually are, not as you wish you were.** Big Five tests are self-reports, so the result is only as accurate as your answers. People are not always good judges of themselves, which we cover in our article on [the Dunning-Kruger effect](post:dunning-kruger-effect).
-- **Look at your scores, not just a summary label.** A percentile on each trait tells you more than a single "type".
-- **Treat it as a starting point.** A score is a description of your tendencies, not a verdict on who you can be.
+- Use a test built on research. The International Personality Item Pool (IPIP) publishes public-domain questionnaires that measure the five major factors, free to use without permission. Look for a test that names its source, such as the IPIP, rather than one that gives no basis for its questions.
+- Answer as you usually are, not as you wish you were. Big Five tests are self-reports, so the result is only as accurate as your answers. People are not always good judges of themselves, which we cover in our article on [the Dunning-Kruger effect](post:dunning-kruger-effect).
+- Look at your scores, not just a summary label. A percentile on each trait tells you more than a single "type".
+- Treat it as a starting point. A score is a description of your tendencies, not a verdict on who you can be.

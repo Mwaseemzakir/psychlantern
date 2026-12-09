@@ -45,7 +45,7 @@ Seligman and Maier also found something important: dogs that first had a chance 
 
 Seligman and Maier's explanation was that the dogs had learned that outcomes were independent of their behavior: that nothing they did mattered. That learning, they argued, undermined any motivation to try.
 
-The pattern was soon shown in people. In 1975, Donald Hiroto and Seligman ran experiments with college students using milder setbacks, such as an unpleasant noise they could not stop or puzzles that had no solution. Afterward, these students did worse at escaping a noise they *could* stop and at solving anagrams. Helplessness from one kind of task carried over to another.
+The pattern was soon shown in people. In 1975, Donald Hiroto and Seligman ran experiments with college students using milder setbacks, such as an unpleasant noise they could not stop or puzzles that had no solution. Afterward, these students did worse at escaping a noise they could stop and at solving anagrams. Helplessness from one kind of task carried over to another.
 
 ## The theory goes human: explanations matter
 
@@ -64,9 +64,9 @@ In 2016, Maier and Seligman published a review in *Psychological Review* called 
 
 Their updated account:
 
-- **Passivity is not learned.** Giving up in response to prolonged, unpleasant events is the brain's default, unlearned reaction. It is driven by activity in an area of the brainstem called the dorsal raphe nucleus.
-- **What is learned is control.** When an animal detects that it *can* influence what is happening, a part of the prefrontal cortex switches off that default passivity.
-- **Expecting control can be learned too.** Experiences of control can change brain pathways so that an animal comes to expect control in new situations.
+- Passivity is not learned. Giving up in response to prolonged, unpleasant events is the brain's default, unlearned reaction. It is driven by activity in an area of the brainstem called the dorsal raphe nucleus.
+- What is learned is control. When an animal detects that it can influence what is happening, a part of the prefrontal cortex switches off that default passivity.
+- Expecting control can be learned too. Experiences of control can change brain pathways so that an animal comes to expect control in new situations.
 
 In plain terms: we do not learn to be helpless. We start out prone to helplessness when bad things go on and on, and we learn that we can make a difference. The authors suggested this may have important implications for how depression is treated.
 
@@ -86,15 +86,15 @@ Learned helplessness overlaps with other experiences covered on this site. Chron
 
 The updated theory suggests the answer is not simply to "think positively", but to build real experiences of influence. Some practical steps:
 
-**Start with something small you can control.** A short walk, one tidy drawer, one email sent. Completing small actions gives the brain direct evidence that your behavior affects outcomes.
+Start with something small you can control. A short walk, one tidy drawer, one email sent. Completing small actions gives the brain direct evidence that your behavior affects outcomes.
 
-**Break big problems into steps.** When a whole problem feels impossible, a first step often does not.
+Break big problems into steps. When a whole problem feels impossible, a first step often does not.
 
-**Check your explanations.** When something goes wrong, notice whether you are explaining it as permanent, all-encompassing and entirely your fault. Asking "what was specific to this situation?" is often closer to the truth.
+Check your explanations. When something goes wrong, notice whether you are explaining it as permanent, all-encompassing and entirely your fault. Asking "what was specific to this situation?" is often closer to the truth.
 
-**Separate what you can and cannot control.** Some situations really are out of your hands. Putting your energy into the parts you can influence is not giving up. It is where control is learned.
+Separate what you can and cannot control. Some situations really are out of your hands. Putting your energy into the parts you can influence is not giving up. It is where control is learned.
 
-**Get support.** Long-term hopelessness, low motivation and withdrawal can be signs of depression. A doctor or therapist can help you work out what is going on and what kind of support fits.
+Get support. Long-term hopelessness, low motivation and withdrawal can be signs of depression. A doctor or therapist can help you work out what is going on and what kind of support fits.
 
 ## A note on the experiments
 

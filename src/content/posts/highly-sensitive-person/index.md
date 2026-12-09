@@ -61,9 +61,9 @@ So treat a result from a free online quiz as a starting point for thinking about
 The most interesting idea in this research is that sensitivity works in both directions. Greven and colleagues concluded that high sensitivity:
 
 - increases the risk of stress-related problems in negative, harsh environments, but also
-- **brings greater benefit from positive and supportive experiences.**
+- brings greater benefit from positive and supportive experiences.
 
-In other words, highly sensitive people may struggle more than others in a chaotic job or a difficult relationship, but may also gain more than others from a supportive one. Their outcomes depend more on their surroundings.
+Highly sensitive people may struggle more than others in a chaotic job or a difficult relationship, but may also gain more than others from a supportive one. Their outcomes depend more on their surroundings.
 
 That is a more balanced picture than either "sensitivity is a weakness" or "sensitivity is a superpower".
 
@@ -79,7 +79,7 @@ Because sensitivity makes your environment matter more, much of what helps is ab
 
 - Build in recovery time after busy or demanding days.
 - Reduce avoidable overload, for example with headphones, quieter workspaces or fewer back-to-back commitments.
-- **Invest in supportive relationships and settings.** The research suggests sensitive people gain more than most from them.
-- **Notice when sensitivity turns into constant worry.** If you feel anxious, low or overwhelmed most of the time, that is worth talking to a professional about. Our article on [stress vs anxiety](post:stress-vs-anxiety) can help you think it through, and if you ever feel unable to cope, our [crisis resources](/disclaimer/#crisis) list helplines.
+- Invest in supportive relationships and settings. The research suggests sensitive people gain more than most from them.
+- Notice when sensitivity turns into constant worry. If you feel anxious, low or overwhelmed most of the time, that is worth talking to a professional about. Our article on [stress vs anxiety](post:stress-vs-anxiety) can help you think it through, and if you ever feel unable to cope, our [crisis resources](/disclaimer/#crisis) list helplines.
 
 Being highly sensitive is not something to fix. It is a trait to understand, so you can put yourself in conditions where it works for you.

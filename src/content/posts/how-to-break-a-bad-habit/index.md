@@ -25,7 +25,7 @@ sources:
   - title: "Gollwitzer and Sheeran (2006). Implementation Intentions and Goal Achievement: A Meta-analysis of Effects and Processes. Advances in Experimental Social Psychology, 38."
     url: "https://doi.org/10.1016/S0065-2601(06)38002-1"
 ---
-If you have tried to break a habit by deciding really firmly that you will stop, you have probably found it does not last. That is not a personal failing. It is how habits work.
+If you have tried to break a habit by deciding really firmly that you will stop, you have probably found it does not last. That is not a personal failing, just how habits work.
 
 A habit is a behavior triggered automatically by cues in your surroundings, such as a place, a time of day, a feeling or the action that came just before it. Once a habit has formed, the cue sets off the behavior without needing a decision. That is why the most effective ways to break a habit work on the cues, not on your motivation.
 
@@ -45,9 +45,9 @@ Bas Verplanken and Wood made the same point about attempts to change everyday be
 
 If the cue drives the habit, the most direct approach is to change the cue.
 
-- **Make the trigger harder to meet.** Charge your phone outside the bedroom. Do not keep snacks on your desk. Log out of the app.
-- **Change the setting.** If you always reach for something in a particular chair or room, change where you sit or what you do there.
-- **Break the chain.** If the habit follows another action, such as opening the laptop and then checking social media, change the first step.
+- Make the trigger harder to meet. Charge your phone outside the bedroom. Do not keep snacks on your desk. Log out of the app.
+- Change the setting. If you always reach for something in a particular chair or room, change where you sit or what you do there.
+- Break the chain. If the habit follows another action, such as opening the laptop and then checking social media, change the first step.
 
 ## Strategy 2: Use life changes as a window
 
@@ -85,11 +85,11 @@ Trying to resist a habit through sheer effort, again and again, is hard to susta
 
 ## Putting it together
 
-1. **Name the cue.** When, where, after what, and with whom does the habit happen?
+1. Name the cue. When, where, after what, and with whom does the habit happen?
 2. Remove or change the cue wherever you can.
 3. Plan a replacement with an if-then plan tied to the same cue.
 4. Monitor closely in the situations you cannot avoid.
 5. Use any change in routine as a fresh start.
-6. **Expect slips.** Habit links change slowly. A lapse is information about your cues, not proof you have failed.
+6. Expect slips. Habit links change slowly. A lapse is information about your cues, not proof you have failed.
 
 If a habit involves alcohol, drugs, gambling or anything that feels out of your control, it may be more than a habit. Talking to a doctor or a specialist service is a good step, and our [crisis resources](/disclaimer/#crisis) list where to find help.

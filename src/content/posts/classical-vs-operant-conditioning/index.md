@@ -34,7 +34,7 @@ sources:
   - title: "Encyclopaedia Britannica. B.F. Skinner."
     url: "https://www.britannica.com/biography/B-F-Skinner"
 ---
-**Classical conditioning is learning that two things go together. Operant conditioning is learning that an action leads to a result.**
+Classical conditioning is learning that two things go together. Operant conditioning is learning that an action leads to a result.
 
 In classical conditioning, something neutral, like a sound, comes to trigger an automatic reaction, like salivating, because it keeps arriving just before something that naturally causes that reaction, like food. In operant conditioning, you learn to do something more or less often because of what happens after you do it.
 
@@ -55,7 +55,7 @@ Both are forms of learning by association, and both shape everyday habits, fears
 
 ### Pavlov's dogs
 
-Russian physiologist Ivan Pavlov won the 1904 Nobel Prize in Physiology or Medicine for his work on digestion. While studying how dogs salivate, he noticed that they began to salivate *before* food arrived, at signs that food was coming.
+Russian physiologist Ivan Pavlov won the 1904 Nobel Prize in Physiology or Medicine for his work on digestion. While studying how dogs salivate, he noticed that they began to salivate before food arrived, at signs that food was coming.
 
 He went on to show that a neutral sound, such as a metronome or a buzzer, could make a hungry dog salivate on its own once it had been paired with food often enough. (The famous bell is mostly a feature of retellings.)
 
@@ -95,7 +95,7 @@ Operant conditioning has four basic types of consequence. "Positive" means somet
 | **Behavior increases** | Positive reinforcement: praise for finishing homework | Negative reinforcement: the seatbelt alarm stops when you buckle up |
 | **Behavior decreases** | Positive punishment: a fine for speeding | Negative punishment: losing phone time for breaking a rule |
 
-The most common mix-up is between negative reinforcement and punishment. Negative reinforcement *strengthens* a behavior by ending something unpleasant. Punishment *weakens* a behavior.
+The most common mix-up is between negative reinforcement and punishment. Negative reinforcement strengthens a behavior by ending something unpleasant. Punishment weakens a behavior.
 
 ### Rewards that come unpredictably
 

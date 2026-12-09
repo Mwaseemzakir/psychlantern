@@ -69,12 +69,12 @@ Like other habits, doomscrolling runs on cues: a spare moment, boredom, a notifi
 
 You do not need to avoid the news entirely. The aim is to stay informed without letting the feed decide how you feel.
 
-1. **Set news times.** Check the news once or twice a day at set times, rather than whenever you have a spare moment.
-2. **Choose sources, not feeds.** A few trusted outlets or a daily summary tell you what you need. Endless algorithmic feeds are designed to keep you scrolling.
-3. **Change the cues.** Turn off news notifications, move news and social apps off your home screen, or log out so that opening them takes a deliberate step.
-4. **Keep the phone out of the bedroom.** Late-night scrolling combines doomscrolling with lost sleep. Our article on [revenge bedtime procrastination](post:revenge-bedtime-procrastination) looks at why nights are so vulnerable.
-5. **Notice how you feel.** Before you open a feed, ask what you are looking for. Afterward, notice whether you feel better or worse. That awareness makes the habit easier to interrupt.
-6. **Balance your diet.** Following accounts that share constructive or uplifting stories, the kind of "kindness-scrolling" in the 2021 study, can offset some of the negativity.
-7. **Turn worry into action.** If a news story genuinely concerns you, do one concrete thing, such as donating, volunteering or checking on someone. Then put the phone down.
+1. Set news times. Check the news once or twice a day at set times, rather than whenever you have a spare moment.
+2. Choose sources, not feeds. A few trusted outlets or a daily summary tell you what you need. Endless algorithmic feeds are designed to keep you scrolling.
+3. Change the cues. Turn off news notifications, move news and social apps off your home screen, or log out so that opening them takes a deliberate step.
+4. Keep the phone out of the bedroom. Late-night scrolling combines doomscrolling with lost sleep. Our article on [revenge bedtime procrastination](post:revenge-bedtime-procrastination) looks at why nights are so vulnerable.
+5. Notice how you feel. Before you open a feed, ask what you are looking for. Afterward, notice whether you feel better or worse. That awareness makes the habit easier to interrupt.
+6. Balance your diet. Following accounts that share constructive or uplifting stories, the kind of "kindness-scrolling" in the 2021 study, can offset some of the negativity.
+7. Turn worry into action. If a news story genuinely concerns you, do one concrete thing, such as donating, volunteering or checking on someone. Then put the phone down.
 
 If constant worry about the news is affecting your sleep, work or relationships, or you feel anxious most of the time, talking to a doctor or mental health professional can help. Our article on [stress vs anxiety](post:stress-vs-anxiety) explains when worry becomes something more.

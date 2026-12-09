@@ -42,15 +42,15 @@ The trade-off, they point out, is that the cost of procrastinating is "typically
 
 In 2007 the psychologist Piers Steel published a large meta-analysis of the research on procrastination, combining 691 correlations from earlier studies. The strongest and most consistent predictors were:
 
-- **Task aversiveness.** The more unpleasant a task feels, the more likely people are to put it off.
-- **Task delay.** The further away the reward or deadline, the easier it is to delay.
-- **Self-efficacy.** People who doubt they can do a task well procrastinate more.
-- **Impulsiveness.** People who are more easily pulled toward immediate temptations procrastinate more.
+- Task aversiveness. The more unpleasant a task feels, the more likely people are to put it off.
+- Task delay. The further away the reward or deadline, the easier it is to delay.
+- Self-efficacy. People who doubt they can do a task well procrastinate more.
+- Impulsiveness. People who are more easily pulled toward immediate temptations procrastinate more.
 - Conscientiousness, and especially its parts: self-control, distractibility, organization and achievement motivation.
 
 Some traits people often blame, such as rebelliousness and sensation seeking, showed only a weak connection.
 
-Steel explains these results with what he calls temporal motivation theory. Put simply: we value rewards less the further away they are. A distant payoff ("a good grade next month") struggles to compete with an immediate one ("relief from not starting right now"), especially when the task is unpleasant and we are not sure we can do it well.
+Steel explains these results with what he calls temporal motivation theory. The idea is that we value rewards less the further away they are. A distant payoff ("a good grade next month") struggles to compete with an immediate one ("relief from not starting right now"), especially when the task is unpleasant and we are not sure we can do it well.
 
 Put the two lines of research together and a clear picture forms. You are most likely to procrastinate on tasks that feel bad, pay off later, and make you doubt yourself.
 
@@ -74,13 +74,13 @@ This was one study of students, using self-reported measures, so it shows a link
 
 Because procrastination is about feelings as much as time, the most useful strategies make the task feel more manageable, bring the payoff closer, or take the decision out of the moment.
 
-1. **Name the feeling.** Before you open another tab, ask what the task makes you feel. Bored? Confused? Afraid of doing it badly? Knowing what you are avoiding tells you what to fix.
-2. **Make the first step tiny.** If the task feels aversive, shrink it until it doesn't: open the document, write one rough sentence, read the first page.
-3. **Build confidence with small wins.** Low self-efficacy predicts delay. Finishing small pieces gives you evidence that you can do the rest.
-4. **Bring the deadline closer.** Steel's research suggests distant rewards and deadlines invite delay. Break a big deadline into smaller ones that are days, not weeks, away.
-5. **Decide when and where in advance.** Write an if-then plan: "If it is 9 a.m. on Tuesday, then I will open the report at my desk." A meta-analysis by Peter Gollwitzer and Paschal Sheeran, covering 94 tests, found these plans, called implementation intentions, had a medium-to-large effect on reaching goals.
-6. **Remove the easy escape.** Impulsiveness predicts procrastination, so make distractions harder to reach while you work, for example by putting your phone in another room.
-7. **Forgive yourself and move on.** If you have already delayed, self-criticism is more likely to add to the problem than to fix it.
+1. Name the feeling. Before you open another tab, ask what the task makes you feel. Bored? Confused? Afraid of doing it badly? Knowing what you are avoiding tells you what to fix.
+2. Make the first step tiny. If the task feels aversive, shrink it until it doesn't: open the document, write one rough sentence, read the first page.
+3. Build confidence with small wins. Low self-efficacy predicts delay. Finishing small pieces gives you evidence that you can do the rest.
+4. Bring the deadline closer. Steel's research suggests distant rewards and deadlines invite delay. Break a big deadline into smaller ones that are days, not weeks, away.
+5. Decide when and where in advance. Write an if-then plan: "If it is 9 a.m. on Tuesday, then I will open the report at my desk." A meta-analysis by Peter Gollwitzer and Paschal Sheeran, covering 94 tests, found these plans, called implementation intentions, had a medium-to-large effect on reaching goals.
+6. Remove the easy escape. Impulsiveness predicts procrastination, so make distractions harder to reach while you work, for example by putting your phone in another room.
+7. Forgive yourself and move on. If you have already delayed, self-criticism is more likely to add to the problem than to fix it.
 
 If you want to make starting on time a routine rather than a daily battle, our guide on [how long it takes to form a habit](post:how-long-does-it-take-to-form-a-habit) explains how repetition in a consistent situation turns an effort into a default.
 

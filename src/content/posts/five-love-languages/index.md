@@ -24,7 +24,7 @@ sources:
 ---
 The five love languages are five ways of showing love that author Gary Chapman proposed in his book *The 5 Love Languages*: words of affirmation, quality time, receiving gifts, acts of service and physical touch. The idea is that each person has a preferred way of receiving love, and that relationships go better when partners learn to "speak" each other's language.
 
-It is one of the most popular relationship ideas of the last few decades. But until recently, very few researchers had tested it. When they did, the results were mixed. Here is what the five languages are, what the studies found, and how to get the useful part without the limits.
+It is one of the most popular relationship ideas of the last few decades. But until recently, very few researchers had tested it. When they did, the results were mixed.
 
 ## The five love languages
 
@@ -56,7 +56,7 @@ Two studies tested the central promise directly, and they came out differently.
 
 Bunt and Hazelwood (2017) studied 67 heterosexual couples. They found only limited evidence that couples with matching love languages were more satisfied. Self-regulation, meaning how well each partner managed their own behavior and reactions in the relationship, explained more of the difference in satisfaction than love language alignment did.
 
-Mostova, Stolarski and Matthews (2022) studied 100 heterosexual couples and measured things a bit differently. Instead of asking whether partners had the *same* language, they looked at whether each person expressed love in the way their partner *preferred to receive it*. People whose partners did this were more satisfied with their relationship and their sex life.
+Mostova, Stolarski and Matthews (2022) studied 100 heterosexual couples and measured things a bit differently. Instead of asking whether partners had the same language, they looked at whether each person expressed love in the way their partner preferred to receive it. People whose partners did this were more satisfied with their relationship and their sex life.
 
 Put together, the picture is something like this: the specific claim about five languages and one primary type is weakly supported, but paying attention to how your partner likes to be cared for, and acting on it, does seem to matter. That second point fits a large body of relationship research on responsiveness, which is about understanding and supporting what your partner needs.
 
@@ -64,9 +64,9 @@ Put together, the picture is something like this: the specific claim about five 
 
 Impett and colleagues suggest some reasons the love languages caught on, even without strong evidence:
 
-- **They help people name their needs.** Saying "I feel loved when we spend focused time together" is easier with a ready-made vocabulary.
-- **The metaphor is intuitive.** Most people have felt misunderstood by someone who meant well.
-- **They offer something simple to do.** Learn your partner's language, use it more.
+- They help people name their needs. Saying "I feel loved when we spend focused time together" is easier with a ready-made vocabulary.
+- The metaphor is intuitive. Most people have felt misunderstood by someone who meant well.
+- They offer something simple to do. Learn your partner's language, use it more.
 
 Those are real benefits. The problem is when a quiz result becomes a fixed label ("I'm a quality time person, so gifts don't matter to me") or an excuse ("touch is not my language, so I don't need to change").
 
@@ -76,19 +76,19 @@ The 2024 review offers an alternative. Instead of a language you learn to speak,
 
 In practice, that suggests a few habits:
 
-- **Offer variety.** Don't only show love in one way, even if your partner has a favorite.
-- **Notice changes.** What someone needs during a stressful month at work may differ from what they need on holiday.
-- **Ask, then act.** "What would help most this week?" is often more useful than any quiz.
-- **Respond to bids for connection.** Small moments, like answering when your partner points something out, add up.
-- **Treat a mismatch as information, not a verdict.** Different preferences are normal and do not mean you are incompatible.
+- Offer variety. Don't only show love in one way, even if your partner has a favorite.
+- Notice changes. What someone needs during a stressful month at work may differ from what they need on holiday.
+- Ask, then act. "What would help most this week?" is often more useful than any quiz.
+- Respond to bids for connection. Small moments, like answering when your partner points something out, add up.
+- Treat a mismatch as information, not a verdict. Different preferences are normal and do not mean you are incompatible.
 
 ## How to use love languages without the limits
 
 If you and your partner enjoy the love languages, there is no reason to drop them. A few ways to get the most from them:
 
 1. Use the quiz to start a conversation, not to settle one. Talk about specific moments when you each felt cared for.
-2. **Rank, don't pick.** Most people value several. Knowing your top two or three is more realistic than finding "the one".
-3. **Don't let it replace the basics.** Respect, kindness during conflict and dealing with problems openly matter more than which language you speak. Research on [the Gottman four horsemen](post:gottman-four-horsemen) shows how the way couples argue predicts how they do over time.
-4. **Watch for pressure.** Grand gestures that come with strings attached are not a love language. If affection feels overwhelming or controlling early on, our guide to [love bombing](post:love-bombing) may help.
+2. Rank, don't pick. Most people value several. Knowing your top two or three is more realistic than finding "the one".
+3. Don't let it replace the basics. Respect, kindness during conflict and dealing with problems openly matter more than which language you speak. Research on [the Gottman four horsemen](post:gottman-four-horsemen) shows how the way couples argue predicts how they do over time.
+4. Watch for pressure. Grand gestures that come with strings attached are not a love language. If affection feels overwhelming or controlling early on, our guide to [love bombing](post:love-bombing) may help.
 
 How you each attach to partners can also shape what makes you feel loved and secure. Our article on [attachment styles](post:attachment-styles) explains what the research says there.

@@ -51,8 +51,8 @@ Most people do not sit neatly in one column. You might hold a growth mindset abo
 
 Mindset research makes two separate claims, and they have held up differently:
 
-1. **People with a growth mindset do better.** This is a correlation: compare students' beliefs with their grades.
-2. **Teaching people a growth mindset makes them do better.** This is about interventions: short lessons, usually in school, designed to change students' beliefs.
+1. People with a growth mindset do better. This is a correlation: compare students' beliefs with their grades.
+2. Teaching people a growth mindset makes them do better. This is about interventions: short lessons, usually in school, designed to change students' beliefs.
 
 ### The link between mindset and achievement is weak
 
@@ -72,7 +72,7 @@ In 2023 the journal *Psychological Bulletin* published two meta-analyses of grow
 
 Macnamara and Burgoyne reviewed 63 studies with almost 98,000 students. They reported major weaknesses in how many studies were designed and reported, and found that authors with a financial interest in positive results published larger effects. Across all studies the average effect was small, and it was no longer significant after they corrected for publication bias. In the six highest-quality studies, they found no significant effect. Their conclusion was that the apparent benefits are likely produced by weak study design and bias.
 
-Burnette and colleagues looked at 53 samples and focused on *who* benefits. When interventions were delivered well to the groups expected to benefit most, they found a small positive effect on academic achievement and a somewhat larger one on mental health. They stressed how much the results varied from one intervention to the next.
+Burnette and colleagues looked at 53 samples and focused on who benefits. When interventions were delivered well to the groups expected to benefit most, they found a small positive effect on academic achievement and a somewhat larger one on mental health. They stressed how much the results varied from one intervention to the next.
 
 ### Where that leaves us
 
@@ -86,16 +86,16 @@ A fair summary of the evidence today:
 
 The research does not say that beliefs about ability are meaningless. It says that a quick lesson on mindset is unlikely to transform results on its own. The parts of the idea that are most useful in daily life are the practical ones.
 
-**Pair effort with strategy.** Working harder at an approach that is not working rarely helps. When you are stuck, change something: a different method, a smaller step, a teacher or a good example to study.
+Pair effort with strategy. Working harder at an approach that is not working rarely helps. When you are stuck, change something: a different method, a smaller step, a teacher or a good example to study.
 
-**Treat feedback as information.** Ask "what would I change next time?" rather than "what does this say about me?"
+Treat feedback as information. Ask "what would I change next time?" rather than "what does this say about me?"
 
-**Watch your words for others.** Praising a child or colleague for how they approached a problem ("you tried three different ways") gives them something they can repeat. Telling them they are "a natural" gives them nothing to do next time it is hard.
+Watch your words for others. Praising a child or colleague for how they approached a problem ("you tried three different ways") gives them something they can repeat. Telling them they are "a natural" gives them nothing to do next time it is hard.
 
-**Notice where you hold a fixed view.** Thoughts like "I'm just not a math person" or "I've never been creative" are worth questioning, especially if they are stopping you from trying.
+Notice where you hold a fixed view. Thoughts like "I'm just not a math person" or "I've never been creative" are worth questioning, especially if they are stopping you from trying.
 
-**Back it with structure.** A belief that you can improve needs practice to turn into skill. Routines help with that, which is why it is worth knowing [how long it really takes to form a habit](post:how-long-does-it-take-to-form-a-habit).
+Back it with structure. A belief that you can improve needs practice to turn into skill. Routines help with that, which is why it is worth knowing [how long it really takes to form a habit](post:how-long-does-it-take-to-form-a-habit).
 
-**Don't turn it into blame.** A growth mindset does not mean anyone can achieve anything if they just believe hard enough. Time, money, teaching quality and health all matter. If someone is struggling, telling them to "have a growth mindset" is not a substitute for real support.
+Don't turn it into blame. A growth mindset does not mean anyone can achieve anything if they just believe hard enough. Time, money, teaching quality and health all matter. If someone is struggling, telling them to "have a growth mindset" is not a substitute for real support.
 
 Mindset is also easy to confuse with self-assessment. Believing you can improve is different from knowing where you currently stand, which most people judge less accurately than they think, as our article on [the Dunning-Kruger effect](post:dunning-kruger-effect) explains.

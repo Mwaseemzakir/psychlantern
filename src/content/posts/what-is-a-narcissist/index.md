@@ -33,8 +33,8 @@ sources:
 ---
 "Narcissist" has become one of the most used words in conversations about relationships. But it is used to mean two quite different things:
 
-- **Narcissism as a trait.** A normal personality characteristic that everyone has to some degree, involving self-focus, a need for admiration and a sense of being special. The American Psychological Association defines narcissism simply as excessive self-love or self-centeredness.
-- **Narcissistic personality disorder (NPD).** A clinical diagnosis for a long-lasting pattern that causes real problems in a person's life and relationships. Only a qualified mental health professional can diagnose it.
+- Narcissism as a trait. A normal personality characteristic that everyone has to some degree, involving self-focus, a need for admiration and a sense of being special. The American Psychological Association defines narcissism simply as excessive self-love or self-centeredness.
+- Narcissistic personality disorder (NPD). A clinical diagnosis for a long-lasting pattern that causes real problems in a person's life and relationships. Only a qualified mental health professional can diagnose it.
 
 Most people described as "narcissists" online are somewhere on the trait spectrum, and no one can tell which side of that line someone is on from a few arguments or a list of signs.
 
@@ -48,7 +48,7 @@ The APA Dictionary describes NPD as a personality disorder marked by:
 - reacting to criticism or defeat with cool indifference, or with rage, humiliation or emptiness, and
 - difficulties with others, such as feeling entitled to special treatment, taking advantage of people, and an inability to empathize with others' feelings.
 
-The key word is *pattern*. Everyone is self-centered or defensive sometimes. A disorder involves a long-standing pattern, not a bad day or a single hurtful act.
+The key word is pattern. Everyone is self-centered or defensive sometimes. A disorder involves a long-standing pattern, not a bad day or a single hurtful act.
 
 ### How common is it?
 
@@ -91,7 +91,7 @@ Often it is more useful to name the behavior than the person: "He takes credit f
 
 ## If you are dealing with someone very self-centered
 
-- **Focus on what you can control:** your boundaries and how much you engage.
+- Focus on what you can control: your boundaries and how much you engage.
 - Keep supportive relationships outside that person.
 - Learn the patterns that worry you most. Our guides to [love bombing](post:love-bombing) and [gaslighting](post:what-is-gaslighting) explain two manipulative patterns people often ask about.
 - Talk to a therapist if the relationship is affecting your well-being.

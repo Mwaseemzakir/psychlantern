@@ -60,7 +60,7 @@ Suppression also affects relationships. In a separate 2003 study, Emily Butler a
 
 In 2018, Brett Ford, Phoebe Lam, Oliver John and Iris Mauss studied acceptance: letting your emotions and thoughts be there without judging them as bad. Across laboratory, diary and long-term studies, people who tended to accept their negative feelings reacted less negatively to stress. In a study that followed people for six months, acceptance predicted better psychological health, partly because accepting people felt less negative emotion during everyday stress.
 
-That sounds backwards, but it fits everyday experience. Being sad is hard. Being sad *and* telling yourself you should not be sad is harder.
+That sounds backwards, but it fits everyday experience. Being sad is hard. Being sad and telling yourself you should not be sad is harder.
 
 ### Pressure to be happy can increase sadness
 
@@ -74,18 +74,18 @@ The problem is timing and pressure. Encouragement offered after someone feels he
 
 ## How to support someone instead
 
-1. **Listen first.** You do not have to fix anything. Often the most useful thing is attention.
-2. **Name the feeling.** "That sounds frustrating" or "No wonder you're worn out" shows you understood.
-3. **Avoid comparisons.** Pointing out that others have it worse rarely makes anyone feel better.
-4. **Ask what they need.** Some people want to talk, some want practical help, some want a distraction. Asking avoids guessing.
-5. **Offer hope gently, later.** "You've got through hard things before" can be comforting once the person feels heard.
+1. Listen first. You do not have to fix anything. Often the most useful thing is attention.
+2. Name the feeling. "That sounds frustrating" or "No wonder you're worn out" shows you understood.
+3. Avoid comparisons. Pointing out that others have it worse rarely makes anyone feel better.
+4. Ask what they need. Some people want to talk, some want practical help, some want a distraction. Asking avoids guessing.
+5. Offer hope gently, later. "You've got through hard things before" can be comforting once the person feels heard.
 
 ## How to stop doing it to yourself
 
-- **Let the feeling be there.** Notice it and name it: "I'm anxious about this." You do not need to argue with it.
-- **Drop the "shoulds".** "I shouldn't feel this way" adds a second layer of distress on top of the first.
-- **Separate feeling from acting.** You can feel angry without acting on it, and sad while still getting through your day.
-- **Then, if it helps, look for another angle.** Reappraisal works best once you have acknowledged what you feel, not as a way to skip it.
+- Let the feeling be there. Notice it and name it: "I'm anxious about this." You do not need to argue with it.
+- Drop the "shoulds". "I shouldn't feel this way" adds a second layer of distress on top of the first.
+- Separate feeling from acting. You can feel angry without acting on it, and sad while still getting through your day.
+- Then, if it helps, look for another angle. Reappraisal works best once you have acknowledged what you feel, not as a way to skip it.
 
 Emotions carry information. Our article on [emotional intelligence](post:emotional-intelligence) looks at how people learn to recognize, understand and manage them.
 

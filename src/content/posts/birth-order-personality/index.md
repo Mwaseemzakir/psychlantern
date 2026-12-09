@@ -1,6 +1,6 @@
 ---
 title: "Does Birth Order Affect Personality? What Big Studies Found"
-description: "Are firstborns bossy and youngest children rebels? Studies of hundreds of thousands of people found birth order barely affects personality. Here's what it does."
+description: "Are firstborns bossy and youngest children rebels? Studies of hundreds of thousands of people found birth order barely affects personality."
 category: personality
 tags: ["personality traits", "research methods"]
 pubDate: 2026-10-23
@@ -24,7 +24,7 @@ sources:
 ---
 The firstborn is responsible and bossy. The middle child is the overlooked peacemaker. The youngest is charming, spoiled and rebellious. These ideas are everywhere, from parenting books to online quizzes.
 
-**The research says something different: birth order has little or no effect on personality.** The two largest modern studies, covering hundreds of thousands of people, found that differences between firstborns and later-borns were tiny, too small to tell you anything about a particular person. The one consistent difference is a very small edge in measured intelligence for firstborns.
+The research says something different: birth order has little or no effect on personality. The two largest modern studies, covering hundreds of thousands of people, found that differences between firstborns and later-borns were tiny, too small to tell you anything about a particular person. The one consistent difference is a very small edge in measured intelligence for firstborns.
 
 ## Where the idea comes from
 
@@ -57,18 +57,18 @@ Firstborns were, on average, slightly more extraverted, agreeable and conscienti
 
 If the effects are so small, why do so many people recognize them in their own families?
 
-- **Age, not order.** Within a family, the oldest child is always older. At any given moment they will seem more mature and responsible than their younger siblings, simply because they are further along in development. Roberts pointed to this as a major problem with studies that compare siblings without accounting for age.
-- **Family roles.** Parents may give older children more responsibility, such as looking after younger siblings. That can shape how a child behaves at home without changing their personality elsewhere.
-- **Memorable examples.** A bossy oldest sister or a rebellious youngest brother fits the story and sticks in the mind. Families that do not fit the pattern are easy to forget. This is [confirmation bias](post:confirmation-bias) at work.
-- **The stories we tell.** If you grow up hearing that you are "the responsible one", it can shape how you see yourself, even if your measured traits look much like your siblings'.
+- Age, not order. Within a family, the oldest child is always older. At any given moment they will seem more mature and responsible than their younger siblings, simply because they are further along in development. Roberts pointed to this as a major problem with studies that compare siblings without accounting for age.
+- Family roles. Parents may give older children more responsibility, such as looking after younger siblings. That can shape how a child behaves at home without changing their personality elsewhere.
+- Memorable examples. A bossy oldest sister or a rebellious youngest brother fits the story and sticks in the mind. Families that do not fit the pattern are easy to forget. This is [confirmation bias](post:confirmation-bias) at work.
+- The stories we tell. If you grow up hearing that you are "the responsible one", it can shape how you see yourself, even if your measured traits look much like your siblings'.
 
 ## What birth order may still affect
 
 The research does not mean family position is meaningless. A few things are worth keeping separate:
 
-- **Intelligence:** the small firstborn advantage appears fairly consistently, but it is too small to matter for individuals.
-- **Life outcomes:** Damian noted that firstborns might still end up in leadership roles more often for other reasons, such as how families invest in them. That is a different question from personality.
-- **Individual families:** In any particular family, parents may treat children very differently. Those differences can matter a great deal. They just do not follow a reliable pattern by birth order.
+- Intelligence: the small firstborn advantage appears fairly consistently, but it is too small to matter for individuals.
+- Life outcomes: Damian noted that firstborns might still end up in leadership roles more often for other reasons, such as how families invest in them. That is a different question from personality.
+- Individual families: In any particular family, parents may treat children very differently. Those differences can matter a great deal. They just do not follow a reliable pattern by birth order.
 
 ## The takeaway
 

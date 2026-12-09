@@ -35,11 +35,11 @@ There is also a good reason January 1 feels like the right moment to start. Psyc
 
 ## Do New Year's resolutions work?
 
-The numbers you see online, such as "80 percent of resolutions fail by February", are hard to trace to any study. Here is what research that followed real people found.
+The numbers you see online, such as "80 percent of resolutions fail by February", are hard to trace to any study. Research that followed real people found something different.
 
-**The Norcross studies.** Psychologist John Norcross and his colleagues followed people who made New Year's resolutions and compared them with people who wanted to make a similar change but had not made a resolution. In his account of this research, roughly 40 to 46 percent of resolvers were still succeeding at six months. Resolvers were far more successful than the comparison group who intended to change "sometime".
+The Norcross studies. Psychologist John Norcross and his colleagues followed people who made New Year's resolutions and compared them with people who wanted to make a similar change but had not made a resolution. In his account of this research, roughly 40 to 46 percent of resolvers were still succeeding at six months. Resolvers were far more successful than the comparison group who intended to change "sometime".
 
-**The Swedish study.** In 2020, a team at Stockholm University led by Martin Oscarsson published one of the largest studies of resolutions. They followed 1,066 people through 2018. The most popular resolutions were about physical health, weight loss and eating habits. At the one-year follow-up, 55 percent of those who responded said they had kept their resolution.
+The Swedish study. In 2020, a team at Stockholm University led by Martin Oscarsson published one of the largest studies of resolutions. They followed 1,066 people through 2018. The most popular resolutions were about physical health, weight loss and eating habits. At the one-year follow-up, 55 percent of those who responded said they had kept their resolution.
 
 Neither study is perfect. Both rely on people reporting their own success, and people who drop out of a study may be the ones who gave up. But both point the same way: a resolution is far from doomed, and making one beats vaguely meaning to change.
 
@@ -59,11 +59,11 @@ The new year is the biggest landmark of all, which is why resolutions cluster th
 
 A fresh start gives you a push. It does not carry you through February. The research on habits and goals points to a few common reasons resolutions fade:
 
-- **The goal is vague.** "Get healthier" gives you nothing to do on a Tuesday evening.
-- **The goal is framed as stopping something.** More on this below.
-- **It relies on motivation.** Motivation is high on January 1 and lower on January 20. Lasting change depends more on routines and cues than on feeling determined. Our article on [how to break a bad habit](post:how-to-break-a-bad-habit) explains why intentions alone tend to fade.
-- **Expectations about time are off.** Habits usually take weeks to months to become automatic, not 21 days. See [how long it takes to form a habit](post:how-long-does-it-take-to-form-a-habit).
-- **One slip feels like failure.** Missing a day can make people decide the whole resolution is broken.
+- The goal is vague. "Get healthier" gives you nothing to do on a Tuesday evening.
+- The goal is framed as stopping something. More on this below.
+- It relies on motivation. Motivation is high on January 1 and lower on January 20. Lasting change depends more on routines and cues than on feeling determined. Our article on [how to break a bad habit](post:how-to-break-a-bad-habit) explains why intentions alone tend to fade.
+- Expectations about time are off. Habits usually take weeks to months to become automatic, not 21 days. See [how long it takes to form a habit](post:how-long-does-it-take-to-form-a-habit).
+- One slip feels like failure. Missing a day can make people decide the whole resolution is broken.
 
 ## What makes a resolution stick
 
@@ -90,8 +90,8 @@ If your resolution has stalled by March, you do not have to wait a year. The fir
 If you want a resolution that has the best chance of lasting, write it down in this form:
 
 1. What I will do (an action, not something to avoid): "I will walk."
-2. **When and where:** "After lunch, around the block near the office."
-3. **How much, starting small:** "For 10 minutes, building to 20."
-4. **What I will do if I miss a day:** "Walk the next day. No making up, no quitting."
+2. When and where: "After lunch, around the block near the office."
+3. How much, starting small: "For 10 minutes, building to 20."
+4. What I will do if I miss a day: "Walk the next day. No making up, no quitting."
 
 It is not glamorous. But it turns a hope into a plan, and that is what the people who keep their resolutions tend to have.

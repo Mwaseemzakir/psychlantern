@@ -43,7 +43,7 @@ The study was widely cited in business and policy discussions, and the conclusio
 
 ## What happened when others tested it
 
-Later researchers did not always find the same thing. Some studies found strong choice overload, others found none, and some found that more options made people *more* likely to choose and happier with their choice.
+Later researchers did not always find the same thing. Some studies found strong choice overload, others found none, and some found that more options made people more likely to choose and happier with their choice.
 
 ### The 2010 meta-analysis: no effect on average
 
@@ -55,10 +55,10 @@ But the results varied widely from study to study. That suggested choice overloa
 
 In 2015, Alexander Chernev, Ulf Böckenholt and Joseph Goodman took a different approach. Analyzing 99 observations from more than 7,000 participants, they looked specifically at what made choice overload more or less likely. They identified four factors that reliably increased it:
 
-1. **Complex choice sets.** Options are hard to compare, for example because they differ on many features or none clearly stands out.
-2. **Difficult decision tasks.** Little time, complicated information, or having to make trade-offs.
-3. **Uncertain preferences.** The person does not know much about the category or what they want.
-4. **An effort-minimizing goal.** The person just wants to get the decision over with, rather than find the best possible option.
+1. Complex choice sets. Options are hard to compare, for example because they differ on many features or none clearly stands out.
+2. Difficult decision tasks. Little time, complicated information, or having to make trade-offs.
+3. Uncertain preferences. The person does not know much about the category or what they want.
+4. An effort-minimizing goal. The person just wants to get the decision over with, rather than find the best possible option.
 
 When these factors were taken into account, the effect of larger assortments on choice overload was significant. The authors also found that choice overload shows up in several ways: lower satisfaction or confidence, more regret, putting off the decision, and a greater chance of switching to a different option later.
 
@@ -66,25 +66,25 @@ When these factors were taken into account, the effect of larger assortments on 
 
 A fair summary:
 
-- **More choice is not bad in general.** For many everyday decisions, more options do no harm, and they can help people find something that fits.
-- **Choice overload is real under specific conditions.** It is most likely when options are hard to compare, the decision is difficult, and you are unsure what you want.
-- **The famous jam study is a vivid example, not a universal law.**
+- More choice is not bad in general. For many everyday decisions, more options do no harm, and they can help people find something that fits.
+- Choice overload is real under specific conditions. It is most likely when options are hard to compare, the decision is difficult, and you are unsure what you want.
+- The famous jam study is a vivid example, not a universal law.
 
 ## How to avoid choice overload
 
 When you face a big menu of options, these approaches target the conditions the research identifies:
 
-**Decide what matters before you look.** Write down your two or three most important criteria first. Clear preferences make large sets far easier to handle.
+Decide what matters before you look. Write down your two or three most important criteria first. Clear preferences make large sets far easier to handle.
 
-**Narrow quickly, then compare carefully.** Use a simple rule to cut the list (price limit, must-have feature) and only then compare the few remaining options in detail.
+Narrow quickly, then compare carefully. Use a simple rule to cut the list (price limit, must-have feature) and only then compare the few remaining options in detail.
 
-**Aim for "good enough" when stakes are low.** For a toaster or a restaurant, picking the first option that meets your standards saves time and regret.
+Aim for "good enough" when stakes are low. For a toaster or a restaurant, picking the first option that meets your standards saves time and regret.
 
-**Use defaults and trusted recommendations.** A sensible default (such as a pension fund's standard option) or advice from someone who knows the category reduces the difficulty of the task.
+Use defaults and trusted recommendations. A sensible default (such as a pension fund's standard option) or advice from someone who knows the category reduces the difficulty of the task.
 
-**Set a deadline.** Long deliberation over minor decisions tends to bring more doubt, not better choices. If you find yourself endlessly replaying options, our guide on [how to stop overthinking](post:how-to-stop-overthinking) may help.
+Set a deadline. Long deliberation over minor decisions tends to bring more doubt, not better choices. If you find yourself endlessly replaying options, our guide on [how to stop overthinking](post:how-to-stop-overthinking) may help.
 
-**Don't keep second-guessing.** Once you have chosen, stop browsing alternatives. Regret and switching are signs of overload, and comparing your choice with ones you did not make rarely makes you happier with it.
+Don't keep second-guessing. Once you have chosen, stop browsing alternatives. Regret and switching are signs of overload, and comparing your choice with ones you did not make rarely makes you happier with it.
 
 ## For businesses and anyone designing choices
 

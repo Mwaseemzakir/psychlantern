@@ -24,7 +24,7 @@ sources:
 ---
 A flow state is a state of complete absorption in an activity, where you are so focused on what you are doing that you lose track of time and stop thinking about yourself. People often call it "being in the zone". The term comes from psychologist Mihaly Csikszentmihalyi, who defined flow as a state in which people are so involved in an activity that nothing else seems to matter.
 
-Flow is not just pleasant. It tends to happen when you are doing something challenging well, which is why it interests writers, athletes, programmers and anyone who wants to do focused work. The good news is that flow is not luck. Research points to conditions that make it more likely.
+Flow tends to happen when you are doing something challenging well, which is why it interests writers, athletes, programmers and anyone who wants to do focused work. It is not luck: research points to conditions that make it more likely.
 
 ## What flow feels like
 
@@ -60,17 +60,17 @@ A 2022 scoping review by Corinna Peifer and colleagues looked at 252 flow studie
 
 The research on clear goals, control and the right level of challenge suggests some practical steps.
 
-**Set a clear, specific goal for the session.** "Draft the introduction and first section" works better than "work on the report". Knowing what you are trying to do lets you stay focused on doing it.
+Set a clear, specific goal for the session. "Draft the introduction and first section" works better than "work on the report". Knowing what you are trying to do lets you stay focused on doing it.
 
-**Adjust the difficulty.** If a task feels overwhelming, break it into smaller steps or get the information you need first. If it feels dull, add a challenge: a time limit, a higher standard, or a new technique.
+Adjust the difficulty. If a task feels overwhelming, break it into smaller steps or get the information you need first. If it feels dull, add a challenge: a time limit, a higher standard, or a new technique.
 
-**Protect a block of time.** Flow usually takes time to build. Interruptions pull you out, and getting back in is slow. Turn off notifications and block out time for demanding work.
+Protect a block of time. Flow usually takes time to build. Interruptions pull you out, and getting back in is slow. Turn off notifications and block out time for demanding work.
 
-**Remove friction before you start.** Have the files, tools and information ready, so you do not break focus to hunt for them.
+Remove friction before you start. Have the files, tools and information ready, so you do not break focus to hunt for them.
 
-**Seek quick feedback.** Tasks where you can see progress as you go, like code that runs or a draft taking shape, make it easier to stay engaged.
+Seek quick feedback. Tasks where you can see progress as you go, like code that runs or a draft taking shape, make it easier to stay engaged.
 
-**Choose your hardest work for your best hours.** If you know when in the day you feel most alert, save that time for the task you most want to be absorbed in.
+Choose your hardest work for your best hours. If you know when in the day you feel most alert, save that time for the task you most want to be absorbed in.
 
 ## Flow and well-being at work
 
@@ -78,8 +78,8 @@ Flow is linked with enjoyment and with doing work well. Psychology Today notes t
 
 But flow is not something to chase at all costs:
 
-- **Flow is not the same as overwork.** Being so absorbed that you skip meals and sleep regularly is a warning sign, not a goal. Chronic overload can lead to [burnout](post:burnout).
-- **Not every task can be a flow task.** Emails, admin and routine chores rarely produce flow, and that is fine.
-- **Distraction is a design problem, not a character flaw.** If you never reach flow, look at your environment and workload before blaming your focus.
+- Flow is not the same as overwork. Being so absorbed that you skip meals and sleep regularly is a warning sign, not a goal. Chronic overload can lead to [burnout](post:burnout).
+- Not every task can be a flow task. Emails, admin and routine chores rarely produce flow, and that is fine.
+- Distraction is a design problem, not a character flaw. If you never reach flow, look at your environment and workload before blaming your focus.
 
 If you struggle to start demanding tasks at all, the problem may be avoidance rather than focus. Our article on [why we procrastinate](post:why-do-i-procrastinate) explains the emotional side of putting things off. And for building regular deep work sessions into your day, the cue-based approach in [habit stacking](post:habit-stacking) can help.

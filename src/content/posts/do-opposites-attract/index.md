@@ -25,9 +25,9 @@ sources:
   - title: "Byrne (1961). Interpersonal attraction and attitude similarity. Journal of Abnormal and Social Psychology, 62(3), 713 to 715."
     url: "https://doi.org/10.1037/h0044721"
 ---
-**Mostly, no. Research on couples finds the opposite: people tend to pair up with partners who are similar to them.** "Birds of a feather flock together" is much closer to the evidence than "opposites attract".
+Mostly, no. Research on couples finds the opposite: people tend to pair up with partners who are similar to them. "Birds of a feather flock together" is much closer to the evidence than "opposites attract".
 
-That does not mean differences are a problem, or that similar couples are always happier. The most interesting finding is about *which* kind of similarity matters: feeling that you are alike may count for more than actually matching on paper.
+That does not mean differences are a problem, or that similar couples are always happier. The most interesting finding is about which kind of similarity matters: feeling that you are alike may count for more than actually matching on paper.
 
 ## What studies of real couples show
 
@@ -48,18 +48,18 @@ The link between similarity and attraction is one of the oldest findings in soci
 
 Researchers have suggested several reasons similarity pulls people together:
 
-- **It feels validating.** Someone who shares your views confirms that your way of seeing the world makes sense.
-- **It is easier.** Shared tastes and values mean fewer disagreements about how to spend time, money and weekends.
-- **It suggests they will like you.** People tend to assume that someone similar will also like them back.
+- It feels validating. Someone who shares your views confirms that your way of seeing the world makes sense.
+- It is easier. Shared tastes and values mean fewer disagreements about how to spend time, money and weekends.
+- It suggests they will like you. People tend to assume that someone similar will also like them back.
 
 ## Feeling similar vs being similar
 
 In 2008, R. Matthew Montoya, Robert Horton and Jeffrey Kirchner combined 313 studies in a meta-analysis. They looked at two kinds of similarity:
 
 - Actual similarity: how alike two people really are, measured by questionnaires.
-- Perceived similarity: how alike people *think* they are.
+- Perceived similarity: how alike people think they are.
 
-Both were linked to attraction overall. But there was a twist. In existing relationships, actual similarity had no significant effect on attraction, while perceived similarity still did. In other words, among people who already know each other, what matters is whether you *feel* alike, not how alike you are on a checklist.
+Both were linked to attraction overall. In existing relationships, actual similarity had no significant effect on attraction, while perceived similarity still did. Among people who already know each other, what matters is whether you feel alike, not how alike you are on a checklist.
 
 That fits common experience. Couples who feel understood and on the same team often describe themselves as very alike, even when an outsider would see plenty of differences.
 
@@ -67,16 +67,16 @@ That fits common experience. Couples who feel understood and on the same team of
 
 There are a few reasons the saying survives:
 
-- **Differences stand out.** A loud person with a quiet partner is memorable. Two quiet people together are not, so we notice the mismatched couples more.
-- **Surface differences, deep similarities.** Partners can differ in style, such as one being a planner and one spontaneous, while sharing the values that matter most to them, like how they want to raise children or treat each other.
-- **Complementary roles.** In some areas, a difference can work well. If one partner likes cooking and the other likes cleaning up, the difference is useful. That is not quite the same as being attracted to someone because they are opposite.
+- Differences stand out. A loud person with a quiet partner is memorable. Two quiet people together are not, so we notice the mismatched couples more.
+- Surface differences, deep similarities. Partners can differ in style, such as one being a planner and one spontaneous, while sharing the values that matter most to them, like how they want to raise children or treat each other.
+- Complementary roles. In some areas, a difference can work well. If one partner likes cooking and the other likes cleaning up, the difference is useful. That is not quite the same as being attracted to someone because they are opposite.
 
 It also helps to remember that most traits are not either/or. Sociability, for example, varies on a scale, so "opposites" are often just two people at different points on it. Our article on [introverts and extraverts](post:introvert-vs-extrovert) explains how that scale works.
 
 ## What this means for your relationships
 
-- **Do not rule people out for small differences.** Different hobbies or energy levels are common in happy couples. Values, life goals and how you handle conflict tend to matter more.
-- **Pay attention to big value gaps.** Studies show partners are most alike on attitudes and life choices for a reason. Very different views on things like money, children or religion are worth talking about early.
-- **Build shared understanding.** Since feeling similar predicts attraction in existing relationships, the everyday work of understanding each other may matter more than matching. Our article on [the Gottman "four horsemen"](post:gottman-four-horsemen) looks at what research says about how couples handle disagreement.
+- Do not rule people out for small differences. Different hobbies or energy levels are common in happy couples. Values, life goals and how you handle conflict tend to matter more.
+- Pay attention to big value gaps. Studies show partners are most alike on attitudes and life choices for a reason. Very different views on things like money, children or religion are worth talking about early.
+- Build shared understanding. Since feeling similar predicts attraction in existing relationships, the everyday work of understanding each other may matter more than matching. Our article on [the Gottman "four horsemen"](post:gottman-four-horsemen) looks at what research says about how couples handle disagreement.
 
 Opposites can work. They just are not the rule.

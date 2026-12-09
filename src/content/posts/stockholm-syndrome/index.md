@@ -59,10 +59,10 @@ The trouble with Stockholm syndrome is not that the behavior is imaginary. Peopl
 
 Some explanations that fit the evidence better:
 
-- **Survival.** When someone holds power over your safety, staying on their good side is a sensible strategy. Cooperation and even warmth can be ways of staying safe. Psychotherapist Pete Walker called this kind of reaction the "fawn" response: trying to calm a threatening person by pleasing them.
-- **Small kindnesses feel huge.** When someone could hurt you and instead shows mercy, a glass of water or a moment of kindness can feel enormous by contrast.
-- **Cycles of harm and affection.** In abusive relationships, cruelty is often followed by calm or affection. This pattern can create a very strong attachment, often called a trauma bond.
-- **Isolation.** When the person harming you is also your main contact with the world, it is hard to see the situation from outside. Manipulation such as [gaslighting](post:what-is-gaslighting) can make it harder still.
+- Survival. When someone holds power over your safety, staying on their good side is a sensible strategy. Cooperation and even warmth can be ways of staying safe. Psychotherapist Pete Walker called this kind of reaction the "fawn" response: trying to calm a threatening person by pleasing them.
+- Small kindnesses feel huge. When someone could hurt you and instead shows mercy, a glass of water or a moment of kindness can feel enormous by contrast.
+- Cycles of harm and affection. In abusive relationships, cruelty is often followed by calm or affection. This pattern can create a very strong attachment, often called a trauma bond.
+- Isolation. When the person harming you is also your main contact with the world, it is hard to see the situation from outside. Manipulation such as [gaslighting](post:what-is-gaslighting) can make it harder still.
 
 ## Why the label matters
 

@@ -51,11 +51,11 @@ That is a useful starting point, but it is one survey of students, measured at a
 
 Because there is no agreed checklist, it helps to look at the overall pattern rather than any single behavior. Things people commonly describe include:
 
-- **Speed.** Saying "I love you", talking about moving in or planning a shared future within days or weeks.
-- **Volume.** Messages from morning to night, and hurt or anger when you do not reply quickly.
-- **Grand gestures.** Expensive gifts or surprises that feel out of proportion to how long you have known each other.
-- **"Future faking".** Big promises about a life together that never seem to turn into action. Psychology Today describes future faking as a tactic thought to occur alongside love bombing.
-- **Crowding out others.** Wanting all of your time, so friends and family see less of you.
+- Speed. Saying "I love you", talking about moving in or planning a shared future within days or weeks.
+- Volume. Messages from morning to night, and hurt or anger when you do not reply quickly.
+- Grand gestures. Expensive gifts or surprises that feel out of proportion to how long you have known each other.
+- "Future faking". Big promises about a life together that never seem to turn into action. Psychology Today describes future faking as a tactic thought to occur alongside love bombing.
+- Crowding out others. Wanting all of your time, so friends and family see less of you.
 
 None of these proves anything on its own. Plenty of people fall hard and fast.
 
@@ -63,13 +63,13 @@ None of these proves anything on its own. Plenty of people fall hard and fast.
 
 Psychology Today points out that intense early affection is not always a red flag. Someone who fears abandonment may over-give to avoid losing a new partner. Someone may come from a family or culture where warm, frequent affection is simply normal.
 
-The difference is usually not *how much* affection there is, but what happens around it. A few questions can help:
+The difference is usually not how much affection there is, but what happens around it. A few questions can help:
 
-- **What happens when you slow things down?** Genuine interest can wait. Notice whether a "not yet" is met with patience, or with sulking, guilt or more pressure.
-- **Does the attention respect your boundaries?** Affection that ignores your "no" is about control, not care.
-- **Does it feel like a debt?** If gifts and gestures leave you feeling you owe something, notice that.
-- **Is it consistent?** Watch whether warmth switches off suddenly when you disagree or spend time with others.
-- **What do people who know you think?** Friends can offer an outside view of how fast things are moving.
+- What happens when you slow things down? Genuine interest can wait. Notice whether a "not yet" is met with patience, or with sulking, guilt or more pressure.
+- Does the attention respect your boundaries? Affection that ignores your "no" is about control, not care.
+- Does it feel like a debt? If gifts and gestures leave you feeling you owe something, notice that.
+- Is it consistent? Watch whether warmth switches off suddenly when you disagree or spend time with others.
+- What do people who know you think? Friends can offer an outside view of how fast things are moving.
 
 Put side by side, the differences look like this:
 
@@ -93,9 +93,9 @@ But motives vary, and you do not need to know someone's motive to decide that a 
 
 Researchers and support services do not describe love bombing in quite the same way. The Arkansas study measured it as a behavior in a survey. Services that work with people who have been harmed look at it from the other side. The National Domestic Violence Hotline calls it a form of emotional abuse and a possible warning sign of an unhealthy relationship. The Western Australian Government's Department of Communities describes it as a form of coercive control. Both are guidance from support organizations, not research findings, but they point to the same things worth noticing.
 
-- **Gifts that come with conditions.** The Hotline's example is a gift or favor that is later used against you, such as being reminded of who paid for something when you disagree. A present is one thing. A debt you did not agree to is another.
-- **Guilt over delays.** The Western Australian guidance describes partners who get upset, angry or passive-aggressive when you do not reply right away, so you feel you must always be on call.
-- **Insecurity about your other relationships.** It describes questioning your time apart, or acting moody when you do something without them, as ways of slowly pulling you away from friends and family.
+- Gifts that come with conditions. The Hotline's example is a gift or favor that is later used against you, such as being reminded of who paid for something when you disagree. A present is one thing. A debt you did not agree to is another.
+- Guilt over delays. The Western Australian guidance describes partners who get upset, angry or passive-aggressive when you do not reply right away, so you feel you must always be on call.
+- Insecurity about your other relationships. It describes questioning your time apart, or acting moody when you do something without them, as ways of slowly pulling you away from friends and family.
 
 The Western Australian page also sums up the difference in feel: love should feel secure and steady, while love bombing feels overwhelming and urgent. The Hotline adds that relationships sit on a spectrum from healthy to abusive, so checking in with yourself early is worthwhile.
 

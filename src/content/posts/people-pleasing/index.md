@@ -24,7 +24,7 @@ sources:
 ---
 People-pleasing is a habit of putting other people's wishes ahead of your own needs, usually to be liked, to win approval or to avoid conflict. It can look like kindness from the outside. From the inside, it often feels like anxiety: saying yes when you mean no, apologizing for things that are not your fault, and feeling responsible for everyone's mood.
 
-There is nothing wrong with caring about others. The problem starts when pleasing is no longer a choice but something you feel you *must* do, even at real cost to yourself.
+There is nothing wrong with caring about others. The problem starts when pleasing is no longer a choice but something you feel you must do, even at real cost to yourself.
 
 ## Signs of people-pleasing
 
@@ -74,35 +74,35 @@ Their key distinction is useful for anyone who worries that being caring is the 
 - Communion, a healthy focus on others and relationships, was not linked to psychological distress.
 - Unmitigated communion, caring for others while neglecting yourself, was linked to distress, including symptoms of depression.
 
-In other words, the issue is not kindness. It is kindness that leaves no room for your own needs.
+The issue is kindness that leaves no room for your own needs.
 
 ## The cost of always saying yes
 
 Over time, people-pleasing can lead to:
 
-- **Exhaustion.** Taking on too much at work and at home is a common route to [burnout](post:burnout).
-- **Resentment.** Unspoken needs tend to come out later as frustration.
-- **Weaker relationships.** When people only see your agreeable side, they do not really know you.
-- **Being taken advantage of.** Some people notice who never says no. People-pleasers can be especially vulnerable to manipulative partners, a pattern explored in our guide to [trauma bonding](post:trauma-bonding).
-- **Losing track of yourself.** After years of tuning in to others, it can be hard to know what you think or want.
+- Exhaustion. Taking on too much at work and at home is a common route to [burnout](post:burnout).
+- Resentment. Unspoken needs tend to come out later as frustration.
+- Weaker relationships. When people only see your agreeable side, they do not really know you.
+- Being taken advantage of. Some people notice who never says no. People-pleasers can be especially vulnerable to manipulative partners, a pattern explored in our guide to [trauma bonding](post:trauma-bonding).
+- Losing track of yourself. After years of tuning in to others, it can be hard to know what you think or want.
 
 ## How to stop people-pleasing
 
 Changing a long-standing pattern takes time, and it will probably feel uncomfortable at first. That discomfort is not a sign you are doing something wrong.
 
-**Pause before answering.** "Let me check and get back to you" gives you time to decide what you actually want. Many automatic yeses happen in the first second.
+Pause before answering. "Let me check and get back to you" gives you time to decide what you actually want. Many automatic yeses happen in the first second.
 
-**Start with low-stakes noes.** Turn down a small favor or say which restaurant you prefer. Each time the world does not end, the fear loses some of its grip.
+Start with low-stakes noes. Turn down a small favor or say which restaurant you prefer. Each time the world does not end, the fear loses some of its grip.
 
-**Keep refusals short and kind.** "Thanks for thinking of me, but I can't this time" is enough. You do not owe a long explanation.
+Keep refusals short and kind. "Thanks for thinking of me, but I can't this time" is enough. You do not owe a long explanation.
 
-**Notice your own preferences.** Ask yourself "What would I choose if no one else's reaction mattered?" Even if you don't act on the answer, practicing the question helps.
+Notice your own preferences. Ask yourself "What would I choose if no one else's reaction mattered?" Even if you don't act on the answer, practicing the question helps.
 
-**Separate kindness from compliance.** You can care about someone and still disagree with them. Helgeson and Fritz's work suggests that caring for others is healthy when it includes caring for yourself.
+Separate kindness from compliance. You can care about someone and still disagree with them. Helgeson and Fritz's work suggests that caring for others is healthy when it includes caring for yourself.
 
-**Expect some pushback.** People used to your constant yes may be surprised at first. How they respond to a reasonable boundary tells you a lot about the relationship.
+Expect some pushback. People used to your constant yes may be surprised at first. How they respond to a reasonable boundary tells you a lot about the relationship.
 
-**Get support if it runs deep.** If people-pleasing is tied to fear, past abuse or very low self-worth, a therapist can help you understand where it comes from and practice new ways of relating. If people-pleasing has left you feeling worthless or unable to cope, see our [crisis resources](/disclaimer/#crisis).
+Get support if it runs deep. If people-pleasing is tied to fear, past abuse or very low self-worth, a therapist can help you understand where it comes from and practice new ways of relating. If people-pleasing has left you feeling worthless or unable to cope, see our [crisis resources](/disclaimer/#crisis).
 
 ## A final thought
 

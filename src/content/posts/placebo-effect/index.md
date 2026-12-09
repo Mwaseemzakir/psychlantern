@@ -49,8 +49,8 @@ Harvard Health describes the placebo effect as more than positive thinking. It i
 
 Two ingredients seem especially important:
 
-- **Expectation.** Believing a treatment will help prepares the brain to experience relief.
-- **The ritual of care.** Visiting a clinic, being examined by professionals and following a treatment routine all feed into the response. Harvard Health stresses that this ritual is part of what makes placebos work.
+- Expectation. Believing a treatment will help prepares the brain to experience relief.
+- The ritual of care. Visiting a clinic, being examined by professionals and following a treatment routine all feed into the response. Harvard Health stresses that this ritual is part of what makes placebos work.
 
 ## What placebos can and cannot do
 
@@ -85,8 +85,8 @@ Their conclusion was that there is little evidence placebos generally have power
 
 One of the most surprising findings is that placebos can work even when people know they are taking one. In a 2010 trial led by Ted Kaptchuk at Harvard Medical School, 80 people with irritable bowel syndrome (IBS) were randomly assigned to one of two groups:
 
-- **Open-label placebo:** pills that patients were told plainly were placebos, "like sugar pills", which had shown improvement in IBS symptoms in clinical studies.
-- **No treatment:** with the same quality of interaction with staff.
+- Open-label placebo: pills that patients were told plainly were placebos, "like sugar pills", which had shown improvement in IBS symptoms in clinical studies.
+- No treatment: with the same quality of interaction with staff.
 
 After three weeks, the open-label placebo group reported significantly greater improvement in their symptoms and more adequate relief. The authors called for further research before drawing broad conclusions, but the study challenged the assumption that placebos only work through deception.
 
@@ -98,7 +98,7 @@ That has practical implications. How doctors explain risks and how patients read
 
 ## What this means for you
 
-- **Placebo responses are not "fake".** Feeling better after a treatment that turns out to be a placebo does not mean you imagined your symptoms.
-- **Context matters.** A trusting relationship with a clinician and a clear treatment routine are part of what helps.
-- **Be wary of claims built on placebo.** If a product's only evidence is that people say they feel better, that may be a placebo response plus natural recovery. Our article on [confirmation bias](post:confirmation-bias) explains why personal stories can feel more convincing than they should.
-- **Don't stop proven treatment.** Placebos can ease symptoms, not fix the disease behind them. Talk to a doctor before changing any treatment.
+- Placebo responses are not "fake". Feeling better after a treatment that turns out to be a placebo does not mean you imagined your symptoms.
+- Context matters. A trusting relationship with a clinician and a clear treatment routine are part of what helps.
+- Be wary of claims built on placebo. If a product's only evidence is that people say they feel better, that may be a placebo response plus natural recovery. Our article on [confirmation bias](post:confirmation-bias) explains why personal stories can feel more convincing than they should.
+- Don't stop proven treatment. Placebos can ease symptoms, not fix the disease behind them. Talk to a doctor before changing any treatment.

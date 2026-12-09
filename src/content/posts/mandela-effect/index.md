@@ -55,9 +55,9 @@ In the main study, 100 people were shown 40 well-known icons, each in three vers
 
 Three findings stand out:
 
-- **People were confident.** Bainbridge said participants tended to be very confident in picking the wrong image, and reported being familiar with characters like Pikachu, yet still made the error.
-- **It was not about attention.** A follow-up study tracked how people moved their mouse while looking at the images. People looked at the images the same way whether they chose correctly or not.
-- **People drew the errors too.** When asked to draw the icons from memory, people reproduced the same false details. In one study, half the participants drew Mr. Monopoly with a monocle.
+- People were confident. Bainbridge said participants tended to be very confident in picking the wrong image, and reported being familiar with characters like Pikachu, yet still made the error.
+- It was not about attention. A follow-up study tracked how people moved their mouse while looking at the images. People looked at the images the same way whether they chose correctly or not.
+- People drew the errors too. When asked to draw the icons from memory, people reproduced the same false details. In one study, half the participants drew Mr. Monopoly with a monocle.
 
 In 2024, an independent team at Clearer Thinking repeated the main study with almost four times as many participants. The core result held: the seven icons produced shared false memories again, along with one more (Tom from *Tom and Jerry*).
 
@@ -65,11 +65,11 @@ In 2024, an independent team at Clearer Thinking repeated the main study with al
 
 The researchers did not find a single cause. Different images seem to go wrong for different reasons.
 
-**Copies of the wrong version.** The team searched Google Images for each of the seven icons. Wrong versions were fairly common for some: about a quarter of the C-3PO and Waldo images showed the false detail. So for those icons, people may have seen the error many times.
+Copies of the wrong version. The team searched Google Images for each of the seven icons. Wrong versions were fairly common for some: about a quarter of the C-3PO and Waldo images showed the false detail. So for those icons, people may have seen the error many times.
 
-**Errors no one has seen.** For Mr. Monopoly, Curious George and Fruit of the Loom, the false details almost never appeared in the images they found. People were "remembering" something they had probably never encountered.
+Errors no one has seen. For Mr. Monopoly, Curious George and Fruit of the Loom, the false details almost never appeared in the images they found. People were "remembering" something they had probably never encountered.
 
-**Filling in with what fits.** One explanation is that memory fills gaps with what seems likely. A posh old gentleman in a top hat "should" have a monocle, and monkeys usually have tails. But this cannot explain everything. Bainbridge pointed out that a cornucopia is not a typical part of a fruit picture, yet people still add one to the Fruit of the Loom logo.
+Filling in with what fits. One explanation is that memory fills gaps with what seems likely. A posh old gentleman in a top hat "should" have a monocle, and monkeys usually have tails. But this cannot explain everything. Bainbridge pointed out that a cornucopia is not a typical part of a fruit picture, yet people still add one to the Fruit of the Loom logo.
 
 What the study rules out is the comforting idea that people simply did not look properly. The errors are shared, specific and confident, which is exactly what makes them strange.
 
@@ -87,8 +87,8 @@ This is called the misinformation effect: what you learn after an event can blen
 
 The Mandela effect is a harmless curiosity when the question is a cartoon mascot. The same process matters more in real life:
 
-- **Confidence is not proof.** Feeling sure about a memory does not make it accurate. The people in the study were confident and wrong.
-- **Check what you can.** If a detail matters, such as what was agreed in a meeting or what a document said, look it up rather than relying on recall.
-- **Be generous in disagreements.** When two people remember a conversation differently, both may be honest. Memory errors are normal, not a sign of lying. (Deliberately making someone doubt accurate memories is different; that is [gaslighting](post:what-is-gaslighting).)
+- Confidence is not proof. Feeling sure about a memory does not make it accurate. The people in the study were confident and wrong.
+- Check what you can. If a detail matters, such as what was agreed in a meeting or what a document said, look it up rather than relying on recall.
+- Be generous in disagreements. When two people remember a conversation differently, both may be honest. Memory errors are normal, not a sign of lying. (Deliberately making someone doubt accurate memories is different; that is [gaslighting](post:what-is-gaslighting).)
 
 And if you have ever been sure that the children's books are called "The Berenstein Bears", the cover really does say Berenstain. Your memory is not broken. It is working exactly as human memory does.

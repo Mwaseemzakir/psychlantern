@@ -24,7 +24,7 @@ sources:
   - title: "Masi, Chen, Hawkley and Cacioppo (2011). A Meta-Analysis of Interventions to Reduce Loneliness. Personality and Social Psychology Review, 15(3), 219 to 266."
     url: "https://doi.org/10.1177/1088868310377394"
 ---
-Loneliness is the painful feeling that comes from a gap between the connection you want and the connection you have. The American Psychological Association describes it as discomfort from being, or perceiving yourself to be, alone, and notes that the gap can be in the *number* of relationships or in their *quality*.
+Loneliness is the painful feeling that comes from a gap between the connection you want and the connection you have. The American Psychological Association describes it as discomfort from being, or perceiving yourself to be, alone, and notes that the gap can be in the number of relationships or in their quality.
 
 That second part explains something many people find confusing. You can be lonely with a full calendar, in a busy office, or in a long relationship, because loneliness is about feeling unseen or disconnected, not about how many people are around.
 
@@ -45,9 +45,9 @@ Hawkley and Cacioppo describe loneliness as a kind of alarm signal. Humans are a
 
 The trouble is that the first effect can work against the second. Their review describes loneliness as creating biases in:
 
-- **Attention:** noticing signs of rejection more than signs of welcome.
-- **Confirmation:** reading interactions in ways that confirm the fear of rejection.
-- **Memory:** remembering the negative parts of social encounters more than the positive ones.
+- Attention: noticing signs of rejection more than signs of welcome.
+- Confirmation: reading interactions in ways that confirm the fear of rejection.
+- Memory: remembering the negative parts of social encounters more than the positive ones.
 
 This can become a loop. You feel lonely, so you expect rejection. You hold back or read neutral signals as cold, so connections stay shallow, which keeps you lonely. Recognizing this loop is one of the most useful things you can do, because it means some of what loneliness tells you about other people may not be accurate.
 
@@ -69,17 +69,17 @@ In 2011, Christopher Masi and colleagues analyzed studies of programs designed t
 1. Improving social skills.
 2. Increasing social support.
 3. Creating more opportunities to meet people.
-4. **Changing unhelpful thinking patterns about social situations.**
+4. Changing unhelpful thinking patterns about social situations.
 
 When they looked only at the most rigorous studies, those with randomized comparison groups, the fourth approach worked best. That fits the loneliness loop described above: more opportunities to meet people help less if you go into every interaction expecting rejection.
 
 Here is how to put that into practice:
 
-- **Question the alarm.** When you expect someone to be uninterested, ask what the evidence actually is. Loneliness can make rejection feel more likely than it is.
-- **Notice the good moments.** Because loneliness biases memory toward the negative, it can help to deliberately note interactions that went well, even small ones.
-- **Aim for depth, not just volume.** Because loneliness is about the quality of connection, try sharing something real with someone you already know.
-- **Make small, repeated contact.** Regular, low-pressure contact, such as a weekly call, a class or a volunteer role, gives relationships time to deepen.
-- **Be patient with yourself.** Rebuilding connection takes time, and a few awkward interactions are normal, not proof that something is wrong with you.
+- Question the alarm. When you expect someone to be uninterested, ask what the evidence actually is. Loneliness can make rejection feel more likely than it is.
+- Notice the good moments. Because loneliness biases memory toward the negative, it can help to deliberately note interactions that went well, even small ones.
+- Aim for depth, not just volume. Because loneliness is about the quality of connection, try sharing something real with someone you already know.
+- Make small, repeated contact. Regular, low-pressure contact, such as a weekly call, a class or a volunteer role, gives relationships time to deepen.
+- Be patient with yourself. Rebuilding connection takes time, and a few awkward interactions are normal, not proof that something is wrong with you.
 
 ## When to get support
 

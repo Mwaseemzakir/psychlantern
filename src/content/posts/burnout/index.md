@@ -20,7 +20,7 @@ sources:
   - title: "Maslach and Leiter (2016). Understanding the burnout experience: recent research and its implications for psychiatry. World Psychiatry, 15(2), 103 to 111."
     url: "https://doi.org/10.1002/wps.20311"
 ---
-**Burnout is a state of exhaustion, cynicism and reduced effectiveness caused by long-term work stress that has not been successfully managed.** That is close to how the World Health Organization (WHO) defines it in the International Classification of Diseases, where it is described as an "occupational phenomenon", not a medical condition.
+Burnout is a state of exhaustion, cynicism and reduced effectiveness caused by long-term work stress that has not been successfully managed. That is close to how the World Health Organization (WHO) defines it in the International Classification of Diseases, where it is described as an "occupational phenomenon", not a medical condition.
 
 Burnout is often used loosely to mean "very tired". The research definition is more specific, and that specificity is useful: it points to what is actually causing the problem, and to what tends to help.
 
@@ -46,12 +46,12 @@ This also explains why burnout is not the same as stress. Stress is a response t
 
 A common assumption is that burnout comes from working too hard. Workload matters, but Maslach and Leiter's research points to a wider set of causes. Their model identifies six areas of work where a mismatch between a person and their job can lead to burnout:
 
-1. **Workload:** too much work, for too long, with too little recovery.
-2. **Control:** little say over how you do your work.
-3. **Reward:** too little recognition or reward for the work you do.
-4. **Community:** poor relationships, conflict or lack of support at work.
-5. **Fairness:** feeling that decisions are unfair or that you are treated unequally.
-6. **Values:** a conflict between what you believe in and what the job asks you to do.
+1. Workload: too much work, for too long, with too little recovery.
+2. Control: little say over how you do your work.
+3. Reward: too little recognition or reward for the work you do.
+4. Community: poor relationships, conflict or lack of support at work.
+5. Fairness: feeling that decisions are unfair or that you are treated unequally.
+6. Values: a conflict between what you believe in and what the job asks you to do.
 
 On values, they note that when your values clash with your organization's, you end up trading off the work you want to do against the work you have to do, which can lead to greater burnout.
 
@@ -71,11 +71,11 @@ With that in mind, it helps to think on two levels.
 
 ### Things you can do
 
-- **Protect recovery.** Maslach and Leiter point to better sleep, exercise and nutrition alongside reducing workload demands, as directly relevant to exhaustion.
-- **Look at your workload honestly.** Review it regularly and flag when it is no longer sustainable, before it becomes a crisis.
-- **Identify your mismatch.** Go through the six areas above. Is the main problem workload, or is it lack of control, unfairness or a clash of values? The answer points to different solutions.
-- **Reconnect with people.** Supportive relationships at work and outside it matter for the "community" area.
-- **Watch for perfectionism.** If you cannot do anything less than perfectly, a heavy workload becomes much harder to manage.
+- Protect recovery. Maslach and Leiter point to better sleep, exercise and nutrition alongside reducing workload demands, as directly relevant to exhaustion.
+- Look at your workload honestly. Review it regularly and flag when it is no longer sustainable, before it becomes a crisis.
+- Identify your mismatch. Go through the six areas above. Is the main problem workload, or is it lack of control, unfairness or a clash of values? The answer points to different solutions.
+- Reconnect with people. Supportive relationships at work and outside it matter for the "community" area.
+- Watch for perfectionism. If you cannot do anything less than perfectly, a heavy workload becomes much harder to manage.
 
 ### Things that need to change at work
 

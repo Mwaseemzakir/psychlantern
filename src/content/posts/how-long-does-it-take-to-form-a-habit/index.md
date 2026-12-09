@@ -39,11 +39,11 @@ In a study published in 2009 (in print in 2010), Phillippa Lally and colleagues 
 
 The main findings:
 
-- **Automaticity grew along a curve, not in a straight line.** Early repetitions made the biggest difference. Later ones added less and less until the behavior reached a plateau.
-- **The plateau came at around 66 days on average.** That is the figure that spread around the internet.
-- **The range was enormous.** The time it took people to reach 95% of their personal plateau ran from 18 days to 254 days.
-- **Simple actions became automatic faster.** Drinking water reached its peak sooner than doing 50 sit-ups.
-- **Missing a day did not ruin it.** Skipping one opportunity did not materially affect the process.
+- Automaticity grew along a curve, not in a straight line. Early repetitions made the biggest difference. Later ones added less and less until the behavior reached a plateau.
+- The plateau came at around 66 days on average. That is the figure that spread around the internet.
+- The range was enormous. The time it took people to reach 95% of their personal plateau ran from 18 days to 254 days.
+- Simple actions became automatic faster. Drinking water reached its peak sooner than doing 50 sit-ups.
+- Missing a day did not ruin it. Skipping one opportunity did not materially affect the process.
 
 Two details matter when you read this research. First, "formed" here means the behavior had stopped becoming more automatic, not that it had become effortless or permanent. Second, the study was small: 82 of the 96 people gave enough data to analyze, and the curve fitted well for only 39 of them.
 
@@ -65,11 +65,11 @@ The authors are clear about the limits: only a small number of studies measured 
 
 The same review looked at what was linked to stronger habits. Several factors stood out:
 
-- **How often you do it.** More frequent repetition built habits more strongly.
-- **Time of day.** Habits practiced in the morning tended to be stronger than the same habits practiced later.
-- **Whether you chose it.** Habits people picked for themselves were generally stronger than ones assigned to them.
-- **How you feel about it.** Enjoying the behavior was linked to stronger habits.
-- **Planning and preparation.** Setting up the conditions for the behavior helped.
+- How often you do it. More frequent repetition built habits more strongly.
+- Time of day. Habits practiced in the morning tended to be stronger than the same habits practiced later.
+- Whether you chose it. Habits people picked for themselves were generally stronger than ones assigned to them.
+- How you feel about it. Enjoying the behavior was linked to stronger habits.
+- Planning and preparation. Setting up the conditions for the behavior helped.
 
 These fit the basic science of habits. A habit is an action that is triggered automatically by a cue in your surroundings, because you have repeated that action in that situation many times. A 2016 review in the *Annual Review of Psychology* describes habits as forming when people repeat the same response in the same context while pursuing a goal. Over time the context alone starts the behavior, and you no longer need to decide.
 
@@ -79,13 +79,13 @@ That is why repeating something in a consistent situation matters more than coun
 
 Researchers who study habit formation suggest a few practical steps. None of them are tricks; they all help the cue and the action become linked.
 
-1. **Choose the behavior yourself.** Self-chosen habits did better in the research.
-2. **Start smaller than you think you need to.** A simple action becomes automatic sooner. You can build on it once it sticks.
-3. **Attach it to something you already do every day.** Gardner, Lally and Wardle suggest using a cue inside an existing routine, such as "when I go on my lunch break". Pick a time and place you meet every day.
-4. **Make an if-then plan.** Write it as "If [situation], then I will [action]". A 2006 meta-analysis of 94 tests found that this kind of plan, called an implementation intention, had a medium-to-large effect on reaching goals.
-5. **Do it in the same context each time.** The cue only becomes a trigger if it is reliably paired with the action.
-6. **Don't panic about a missed day.** One miss did not undo the process in Lally's study. Just do it at the next cue.
-7. **Plan for about ten weeks, not three.** Gardner and colleagues suggest expecting habit formation from daily repetition to take around ten weeks. Knowing that it should get easier gradually can stop you quitting at week three.
+1. Choose the behavior yourself. Self-chosen habits did better in the research.
+2. Start smaller than you think you need to. A simple action becomes automatic sooner. You can build on it once it sticks.
+3. Attach it to something you already do every day. Gardner, Lally and Wardle suggest using a cue inside an existing routine, such as "when I go on my lunch break". Pick a time and place you meet every day.
+4. Make an if-then plan. Write it as "If [situation], then I will [action]". A 2006 meta-analysis of 94 tests found that this kind of plan, called an implementation intention, had a medium-to-large effect on reaching goals.
+5. Do it in the same context each time. The cue only becomes a trigger if it is reliably paired with the action.
+6. Don't panic about a missed day. One miss did not undo the process in Lally's study. Just do it at the next cue.
+7. Plan for about ten weeks, not three. Gardner and colleagues suggest expecting habit formation from daily repetition to take around ten weeks. Knowing that it should get easier gradually can stop you quitting at week three.
 
 ## A more realistic way to think about it
 

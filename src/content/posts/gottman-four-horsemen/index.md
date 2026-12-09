@@ -31,7 +31,7 @@ sources:
 ---
 The "four horsemen" are four ways of arguing that the psychologist John Gottman identified as warning signs for a relationship: criticism, contempt, defensiveness and stonewalling. The name borrows from the Four Horsemen of the Apocalypse.
 
-The good news from the same work is that each one has a practical antidote. And one of the most reassuring findings is that conflict itself is not the problem. *How* couples fight matters far more than *whether* they fight.
+The same work found that each one has a practical antidote, and that conflict itself is not the problem. How couples fight matters far more than whether they fight.
 
 ## The four horsemen and their antidotes
 
@@ -68,7 +68,7 @@ Stonewalling happens when someone stops engaging: no eye contact, no response, t
 
 The antidote has two steps:
 
-1. **Take a break, using a signal you have agreed in advance.** The Institute recommends the break last at least 20 minutes, which is how long it says the body needs to calm down.
+1. Take a break, using a signal you have agreed in advance. The Institute recommends the break last at least 20 minutes, which is how long it says the body needs to calm down.
 2. Do something genuinely soothing during the break, such as reading, music or exercise, rather than rehearsing the argument in your head. Then come back to the conversation.
 
 ## What the research actually found
@@ -77,7 +77,7 @@ Gottman's reputation rests on decades of studies in which couples were recorded 
 
 ### Conflict style matters more than conflict
 
-In a 1993 study, Gottman followed 73 couples over four years and grouped them by how they handled conflict. He found three kinds of stable couples, which he called validators, volatiles and avoiders. They differed in how they solved problems, how they expressed emotion and how they tried to persuade each other, but all three were stable. The couples who were more likely to consider divorce, or to divorce, were the hostile and hostile-detached groups. The lesson is that there is more than one healthy way to disagree. Loud couples and quiet couples can both do well. Hostility is the problem.
+In a 1993 study, Gottman followed 73 couples over four years and grouped them by how they handled conflict. He found three kinds of stable couples, which he called validators, volatiles and avoiders. They differed in how they solved problems, how they expressed emotion and how they tried to persuade each other, but all three were stable. The couples who were more likely to consider divorce, or to divorce, were the hostile and hostile-detached groups. There is more than one healthy way to disagree. Loud couples and quiet couples can both do well. Hostility is the problem.
 
 ### Negativity and the absence of positivity
 
@@ -94,13 +94,13 @@ That 2000 study reported a model that predicted divorce with 93% accuracy. The f
 
 Other researchers have urged caution. In 2001, Richard Heyman and Amy Smith Slep pointed out that divorce-prediction models like these were built and tested on the same couples. When they re-ran this kind of analysis on new data, which is called cross-validation, accuracy dropped sharply. They concluded that results without cross-validation should be interpreted with extreme caution.
 
-So the fair summary is: the four horsemen are well-observed warning signs, worth taking seriously. They are not a test that can tell any particular couple their future.
+The four horsemen are well-observed warning signs worth taking seriously, but they cannot tell any particular couple their future.
 
 ## Putting it into practice
 
-- **Notice your own horseman first.** Do you tend to criticize, get defensive or shut down? Spotting your own pattern is more useful than spotting your partner's.
+- Notice your own horseman first. Do you tend to criticize, get defensive or shut down? Spotting your own pattern is more useful than spotting your partner's.
 - Agree on a break signal while you are calm, not in the middle of a fight.
 - Turn "you always" into "I feel... I need..."
-- **Invest in the ordinary days.** Appreciation, affection and interest in each other's day are part of conflict resolution too.
+- Invest in the ordinary days. Appreciation, affection and interest in each other's day are part of conflict resolution too.
 
 Your attachment style can shape which horseman you reach for under stress. Our guide to [attachment styles](post:attachment-styles) explains how. If conflict in your relationship involves fear, threats or control, that is not a communication problem: see our [crisis resources](/disclaimer/#crisis).

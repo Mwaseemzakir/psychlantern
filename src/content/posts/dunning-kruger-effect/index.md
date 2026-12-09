@@ -38,8 +38,8 @@ Kruger and Dunning called this a "dual burden". People with low skill in an area
 
 Two parts of the study get less attention:
 
-- **Top performers underestimated themselves.** People in the top quarter tended to think they ranked lower than they really did.
-- **It was about specific skills.** The tests measured grammar, logic and judging humor. The study did not measure general intelligence, and it did not claim that some people are overconfident about everything.
+- Top performers underestimated themselves. People in the top quarter tended to think they ranked lower than they really did.
+- It was about specific skills. The tests measured grammar, logic and judging humor. The study did not measure general intelligence, and it did not claim that some people are overconfident about everything.
 
 ## The graph you have probably seen is not from the study
 
@@ -57,8 +57,8 @@ This is where it gets interesting. Since the early 2000s, some researchers have 
 
 The argument rests on two ordinary features of data:
 
-- **Most people rate themselves as above average.** This "better-than-average" tendency applies across skill levels.
-- **Regression to the mean.** Any test score contains some luck. If you sort people by one noisy score and compare it with another measure, the people at the bottom will tend to look as if they overestimated, and the people at the top will tend to look as if they underestimated, even if nobody has any special blind spot.
+- Most people rate themselves as above average. This "better-than-average" tendency applies across skill levels.
+- Regression to the mean. Any test score contains some luck. If you sort people by one noisy score and compare it with another measure, the people at the bottom will tend to look as if they overestimated, and the people at the top will tend to look as if they underestimated, even if nobody has any special blind spot.
 
 To see how this works, imagine everyone simply guessed they were around the 60th percentile, regardless of skill. Plot those guesses against real scores split into quarters, and the bottom group would appear to overestimate wildly while the top group would appear modest. That looks a lot like the famous result.
 
@@ -93,9 +93,9 @@ The Dunning-Kruger effect is often used as an insult, a way of calling someone e
 
 If you want to judge your own skills more accurately:
 
-- **Get outside feedback and keep learning.** In the original study, improving people's skill is what helped them see their limits. Ask for specific feedback from people who know the area.
-- **Make predictions, then check them.** Before a test, review or project result, write down how you expect to do. Comparing guesses with outcomes over time shows whether you tend to overestimate or underestimate.
-- **Be most careful in new areas.** You are least able to spot your own mistakes in something you have just started.
-- **Remember that confidence is not evidence.** Feeling sure you got something right is not the same as having checked.
+- Get outside feedback and keep learning. In the original study, improving people's skill is what helped them see their limits. Ask for specific feedback from people who know the area.
+- Make predictions, then check them. Before a test, review or project result, write down how you expect to do. Comparing guesses with outcomes over time shows whether you tend to overestimate or underestimate.
+- Be most careful in new areas. You are least able to spot your own mistakes in something you have just started.
+- Remember that confidence is not evidence. Feeling sure you got something right is not the same as having checked.
 
 Self-assessment errors also matter for personality tests, which mostly rely on how people describe themselves. Our guide to [the Big Five personality traits](post:big-five-personality-traits) explains how good tests deal with that.

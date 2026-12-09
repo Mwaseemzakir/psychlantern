@@ -30,7 +30,7 @@ sources:
 ---
 Your attachment style is the way you tend to relate to people in close relationships: how comfortable you are depending on others, how much you worry about being rejected, and how you react when someone you love pulls away. The American Psychological Association describes it as heavily influenced by self-worth and trust in others, and says adult attachment is usually described with four styles:
 
-- **Secure:** comfortable with closeness and with independence.
+- Secure: comfortable with closeness and with independence.
 - Anxious (also called preoccupied): craves closeness and worries about being abandoned.
 - Avoidant (also called dismissive): values independence and feels uneasy when others get too close.
 - Fearful (sometimes called fearful-avoidant): wants closeness but is afraid of being hurt by it.
@@ -61,8 +61,8 @@ So most people are secure. Insecure styles are common, but they are not the norm
 
 Quizzes usually give you one label. Researchers increasingly do something different. Widely used questionnaires such as the Experiences in Close Relationships scales measure attachment on two dimensions:
 
-- **Attachment anxiety:** how much you worry about rejection and whether your partner really cares.
-- **Attachment avoidance:** how uncomfortable you are with closeness and depending on others.
+- Attachment anxiety: how much you worry about rejection and whether your partner really cares.
+- Attachment avoidance: how uncomfortable you are with closeness and depending on others.
 
 The four styles are really corners of this two-way map. Low anxiety and low avoidance is secure. High anxiety and low avoidance is anxious. Low anxiety and high avoidance is avoidant. High on both is fearful.
 
@@ -70,7 +70,7 @@ This matters because most people are not at a corner. Two people both labeled "a
 
 ## What shapes your attachment style?
 
-Attachment theory holds that early relationships with caregivers shape a person's expectations of others, sometimes called "inner working models". Hazan and Shaver described adult attachment style as determined *in part* by childhood relationships with parents.
+Attachment theory holds that early relationships with caregivers shape a person's expectations of others, sometimes called "inner working models". Hazan and Shaver described adult attachment style as determined in part by childhood relationships with parents.
 
 The national survey found that difficult childhood experiences of an interpersonal kind were strongly related to insecure attachment in adulthood. But childhood is not the whole story. Adult attachment was also linked to income, age and other parts of people's lives.
 
@@ -82,9 +82,9 @@ In everyday terms, a style is a tendency shaped by experience, not a fixed trait
 
 ## Using attachment styles well
 
-- **Treat it as a lens, not a verdict.** A label can help you notice a pattern, such as panicking when a partner is slow to reply. It cannot predict what you will do.
-- **Look at both people.** Styles interact. If one partner seeks closeness when stressed and the other seeks space, each can read the other's reaction as rejection. Naming the pattern is often easier than blaming the person.
-- **Notice how you fight, not just how you love.** Patterns of conflict often show attachment worries most clearly. Our guide to [the four horsemen of relationship conflict](post:gottman-four-horsemen) covers what research says about arguments that go wrong.
-- **Be wary of using it to diagnose a partner.** "They're avoidant" can end a conversation that should continue.
+- Treat it as a lens, not a verdict. A label can help you notice a pattern, such as panicking when a partner is slow to reply. It cannot predict what you will do.
+- Look at both people. Styles interact. If one partner seeks closeness when stressed and the other seeks space, each can read the other's reaction as rejection. Naming the pattern is often easier than blaming the person.
+- Notice how you fight, not just how you love. Patterns of conflict often show attachment worries most clearly. Our guide to [the four horsemen of relationship conflict](post:gottman-four-horsemen) covers what research says about arguments that go wrong.
+- Be wary of using it to diagnose a partner. "They're avoidant" can end a conversation that should continue.
 
 If old relationship patterns are causing you real distress, a therapist who works with couples or with attachment can help. See our [crisis resources](/disclaimer/#crisis) if you need support right away.

@@ -4,6 +4,9 @@ description: "In Milgram's obedience study, most people gave what they believed 
 category: brain-and-behavior
 tags: ["social psychology", "famous experiments", "obedience"]
 pubDate: 2026-12-22
+glossary:
+  - term: "Milgram experiment"
+    definition: "A series of studies by Stanley Milgram, beginning in the early 1960s, that tested how far people would obey an authority figure who told them to give someone electric shocks. No one was actually shocked."
 faq:
   - question: "What did the Milgram experiment show?"
     answer: "That many ordinary people will follow an authority's instructions to harm someone. In Milgram's 1963 study, 26 of 40 men continued to the highest shock level on the machine, even though the shocks were labeled as dangerous."

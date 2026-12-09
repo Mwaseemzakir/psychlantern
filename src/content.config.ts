@@ -25,6 +25,19 @@ const posts = defineCollection({
         featured: z.boolean().default(false),
         faq: z.array(z.object({ question: z.string(), answer: z.string() })).optional(),
         sources: z.array(z.object({ title: z.string(), url: z.url() })).optional(),
+        // Terms this post defines, listed on /glossary/ with a link back to the post. Required so
+        // every new post makes a choice: give at least the main term, or write `glossary: []` for a
+        // post that defines none (for example a "how to" or a question like "does money buy happiness").
+        glossary: z.array(
+          z.object({
+            term: z.string().min(2).max(60),
+            // One or two plain sentences that agree with the post and its sources.
+            definition: z.string().min(40).max(320),
+            // Heading id inside this post that explains the term, when it is not the post's main
+            // subject. The glossary page fails the build if the post has no such heading.
+            section: z.string().regex(/^[a-z0-9-]+$/).optional(),
+          }),
+        ),
       })
       .refine((post) => !post.heroImage || post.heroAlt, {
         message: 'heroAlt is required when heroImage is set',

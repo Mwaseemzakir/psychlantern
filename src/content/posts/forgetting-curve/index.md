@@ -4,6 +4,12 @@ description: "Ebbinghaus showed that we forget fastest right after learning. Wha
 category: brain-and-behavior
 tags: ["memory", "learning"]
 pubDate: 2026-11-26
+glossary:
+  - term: "Forgetting curve"
+    definition: "The pattern, first measured by Hermann Ebbinghaus in the 1880s, in which memory of something new fades quickly at first and then more slowly."
+  - term: "Spaced practice"
+    definition: "Spreading study across several sessions with gaps between them instead of cramming. Research finds the best gap gets longer the longer you need to remember."
+    section: "1-spaced-practice"
 faq:
   - question: "How fast do we forget what we learn?"
     answer: "Fastest right after learning, then more slowly. Exact percentages depend heavily on what you learned and how, so be wary of precise figures. Ebbinghaus measured memory for meaningless syllables, which are much easier to forget than meaningful material."

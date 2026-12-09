@@ -1,0 +1,114 @@
+---
+// A to Z list of the terms the articles define, built from each post's `glossary` front matter.
+// Every entry links to the post (or to the section of it) that explains the term, so a new post
+// appears here as soon as it goes live. Drafts and scheduled posts follow getPosts(): shown in
+// `npm run dev`, left out of builds until their date.
+import { getCollection, render } from 'astro:content';
+import { SITE } from '../config';
+import PageLayout from '../layouts/PageLayout.astro';
+import { absoluteUrl, url } from '../lib/url';
+import { getPosts, isScheduled, postUrl, slugify } from '../lib/posts';
+
+const title = 'Psychology Glossary';
+const description = `Plain-language definitions of common psychology terms, from attachment styles to the sunk cost fallacy, each linked to a full ${SITE.name} article.`;
+
+// Checks run on every post, drafts and scheduled ones included, so a broken section id or a
+// duplicate term fails the build when the post is added, not on the day it goes live.
+const seen = new Map<string, string>();
+for (const post of await getCollection('posts')) {
+  const { headings } = post.data.glossary.some((g) => g.section) ? await render(post) : { headings: [] };
+  for (const { term, section } of post.data.glossary) {
+    if (section && !headings.some((h) => h.slug === section)) {
+      throw new Error(
+        `Glossary term "${term}" in ${post.id}: the post has no heading with id "${section}". ` +
+          `Heading ids: ${headings.map((h) => h.slug).join(', ')}`,
+      );
+    }
+    const other = seen.get(slugify(term));
+    if (other) throw new Error(`Glossary term "${term}" is defined twice: in ${other} and in ${post.id}.`);
+    seen.set(slugify(term), post.id);
+  }
+}
+
+const entries: { term: string; id: string; definition: string; href: string; pending: boolean }[] = [];
+for (const post of await getPosts()) {
+  for (const { term, definition, section } of post.data.glossary) {
+    entries.push({
+      id: slugify(term),
+      term,
+      definition,
+      href: postUrl(post) + (section ? `#${section}` : ''),
+      pending: post.data.draft || isScheduled(post.data),
+    });
+  }
+}
+
+entries.sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
+
+const letterOf = (term: string) => (/^[a-z]/i.test(term) ? term[0].toUpperCase() : '#');
+const groups: { letter: string; entries: typeof entries }[] = [];
+for (const entry of entries) {
+  const letter = letterOf(entry.term);
+  if (groups.at(-1)?.letter !== letter) groups.push({ letter, entries: [] });
+  groups.at(-1)!.entries.push(entry);
+}
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'DefinedTermSet',
+    name: `${SITE.name} ${title}`,
+    description,
+    url: absoluteUrl('/glossary/'),
+    inLanguage: SITE.lang,
+    hasDefinedTerm: entries.map((e) => ({
+      '@type': 'DefinedTerm',
+      name: e.term,
+      description: e.definition,
+      url: absoluteUrl(`/glossary/#${e.id}`),
+      subjectOf: new URL(e.href, SITE.url).href,
+    })),
+  },
+];
+---
+
+{/* No ads: the page is mostly a dense list of links, where an ad could be mistaken for one. */}
+<PageLayout title={title} description={description} ads={false} jsonLd={jsonLd}>
+  <p>
+    Short, plain-language definitions of {entries.length} psychology terms. Each one links to an article that explains the
+    idea in depth, with the research behind it and the sources listed at the end. These definitions are for general
+    education, not diagnosis: see our <a href={url('/disclaimer/')}>Disclaimer</a>.
+  </p>
+
+  <nav aria-label="Glossary letters" class="not-prose mt-6 flex flex-wrap gap-1.5">
+    {
+      groups.map((g) => (
+        <a
+          href={`#letter-${g.letter === '#' ? 'other' : g.letter.toLowerCase()}`}
+          class="flex h-9 min-w-9 items-center justify-center rounded-md border border-border bg-surface px-2 text-sm font-semibold text-fg no-underline hover:border-accent"
+        >
+          {g.letter}
+        </a>
+      ))
+    }
+  </nav>
+
+  {
+    groups.map((g) => (
+      <section aria-labelledby={`letter-${g.letter === '#' ? 'other' : g.letter.toLowerCase()}`}>
+        <h2 id={`letter-${g.letter === '#' ? 'other' : g.letter.toLowerCase()}`}>{g.letter}</h2>
+        <dl>
+          {g.entries.map((e) => (
+            <>
+              <dt id={e.id} class="mt-5 font-semibold">
+                <a href={e.href}>{e.term}</a>
+                {e.pending && <span class="ml-2 text-xs font-semibold text-muted">(not live yet)</span>}
+              </dt>
+              <dd class="mt-1 ml-0">{e.definition}</dd>
+            </>
+          ))}
+        </dl>
+      </section>
+    ))
+  }
+</PageLayout>

@@ -4,6 +4,9 @@ description: "Are some people left-brained and logical, others right-brained and
 category: brain-and-behavior
 tags: ["brain myths", "personality traits", "learning"]
 pubDate: 2026-12-28
+glossary:
+  - term: "Left-brained vs right-brained"
+    definition: "The popular idea that people are either logical (left-brained) or creative (right-brained). The brain's halves do specialize in some tasks, but brain imaging finds no sign that people rely more on one whole half."
 faq:
   - question: "Is the left brain right brain theory true?"
     answer: "Partly. The two hemispheres do specialize in some functions, such as language on the left for most people. But the idea that individuals are left-brained or right-brained, and that this shapes their personality, is not supported by brain imaging research."

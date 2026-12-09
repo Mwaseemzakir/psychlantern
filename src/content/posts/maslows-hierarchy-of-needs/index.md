@@ -4,6 +4,11 @@ description: "The five levels of Maslow's hierarchy of needs, explained. Plus wh
 category: work-and-money
 tags: ["motivation", "well-being"]
 pubDate: 2026-11-17
+glossary:
+  - term: "Maslow's hierarchy of needs"
+    definition: "Abraham Maslow's 1943 theory of motivation: people have five kinds of basic needs, in rough order of priority: physiological, safety, love and belonging, esteem, and self-actualization."
+  - term: "Self-actualization"
+    definition: "Becoming the person you are capable of being. It is the highest of the five needs in Maslow's hierarchy."
 faq:
   - question: "What are the 5 levels of Maslow's hierarchy of needs?"
     answer: "Physiological needs, safety needs, love and belonging, esteem, and self-actualization. Maslow described these in his 1943 paper 'A Theory of Human Motivation'."

@@ -4,6 +4,9 @@ description: "About a third of people score high on sensory processing sensitivi
 category: personality
 tags: ["personality traits", "sensitivity"]
 pubDate: 2026-10-29
+glossary:
+  - term: "Highly sensitive person (HSP)"
+    definition: "Someone high in sensory processing sensitivity: a trait of being more strongly affected than other people by surroundings and experiences, both bad and good. Elaine and Arthur Aron introduced the term in 1997."
 faq:
   - question: "Is being a highly sensitive person a disorder?"
     answer: "No. Sensory processing sensitivity is a personality trait, not a diagnosis. Researchers describe it as common and heritable, with both risks and benefits depending on a person's environment."

@@ -4,6 +4,9 @@ description: "The marshmallow test tied a child's ability to wait to later succe
 category: habits
 tags: ["self-control", "famous experiments", "motivation"]
 pubDate: 2026-12-15
+glossary:
+  - term: "Marshmallow test"
+    definition: "A study method in which a preschool child is offered one treat now, or two if they can wait alone for a while. Later research found its link to later success is weaker than first reported."
 faq:
   - question: "What is the marshmallow test?"
     answer: "A study method in which a young child is offered a small treat now, or a bigger treat if they can wait alone for a while without eating the first one. Researchers measure how long the child waits."

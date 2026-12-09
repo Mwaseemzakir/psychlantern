@@ -5,6 +5,13 @@ category: emotions
 tags: ["stress", "anxiety", "emotions"]
 pubDate: 2026-09-21
 featured: true
+glossary:
+  - term: "Stress"
+    definition: "The body's response to an outside pressure you can usually point to, such as a deadline or an illness. It tends to ease once the situation is over."
+    section: "what-stress-is"
+  - term: "Anxiety"
+    definition: "Persistent worry that keeps going even when there is no current threat. Feeling anxious from time to time is normal and is not a disorder on its own."
+    section: "what-anxiety-is"
 sources:
   - title: "National Institute of Mental Health. I'm So Stressed Out! Fact Sheet. NIH Publication No. 20-MH-8125."
     url: "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet"

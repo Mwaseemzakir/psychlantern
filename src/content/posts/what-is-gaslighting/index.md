@@ -5,6 +5,9 @@ category: relationships
 tags: ["manipulation", "emotional abuse"]
 pubDate: 2026-09-15
 featured: true
+glossary:
+  - term: "Gaslighting"
+    definition: "A form of manipulation that makes a person doubt their own memory, perceptions or understanding of events. It is an everyday term, not a clinical diagnosis."
 faq:
   - question: "Can someone gaslight you without knowing it?"
     answer: "People can manipulate others without realizing it, and anyone can do it occasionally. Gaslighting in the full sense is different: it is a repeated pattern aimed at controlling another person. A one-off denial or a difference in memory is not gaslighting."

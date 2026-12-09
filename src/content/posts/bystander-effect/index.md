@@ -4,6 +4,9 @@ description: "The bystander effect says people help less when others are around.
 category: brain-and-behavior
 tags: ["social psychology", "helping"]
 pubDate: 2026-10-17
+glossary:
+  - term: "Bystander effect"
+    definition: "The finding that people are less likely to help someone in an emergency when other people are present, partly because responsibility feels spread across everyone there."
 faq:
   - question: "Is the bystander effect real?"
     answer: "Yes, in the sense that each individual is less likely to step in when other people are present. A meta-analysis of over 100 effect sizes confirms this. But studies of real incidents caught on camera show that in most public conflicts, at least one bystander does help."

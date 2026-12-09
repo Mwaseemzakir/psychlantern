@@ -5,6 +5,9 @@ category: work-and-money
 tags: ["imposter syndrome", "self-awareness", "work"]
 pubDate: 2026-10-04
 featured: true
+glossary:
+  - term: "Imposter syndrome"
+    definition: "The persistent belief that you are not as capable as others think and will eventually be found out as a fraud, despite real evidence of your success."
 faq:
   - question: "Is imposter syndrome a mental illness?"
     answer: "It is not treated as a disorder. The American Psychological Association describes it as a phenomenon, an experience many people have. It is often linked with anxiety and depression, though, so if it comes with those, talking to a professional is a good idea."

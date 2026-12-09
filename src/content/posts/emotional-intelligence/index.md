@@ -4,6 +4,9 @@ description: "Emotional intelligence is the ability to understand and manage emo
 category: emotions
 tags: ["emotional intelligence", "emotions", "self-awareness"]
 pubDate: 2026-11-08
+glossary:
+  - term: "Emotional intelligence (EQ)"
+    definition: "The ability to recognize, understand and manage emotions, both your own and other people's, and to use that understanding to think and act well."
 faq:
   - question: "Is emotional intelligence more important than IQ?"
     answer: "That is a popular claim, but the research is more modest. Emotional intelligence is linked to some social and work outcomes, but a large meta-analysis found its link to job performance is inconsistent and depends on the type of job. It is better seen as one useful set of skills, not a replacement for other abilities."

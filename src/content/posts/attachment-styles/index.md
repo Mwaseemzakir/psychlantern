@@ -4,6 +4,9 @@ description: "Secure, anxious, avoidant and fearful: what each attachment style 
 category: relationships
 tags: ["attachment", "relationships"]
 pubDate: 2026-08-21
+glossary:
+  - term: "Attachment style"
+    definition: "The way you tend to relate to people in close relationships: how comfortable you are depending on others, how much you worry about rejection, and how you react when someone you love pulls away."
 faq:
   - question: "What is the most common attachment style?"
     answer: "Secure. In a nationally representative US survey, 59% of adults described themselves as secure, 25% as avoidant and 11% as anxious."

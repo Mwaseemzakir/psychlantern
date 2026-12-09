@@ -30,6 +30,13 @@ Node 24 is used (see `.nvmrc`).
    heroAlt: "Describe what the image shows"
    draft: true                              # set to false to publish
    featured: false                          # true puts it in the home page Featured row
+   glossary:                                # required: terms this post defines, listed on /glossary/
+     - term: "Procrastination"
+       definition: "One or two plain sentences that agree with the article."
+     - term: "A related term"               # a term explained in one section of the post
+       definition: "One or two plain sentences."
+       section: "the-section-heading-id"    # heading id in this post, e.g. from ## The section heading
+                                            # write `glossary: []` if the post defines no term
    faq:                                     # optional
      - question: "A question readers really ask?"
        answer: "A short, direct answer."
@@ -51,6 +58,8 @@ The build checks the front matter. A title that is too long, a description outsi
 **Linking to another post:** write `[link text](post:folder-name)`. The build turns it into the full URL, and fails if the post does not exist, or if it links to a draft or to a post scheduled after its own date. Anchors work too: `post:folder-name#section-id`.
 
 **Ads:** never paste ad code into a post. In-article ads are inserted automatically (after the 2nd paragraph, and before the section heading nearest the middle of longer posts).
+
+**Glossary:** `/glossary/` lists every term from the posts' `glossary` front matter, A to Z, each linking to its post (or to `section` in it). A post's terms appear when the post goes live. The build fails if a `section` is not a heading in the post, or if two posts define the same term. Keep definitions to what the article and its sources say.
 
 **Table of contents:** added automatically to posts over 1,200 words.
 

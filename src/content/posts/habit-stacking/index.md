@@ -4,6 +4,12 @@ description: "Habit stacking links a new habit to something you already do every
 category: habits
 tags: ["habits", "behavior change", "productivity"]
 pubDate: 2026-12-23
+glossary:
+  - term: "Habit stacking"
+    definition: "Building a new habit by attaching it to something you already do every day, so the existing routine becomes the reminder for the new behavior."
+  - term: "Implementation intention"
+    definition: "A plan that sets out when and where you will act, in if-then form: \"If it is 7 a.m. on a weekday, then I will go for a walk.\" Psychologist Peter Gollwitzer studied it extensively."
+    section: "implementation-intentions"
 faq:
   - question: "What is the habit stacking formula?"
     answer: "As James Clear puts it: After (or before) [current habit], I will [new habit]. For example: After I pour my morning coffee, I will meditate for one minute."

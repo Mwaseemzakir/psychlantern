@@ -4,6 +4,9 @@ description: "People with low skill tend to overrate themselves. What the 1999 D
 category: brain-and-behavior
 tags: ["cognitive biases", "self-awareness"]
 pubDate: 2026-11-12
+glossary:
+  - term: "Dunning-Kruger effect"
+    definition: "The finding that people who are least skilled at something tend to overestimate how good they are at it. Psychologists still debate how much of it is real psychology and how much is a statistical quirk."
 faq:
   - question: "Does the Dunning-Kruger effect mean stupid people think they are smart?"
     answer: "No. It is about skill in a specific area, not general intelligence, and it applies to everyone in the areas where they lack skill. David Dunning has summed it up as being about us, not them."

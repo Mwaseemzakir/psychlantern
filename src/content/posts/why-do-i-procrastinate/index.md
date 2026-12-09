@@ -4,6 +4,9 @@ description: "Procrastination is less about laziness or poor time management tha
 category: work-and-money
 tags: ["motivation", "productivity", "emotions"]
 pubDate: 2026-08-16
+glossary:
+  - term: "Procrastination"
+    definition: "Putting off a task even though delay will make things harder later. Research describes it as a way of managing emotions: you delay to escape the bad feelings the task brings up."
 faq:
   - question: "Is procrastination the same as laziness?"
     answer: "Not in the way people usually mean. Procrastinators typically intend to do the task and delay anyway. Research describes procrastination as a failure of self-regulation, often driven by the wish to escape unpleasant feelings about the task."

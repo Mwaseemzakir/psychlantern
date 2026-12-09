@@ -4,6 +4,9 @@ description: "You cannot fast from dopamine, and a dopamine detox does not lower
 category: habits
 tags: ["habits", "dopamine", "technology"]
 pubDate: 2026-11-20
+glossary:
+  - term: "Dopamine detox"
+    definition: "A popular practice of cutting out stimulating things such as phones, social media and junk food for a while, to \"reset\" the brain. You cannot fast from dopamine, but breaks from compulsive habits can help."
 faq:
   - question: "Does a dopamine detox reset your brain?"
     answer: "Not in the way the trend suggests. Dopamine does not fall when you avoid stimulating activities, so there is nothing to reset. Taking a break from compulsive habits can still help, for reasons that have nothing to do with lowering dopamine."

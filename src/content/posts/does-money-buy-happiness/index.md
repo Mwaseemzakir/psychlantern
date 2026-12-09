@@ -4,6 +4,7 @@ description: "A famous study said happiness stops rising at $75,000 a year. Newe
 category: work-and-money
 tags: ["money", "happiness", "well-being"]
 pubDate: 2026-10-26
+glossary: []
 faq:
   - question: "Is there an income where happiness stops increasing?"
     answer: "For most people, apparently not. A 2023 joint study found that happiness keeps rising with income for most people, and only levels off for the least happy group. For that group, more money stops helping beyond a certain point."

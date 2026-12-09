@@ -4,6 +4,9 @@ description: "A trauma bond is an attachment to someone who harms you, held in p
 category: relationships
 tags: ["emotional abuse", "manipulation", "attachment"]
 pubDate: 2026-12-16
+glossary:
+  - term: "Trauma bond"
+    definition: "A strong emotional attachment to someone who is harming you, formed through a repeating cycle of mistreatment followed by moments of calm, kindness or affection."
 faq:
   - question: "What does trauma bonding mean?"
     answer: "It describes a strong emotional attachment to a person who is abusing you, kept in place by a cycle of harm mixed with moments of kindness or affection. People sometimes use the phrase loosely for bonding over shared trauma, but that is a different meaning."

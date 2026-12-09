@@ -4,6 +4,15 @@ description: "The Dark Triad is narcissism, Machiavellianism and psychopathy, a 
 category: personality
 tags: ["personality traits", "narcissism", "manipulation"]
 pubDate: 2026-12-19
+glossary:
+  - term: "Dark Triad"
+    definition: "Three overlapping personality traits linked to selfish, callous and manipulative behavior: narcissism, Machiavellianism and psychopathy. Everyone has them to some degree; they are traits, not diagnoses."
+  - term: "Machiavellianism"
+    definition: "A personality trait marked by cold, strategic manipulation and a cynical view of other people. It is one of the three Dark Triad traits."
+    section: "the-three-traits"
+  - term: "Psychopathy"
+    definition: "A personality trait marked by callousness, low empathy and remorse, impulsivity and thrill-seeking. It is one of the three Dark Triad traits, and \"psychopath\" is not itself a recognized diagnosis."
+    section: "the-three-traits"
 faq:
   - question: "What are the three Dark Triad traits?"
     answer: "Narcissism (grandiosity and a need for admiration), Machiavellianism (cold, strategic manipulation) and psychopathy (callousness and impulsive thrill-seeking). Researchers Delroy Paulhus and Kevin Williams named the trio in 2002."

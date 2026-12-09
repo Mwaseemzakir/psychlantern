@@ -4,6 +4,16 @@ description: "Fight, flight, freeze and fawn are four reactions to threat. What 
 category: emotions
 tags: ["stress", "anxiety", "emotions"]
 pubDate: 2026-12-12
+glossary:
+  - term: "Fight-or-flight response"
+    definition: "The body's automatic reaction to a threat: getting ready to confront it (fight) or escape it (flight). Stressful situations that are not dangerous, such as a tense meeting, can trigger it too."
+    section: "fight-and-flight"
+  - term: "Freeze response"
+    definition: "Going still in the face of danger, with the heart rate slowing rather than speeding up. Research suggests it is not passive: it helps you take in what is happening and prepare to act."
+    section: "freeze"
+  - term: "Fawn response"
+    definition: "Trying to keep a threatening person calm by agreeing, apologizing or putting them first. The idea comes from psychotherapist Pete Walker's clinical work and has not been tested in studies the way freezing has."
+    section: "fawn"
 faq:
   - question: "What is the fawn response?"
     answer: "Fawning means trying to stay safe by pleasing or appeasing a threatening person, for example by agreeing, complimenting or putting their needs first. The term comes from psychotherapist Pete Walker's work on complex PTSD. It is a clinical idea, not a response that has been studied in the lab like fight, flight and freeze."

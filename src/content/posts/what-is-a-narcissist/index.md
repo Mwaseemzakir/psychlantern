@@ -4,6 +4,12 @@ description: "Narcissism is a trait everyone has to some degree. Narcissistic pe
 category: personality
 tags: ["narcissism", "personality traits"]
 pubDate: 2026-10-07
+glossary:
+  - term: "Narcissism"
+    definition: "A personality trait everyone has to some degree, involving self-focus, a need for admiration and a sense of being special. It is not the same as narcissistic personality disorder."
+  - term: "Narcissistic personality disorder (NPD)"
+    definition: "A personality disorder marked by a long-standing pattern of grandiose self-importance, a strong need for admiration, entitlement and difficulty empathizing with others. Only a professional can diagnose it."
+    section: "narcissistic-personality-disorder"
 faq:
   - question: "What are the two types of narcissism?"
     answer: "Researchers distinguish grandiose narcissism (openly immodest, entitled and dominant) from vulnerable narcissism (self-centered but also distrustful, anxious and introverted). Both involve self-focus, but they look very different from the outside."

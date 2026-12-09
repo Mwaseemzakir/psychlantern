@@ -4,6 +4,9 @@ description: "The hedonic treadmill is our drift back to a baseline of happiness
 category: emotions
 tags: ["happiness", "well-being", "money"]
 pubDate: 2026-12-27
+glossary:
+  - term: "Hedonic treadmill"
+    definition: "The tendency to return to a fairly stable level of happiness after good or bad events, also called hedonic adaptation. Later research found that some life events leave lasting changes."
 faq:
   - question: "What is the hedonic treadmill?"
     answer: "The idea that after good or bad events, people tend to adjust and drift back toward their usual level of happiness. Like walking on a treadmill, you keep moving but end up in roughly the same place."

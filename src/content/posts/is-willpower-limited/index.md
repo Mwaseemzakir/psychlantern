@@ -4,6 +4,9 @@ description: "The idea that willpower runs out like fuel was hugely influential,
 category: habits
 tags: ["self-control", "motivation", "habits"]
 pubDate: 2026-10-21
+glossary:
+  - term: "Ego depletion"
+    definition: "The idea that willpower is a limited resource, so every act of self-control uses some up. When researchers tried to repeat the key experiments on a large scale, the effect largely disappeared."
 faq:
   - question: "Does willpower run out?"
     answer: "The strong version of that idea has not held up. Two large preregistered replications, involving thousands of participants across dozens of labs, found the 'ego depletion' effect was close to zero. You can certainly feel tired after hard mental work, but the evidence for a fixed willpower tank is weak."

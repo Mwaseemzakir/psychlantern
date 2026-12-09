@@ -4,6 +4,12 @@ description: "Introversion and extraversion are two ends of one scale, and most 
 category: personality
 tags: ["personality traits", "introversion", "extraversion"]
 pubDate: 2026-09-12
+glossary:
+  - term: "Introversion and extraversion"
+    definition: "Two ends of a single personality scale. Extraverts direct their energy toward people and things around them, introverts toward their inner world of thoughts and feelings. Most people fall in between."
+  - term: "Ambivert"
+    definition: "Someone near the middle of the introversion-extraversion scale, with a mix of both tendencies. It is not a separate type, just where many people fall."
+    section: "what-about-ambiverts"
 faq:
   - question: "What is an ambivert?"
     answer: "Someone near the middle of the introversion-extraversion scale rather than at either end. Because extraversion is a continuum, many people fall in this middle range."

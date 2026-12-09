@@ -4,6 +4,12 @@ description: "Criticism, contempt, defensiveness and stonewalling: what Gottman'
 category: relationships
 tags: ["relationships", "conflict", "communication"]
 pubDate: 2026-11-04
+glossary:
+  - term: "Four horsemen (Gottman)"
+    definition: "Four ways of arguing that psychologist John Gottman identified as warning signs for a relationship: criticism, contempt, defensiveness and stonewalling. Each has a practical antidote."
+  - term: "Stonewalling"
+    definition: "Shutting down in an argument: no eye contact, no response, turning away. It usually happens when a person is physiologically flooded, and it is one of Gottman's four horsemen."
+    section: "stonewalling"
 faq:
   - question: "Which of the four horsemen is the worst?"
     answer: "The Gottman Institute calls contempt the single greatest predictor of divorce, because it comes from a position of moral superiority and leaves the other person feeling despised."

@@ -4,6 +4,9 @@ description: "People-pleasing means putting others' wishes ahead of your own nee
 category: relationships
 tags: ["relationships", "self-awareness", "communication"]
 pubDate: 2026-12-24
+glossary:
+  - term: "People-pleasing"
+    definition: "A habit of putting other people's wishes ahead of your own needs, usually to be liked, to win approval or to avoid conflict."
 faq:
   - question: "Is people-pleasing a mental illness?"
     answer: "No. People-pleasing is not a diagnosis. It is a pattern of behavior. Psychology Today notes that a strong tendency to please is related to dependent personality disorder, but most people-pleasers do not have a personality disorder."

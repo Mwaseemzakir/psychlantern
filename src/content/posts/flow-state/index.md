@@ -4,6 +4,9 @@ description: "Flow is the state of being fully absorbed in a challenging task. W
 category: work-and-money
 tags: ["productivity", "work", "motivation"]
 pubDate: 2026-12-26
+glossary:
+  - term: "Flow state"
+    definition: "A state of complete absorption in an activity, often called being \"in the zone\", where you lose track of time and stop thinking about yourself. The term comes from psychologist Mihaly Csikszentmihalyi."
 faq:
   - question: "What does a flow state feel like?"
     answer: "People describe intense focus, losing track of time, forgetting about themselves, and enjoying the activity for its own sake. Psychologist Mihaly Csikszentmihalyi defined it as a state in which people are so involved in an activity that nothing else seems to matter."

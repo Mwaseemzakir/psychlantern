@@ -5,6 +5,7 @@ category: habits
 tags: ["habits", "motivation", "behavior change"]
 pubDate: 2026-09-03
 featured: true
+glossary: []
 faq:
   - question: "Is it 21 days or 66 days to form a habit?"
     answer: "Neither number is a rule. The 21-day figure has no research behind it. The 66-day figure is a real average from a 2009 study, but people in that study took anywhere from 18 to 254 days, and a 2024 review found a range of 4 to 335 days across studies."

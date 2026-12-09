@@ -4,6 +4,9 @@ description: "What each of the Big Five personality traits means, from openness 
 category: personality
 tags: ["personality traits", "self-awareness"]
 pubDate: 2026-08-12
+glossary:
+  - term: "Big Five personality traits"
+    definition: "The model most personality psychologists use to describe how people differ, built on five broad dimensions: openness to experience, conscientiousness, extraversion, agreeableness and neuroticism."
 faq:
   - question: "Is the Big Five more accurate than the Myers-Briggs (MBTI)?"
     answer: "They measure overlapping things in different ways. A 1989 study found the MBTI's four scales do relate to four of the Big Five traits, but found no support for the idea that people fall into distinct types. The Big Five treats each trait as a scale, which matches how scores are actually spread out."

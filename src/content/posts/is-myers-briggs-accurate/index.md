@@ -4,6 +4,9 @@ description: "The Myers-Briggs sorts people into 16 types. Is it scientific? Wha
 category: personality
 tags: ["personality traits", "personality tests", "self-awareness"]
 pubDate: 2026-12-13
+glossary:
+  - term: "Myers-Briggs Type Indicator (MBTI)"
+    definition: "A popular questionnaire that sorts people into one of 16 personality types. Its scales measure some real differences, but research does not support sorting people into fixed types."
 faq:
   - question: "Do psychologists use the Myers-Briggs?"
     answer: "Mostly in business, coaching and career settings. Personality researchers rarely use it, and generally prefer trait measures such as the Big Five, which describe people on scales rather than sorting them into types."

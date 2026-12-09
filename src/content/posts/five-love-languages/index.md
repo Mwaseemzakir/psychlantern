@@ -4,6 +4,9 @@ description: "The five love languages are words, time, gifts, acts of service an
 category: relationships
 tags: ["relationships", "communication", "dating"]
 pubDate: 2026-12-11
+glossary:
+  - term: "Five love languages"
+    definition: "Five ways of showing love proposed by author Gary Chapman: words of affirmation, quality time, receiving gifts, acts of service and physical touch. Studies testing the idea have found mixed results."
 faq:
   - question: "What are the 5 love languages?"
     answer: "Words of affirmation, quality time, receiving gifts, acts of service and physical touch. Gary Chapman proposed them in his book The 5 Love Languages as the main ways people prefer to give and receive love."

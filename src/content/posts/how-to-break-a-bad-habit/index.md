@@ -5,6 +5,9 @@ category: habits
 tags: ["habits", "behavior change", "self-control"]
 pubDate: 2026-09-29
 featured: true
+glossary:
+  - term: "Habit"
+    definition: "A behavior triggered automatically by cues in your surroundings, such as a place, a time of day, a feeling or the action that came just before it."
 faq:
   - question: "How long does it take to break a bad habit?"
     answer: "There is no reliable number. Habit memories change slowly, and research on forming new habits shows wide variation between people, from a few weeks to many months. Focusing on the cues that trigger the habit is more useful than counting days."

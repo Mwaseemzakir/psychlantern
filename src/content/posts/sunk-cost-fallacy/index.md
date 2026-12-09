@@ -4,6 +4,9 @@ description: "The sunk cost fallacy is sticking with something because of what y
 category: work-and-money
 tags: ["decision making", "cognitive biases", "money"]
 pubDate: 2026-12-14
+glossary:
+  - term: "Sunk cost fallacy"
+    definition: "The tendency to keep investing in something because of what you have already put into it, even though that money, time or effort is gone either way and continuing is no longer the best choice."
 faq:
   - question: "What is an example of the sunk cost fallacy?"
     answer: "Sitting through a terrible movie because you paid for the ticket, finishing a meal you no longer want because it was expensive, or putting more money into a failing project because so much has already been spent on it."

@@ -4,6 +4,9 @@ description: "In 1971, students played guards and prisoners in a mock jail at St
 category: brain-and-behavior
 tags: ["social psychology", "famous experiments", "research methods"]
 pubDate: 2026-12-10
+glossary:
+  - term: "Stanford prison experiment"
+    definition: "A 1971 study led by Philip Zimbardo in which students played guards or prisoners in a mock jail. It was stopped after six days, and later investigations raised serious doubts about its conclusions."
 faq:
   - question: "Was the Stanford Prison Experiment faked?"
     answer: "Not faked, but seriously flawed. Archive material shows guards were given guidance on how to treat prisoners and that the researchers were part of the situation, so the study cannot show that cruelty arose on its own. Zimbardo maintained that the core findings stand."

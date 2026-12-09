@@ -4,6 +4,9 @@ description: "Cognitive dissonance is the discomfort of acting against your beli
 category: brain-and-behavior
 tags: ["cognitive biases", "decision making"]
 pubDate: 2026-09-25
+glossary:
+  - term: "Cognitive dissonance"
+    definition: "The uncomfortable tension of holding two beliefs that clash, or of acting against what you believe. People often ease it by changing the belief rather than the behavior."
 faq:
   - question: "What is a simple example of cognitive dissonance?"
     answer: "Someone who believes they are careful with money but makes an expensive impulse purchase. To ease the discomfort, they might decide the purchase was actually a smart investment, or that they deserved a treat, rather than admit it clashed with their values."

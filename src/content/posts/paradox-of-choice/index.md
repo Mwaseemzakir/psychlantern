@@ -4,6 +4,9 @@ description: "Too many options can make choosing harder. The famous jam study, w
 category: work-and-money
 tags: ["decision making", "money", "well-being"]
 pubDate: 2026-12-20
+glossary:
+  - term: "Paradox of choice"
+    definition: "The idea that more options, past a certain point, make decisions harder and leave people less satisfied. Research shows this choice overload happens in some situations but not in many others."
 faq:
   - question: "What is the paradox of choice?"
     answer: "The idea that while some choice is good, having too many options can make people less likely to choose at all and less satisfied with what they pick. Psychologist Barry Schwartz popularized the phrase in his book The Paradox of Choice."

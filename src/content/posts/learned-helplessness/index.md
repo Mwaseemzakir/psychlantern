@@ -4,6 +4,9 @@ description: "Learned helplessness is giving up after setbacks you couldn't cont
 category: emotions
 tags: ["motivation", "depression", "famous experiments"]
 pubDate: 2026-12-21
+glossary:
+  - term: "Learned helplessness"
+    definition: "Giving up after repeated experiences in which nothing you did seemed to change the outcome, even when a way out later becomes available. Martin Seligman and Steven Maier developed the idea in the 1960s."
 faq:
   - question: "What is an example of learned helplessness?"
     answer: "A student who has failed math tests despite studying may stop trying, even when given a teacher who could help, because past experience suggests effort makes no difference. The same pattern can appear at work, in relationships or with health."

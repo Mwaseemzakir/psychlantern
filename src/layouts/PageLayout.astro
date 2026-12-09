@@ -1,5 +1,5 @@
 ---
-// Plain text pages: About, Contact and the legal pages.
+// Plain text pages: About, Contact, the legal pages and the glossary.
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { BASE } from '../config';
 import { breadcrumbJsonLd } from '../lib/jsonld';
@@ -12,13 +12,15 @@ export interface Props {
   /** Legal pages, Contact and similar pages must not carry ads. */
   ads?: boolean;
   updated?: string;
+  /** Extra structured data, added after the breadcrumbs. */
+  jsonLd?: Record<string, unknown>[];
 }
-const { title, description, ads = true, updated } = Astro.props;
+const { title, description, ads = true, updated, jsonLd: extraJsonLd = [] } = Astro.props;
 const crumbs = [{ label: 'Home', href: '/' }, { label: title }];
 // Path without the base path: absoluteUrl() inside breadcrumbJsonLd adds it back.
 const pathname = Astro.url.pathname;
 const path = BASE && pathname.startsWith(`${BASE}/`) ? pathname.slice(BASE.length) : pathname;
-const jsonLd = [breadcrumbJsonLd(crumbs, path)];
+const jsonLd = [breadcrumbJsonLd(crumbs, path), ...extraJsonLd];
 ---
 
 <BaseLayout title={title} description={description} ads={ads} jsonLd={jsonLd}>

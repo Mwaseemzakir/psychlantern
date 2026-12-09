@@ -4,6 +4,9 @@ description: "Denial, anger, bargaining, depression, acceptance. Where the five 
 category: emotions
 tags: ["grief", "emotions", "well-being"]
 pubDate: 2026-12-17
+glossary:
+  - term: "Five stages of grief"
+    definition: "Denial, anger, bargaining, depression and acceptance. The feelings are real and common, but research on bereaved people does not support the idea that grief moves through them in order."
 faq:
   - question: "What are the 5 stages of grief in order?"
     answer: "As usually listed: denial, anger, bargaining, depression and acceptance. Research does not support the idea that people move through them in a fixed order, and many people do not experience all of them."

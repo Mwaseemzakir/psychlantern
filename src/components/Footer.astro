@@ -25,6 +25,7 @@ const year = new Date().getFullYear();
       <h2 class="font-sans text-sm font-semibold">About this site</h2>
       <ul class="mt-3 space-y-2 text-sm">
         <li><a href={url('/blog/')} class="text-muted hover:text-fg">All articles</a></li>
+        <li><a href={url('/glossary/')} class="text-muted hover:text-fg">Psychology glossary</a></li>
         {FOOTER_LINKS.map((l) => <li><a href={l.href} class="text-muted hover:text-fg">{l.label}</a></li>)}
       </ul>
     </nav>

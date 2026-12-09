@@ -4,6 +4,30 @@ description: "Defense mechanisms are mental habits that shield us from anxiety, 
 category: personality
 tags: ["self-awareness", "emotions", "personality traits"]
 pubDate: 2026-12-25
+glossary:
+  - term: "Defense mechanisms"
+    definition: "Mental strategies, usually unconscious, that protect us from anxiety and painful feelings, such as denying a problem or making a joke when you feel hurt."
+  - term: "Denial"
+    definition: "A defense mechanism: refusing to accept a reality that would cause anxiety, such as insisting a clear problem is fine."
+    section: "common-defense-mechanisms"
+  - term: "Projection"
+    definition: "A defense mechanism: attributing your own unwanted feelings to someone else, such as accusing a partner of jealousy you feel yourself."
+    section: "common-defense-mechanisms"
+  - term: "Rationalization"
+    definition: "A defense mechanism: giving a logical-sounding excuse for something you did for other reasons, as in \"I didn't want that job anyway\"."
+    section: "common-defense-mechanisms"
+  - term: "Repression"
+    definition: "A defense mechanism: pushing distressing thoughts or memories out of awareness."
+    section: "common-defense-mechanisms"
+  - term: "Displacement"
+    definition: "A defense mechanism: redirecting feelings toward a safer target, such as snapping at family after a bad day at work."
+    section: "common-defense-mechanisms"
+  - term: "Reaction formation"
+    definition: "A defense mechanism: acting the opposite of what you feel, such as being overly nice to someone you dislike."
+    section: "common-defense-mechanisms"
+  - term: "Sublimation"
+    definition: "A defense mechanism: channeling difficult impulses into something constructive, such as turning anger into hard training at the gym."
+    section: "common-defense-mechanisms"
 faq:
   - question: "What are the most common defense mechanisms?"
     answer: "Frequently described ones include denial, projection, repression, rationalization, displacement, reaction formation, regression, intellectualization and sublimation. Everyone uses some of them, often without noticing."

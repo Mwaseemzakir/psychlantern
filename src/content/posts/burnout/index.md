@@ -4,6 +4,9 @@ description: "Burnout is chronic work stress that has not been managed: exhausti
 category: work-and-money
 tags: ["burnout", "stress", "work"]
 pubDate: 2026-09-07
+glossary:
+  - term: "Burnout"
+    definition: "A state of exhaustion, cynicism and reduced effectiveness caused by long-term work stress that has not been successfully managed. The WHO classes it as an occupational phenomenon, not a medical condition."
 faq:
   - question: "Is burnout a medical diagnosis?"
     answer: "Not according to the World Health Organization. Its International Classification of Diseases (ICD-11) lists burnout as an occupational phenomenon, not a medical condition. A doctor can still help with how you are feeling."

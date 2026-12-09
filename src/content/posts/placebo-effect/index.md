@@ -4,6 +4,12 @@ description: "A placebo is a fake treatment that can still make people feel bett
 category: brain-and-behavior
 tags: ["mind and body", "research methods", "health"]
 pubDate: 2026-12-18
+glossary:
+  - term: "Placebo effect"
+    definition: "An improvement in how you feel that comes from receiving a treatment rather than from anything active in it. Placebos can ease symptoms such as pain and nausea, but they do not cure diseases."
+  - term: "Nocebo effect"
+    definition: "When negative expectations cause or worsen symptoms, for example people reporting side effects they were warned about after taking an inactive substance."
+    section: "the-nocebo-effect"
 faq:
   - question: "Is the placebo effect just in your head?"
     answer: "It involves the brain, but it is not imaginary. Placebo responses are linked to real changes, such as the release of the body's own pain-relieving chemicals. They mainly affect symptoms the brain helps shape, like pain, nausea and fatigue."

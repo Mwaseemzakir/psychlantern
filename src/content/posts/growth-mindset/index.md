@@ -4,6 +4,12 @@ description: "A growth mindset is the belief that abilities can be developed. Wh
 category: habits
 tags: ["motivation", "learning", "self-awareness"]
 pubDate: 2026-12-09
+glossary:
+  - term: "Growth mindset"
+    definition: "The belief that abilities such as intelligence or skill at a subject can be developed through effort, good strategies and help from others. The idea comes from psychologist Carol Dweck."
+  - term: "Fixed mindset"
+    definition: "The belief that abilities such as intelligence are mostly set, so you either have them or you don't. It is the opposite of a growth mindset."
+    section: "fixed-vs-growth-mindset"
 faq:
   - question: "What is the difference between a fixed and a growth mindset?"
     answer: "A fixed mindset is the belief that abilities like intelligence are set and cannot change much. A growth mindset is the belief that they can be developed through effort, good strategies and help from others."

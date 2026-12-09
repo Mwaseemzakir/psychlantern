@@ -1,34 +1,53 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/typography';
 
-/* Colors live in CSS variables so dark mode (prefers-color-scheme) is a single override below.
-   All text pairs meet WCAG AA against their background. */
+/* Colors live in CSS variables, so a theme is one block of overrides.
+   Light: warm ink on cream paper. Dark: a warm night with an amber lantern glow.
+   Every text color passes WCAG AA (4.5:1) on bg, surface and accent-soft in both themes.
+
+   Theme choice: <html data-theme="light|dark"> is set before first paint by the inline script in
+   BaseHead.astro when the visitor picked a theme (ThemeSwitcher.astro). Without it, the system
+   setting decides. If you change --bg, update THEME_COLORS in BaseHead.astro to match. */
 :root {
-  --bg: #fafaf9;
+  --bg: #fbf8f3;
   --surface: #ffffff;
-  --fg: #1c1917;
-  --muted: #57534e;
-  --border: #e7e5e4;
-  --accent: #b45309;
-  --accent-strong: #92400e;
-  --accent-soft: #fef3c7;
+  --fg: #201b17;
+  --muted: #5f564e;
+  --border: #e8e0d5;
+  --accent: #a64b0a;
+  --accent-strong: #7f380a;
+  --accent-soft: #fbecd5;
   --on-accent: #ffffff;
   color-scheme: light;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #1c1917;
-    --surface: #292524;
-    --fg: #f5f5f4;
-    --muted: #a8a29e;
-    --border: #44403c;
-    --accent: #fbbf24;
-    --accent-strong: #fcd34d;
-    --accent-soft: #451a03;
-    --on-accent: #1c1917;
+  :root:not([data-theme='light']) {
+    --bg: #14110e;
+    --surface: #1e1915;
+    --fg: #f2ede6;
+    --muted: #ada297;
+    --border: #3a322b;
+    --accent: #f2b450;
+    --accent-strong: #f9cf8a;
+    --accent-soft: #3b2a15;
+    --on-accent: #1a140e;
     color-scheme: dark;
   }
+}
+
+/* Same values as the block above: a visitor who picked dark gets it whatever the system says. */
+:root[data-theme='dark'] {
+  --bg: #14110e;
+  --surface: #1e1915;
+  --fg: #f2ede6;
+  --muted: #ada297;
+  --border: #3a322b;
+  --accent: #f2b450;
+  --accent-strong: #f9cf8a;
+  --accent-soft: #3b2a15;
+  --on-accent: #1a140e;
+  color-scheme: dark;
 }
 
 @theme {
@@ -99,6 +118,22 @@
 }
 .article-body :where(h2, h3) {
   scroll-margin-top: 1.5rem;
+}
+
+/* Theme switcher (ThemeSwitcher.astro). It needs JavaScript, so it stays hidden until the inline
+   script in BaseHead.astro adds `js` to <html>, before first paint, so nothing shifts. The button
+   shows the icon of the current choice; no data-theme means "System". */
+.theme-menu,
+.theme-icon {
+  display: none;
+}
+.js .theme-menu {
+  display: block;
+}
+:root:not([data-theme]) .theme-icon-system,
+:root[data-theme='light'] .theme-icon-light,
+:root[data-theme='dark'] .theme-icon-dark {
+  display: block;
 }
 
 /* FAQ accordion (PostFaq.astro): `list-none` hides the marker everywhere except Safari. */

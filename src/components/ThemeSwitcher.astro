@@ -1,0 +1,107 @@
+---
+// Light / Dark / System menu in the header. The theme itself is applied by the inline script in
+// BaseHead.astro (before first paint); this only offers the choice. Hidden without JavaScript
+// (see .theme-menu in global.css), where the system setting decides.
+const OPTIONS = [
+  { value: 'light', label: 'Light' },
+  { value: 'dark', label: 'Dark' },
+  { value: 'system', label: 'System' },
+] as const;
+---
+
+<details class="theme-menu group relative" data-theme-menu>
+  <summary
+    class="flex cursor-pointer list-none items-center rounded-md p-2 text-fg hover:bg-bg [&::-webkit-details-marker]:hidden"
+    title="Color theme"
+  >
+    <span class="sr-only">Color theme</span>
+    <svg class="theme-icon theme-icon-light size-5" viewBox="0 0 24 24" aria-hidden="true">
+      <use href="#icon-theme-light"></use>
+    </svg>
+    <svg class="theme-icon theme-icon-dark size-5" viewBox="0 0 24 24" aria-hidden="true">
+      <use href="#icon-theme-dark"></use>
+    </svg>
+    <svg class="theme-icon theme-icon-system size-5" viewBox="0 0 24 24" aria-hidden="true">
+      <use href="#icon-theme-system"></use>
+    </svg>
+  </summary>
+
+  <div role="group" aria-label="Color theme" class="absolute right-0 z-20 mt-2 w-40 rounded-lg border border-border bg-surface p-1 shadow-lg">
+    {
+      OPTIONS.map((o) => (
+        <button
+          type="button"
+          data-theme-choice={o.value}
+          aria-pressed="false"
+          class="flex w-full items-center gap-2.5 rounded-md px-3 py-2 text-left text-sm text-fg hover:bg-bg aria-pressed:font-semibold aria-pressed:text-accent"
+        >
+          <svg class="size-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+            <use href={`#icon-theme-${o.value}`} />
+          </svg>
+          {o.label}
+        </button>
+      ))
+    }
+  </div>
+
+  {/* Icons drawn once and reused through <use>. Sized to zero rather than display:none, which
+      breaks <use> references in some browsers. */}
+  <svg class="absolute size-0 overflow-hidden" aria-hidden="true" focusable="false">
+    <defs>
+      <g id="icon-theme-light" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <circle cx="12" cy="12" r="4"></circle>
+        <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+      </g>
+      <g id="icon-theme-dark" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20.5 14.1A8.5 8.5 0 1 1 9.9 3.5a6.8 6.8 0 0 0 10.6 10.6Z"></path>
+      </g>
+      <g id="icon-theme-system" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="4" width="18" height="12" rx="2"></rect>
+        <path d="M8 20h8M12 16v4"></path>
+      </g>
+    </defs>
+  </svg>
+</details>
+
+<script>
+  interface ThemeApi {
+    get(): string;
+    set(choice: string): string;
+  }
+  const api = (window as unknown as { __theme?: ThemeApi }).__theme;
+  const menu = document.querySelector<HTMLDetailsElement>('[data-theme-menu]');
+
+  if (api && menu) {
+    const summary = menu.querySelector('summary')!;
+    const buttons = [...menu.querySelectorAll<HTMLButtonElement>('[data-theme-choice]')];
+
+    const sync = () => {
+      const current = api.get();
+      for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.themeChoice === current));
+      summary.title = `Color theme: ${current[0].toUpperCase()}${current.slice(1)}`;
+    };
+    const close = (refocus: boolean) => {
+      menu.open = false;
+      if (refocus) summary.focus();
+    };
+
+    for (const b of buttons) {
+      b.addEventListener('click', () => {
+        api.set(b.dataset.themeChoice ?? 'system');
+        sync();
+        close(true);
+      });
+    }
+    menu.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && menu.open) {
+        e.preventDefault();
+        close(true);
+      }
+    });
+    document.addEventListener('click', (e) => {
+      if (menu.open && !menu.contains(e.target as Node)) close(false);
+    });
+    document.addEventListener('themechange', sync);
+    sync();
+  }
+</script>

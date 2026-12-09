@@ -59,6 +59,9 @@ const ogImage = image
 
 // Ads are never loaded on noindex pages: AdSense does not allow ads on pages without publisher content.
 const loadAds = pageShowsAds(ads, noindex);
+
+// Browser UI color for each theme: the --bg values in global.css.
+const THEME_COLORS = { light: '#fbf8f3', dark: '#14110e' };
 ---
 
 <meta charset="utf-8" />
@@ -74,8 +77,56 @@ const loadAds = pageShowsAds(ads, noindex);
 <meta name="generator" content={Astro.generator} />
 <link rel="icon" href={url('/favicon.svg')} type="image/svg+xml" />
 <link rel="alternate" type="application/rss+xml" title={SITE.name} href={absoluteUrl('/rss.xml')} />
-<meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)" />
-<meta name="theme-color" content="#1c1917" media="(prefers-color-scheme: dark)" />
+<meta name="theme-color" content={THEME_COLORS.light} media="(prefers-color-scheme: light)" data-scheme="light" />
+<meta name="theme-color" content={THEME_COLORS.dark} media="(prefers-color-scheme: dark)" data-scheme="dark" />
+{
+  /*
+    Theme: runs before the body paints, so a saved choice never flashes the other theme.
+    `window.__theme.apply` is the one place that switches themes; ThemeSwitcher.astro calls it.
+    'light' or 'dark' sets <html data-theme>; anything else means "follow the system".
+    The choice is saved in localStorage only when the visitor picks one (see the privacy policy).
+  */
+}
+<script is:inline define:vars={{ colors: THEME_COLORS }}>
+  var root = document.documentElement;
+  var KEY = 'theme';
+  function apply(choice) {
+    if (choice !== 'light' && choice !== 'dark') choice = 'system';
+    if (choice === 'system') delete root.dataset.theme;
+    else root.dataset.theme = choice;
+    document.querySelectorAll('meta[name="theme-color"]').forEach(function (meta) {
+      meta.content = colors[choice === 'system' ? meta.dataset.scheme : choice];
+    });
+    return choice;
+  }
+  var saved = null;
+  try {
+    saved = localStorage.getItem(KEY);
+  } catch (e) {}
+  apply(saved);
+  root.classList.add('js');
+  window.__theme = {
+    get: function () {
+      return root.dataset.theme || 'system';
+    },
+    set: function (choice) {
+      choice = apply(choice);
+      try {
+        if (choice === 'system') localStorage.removeItem(KEY);
+        else localStorage.setItem(KEY, choice);
+      } catch (e) {}
+      return choice;
+    },
+    apply: apply,
+  };
+  // Keep other open tabs in step.
+  window.addEventListener('storage', function (e) {
+    if (e.key === KEY) {
+      apply(e.newValue);
+      document.dispatchEvent(new CustomEvent('themechange'));
+    }
+  });
+</script>
 
 <meta property="og:type" content={type} />
 <meta property="og:site_name" content={SITE.name} />

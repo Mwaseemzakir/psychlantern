@@ -45,7 +45,7 @@ export const SITE = {
   twitter: '',
   postsPerPage: 12,
   // Date shown at the top of the legal pages. Update it whenever you change them.
-  legalUpdated: '2026-12-08',
+  legalUpdated: '2026-12-09',
 } as const;
 
 /** True for the real site, false for any preview build. */

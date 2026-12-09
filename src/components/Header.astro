@@ -2,6 +2,7 @@
 import { url } from '../lib/url';
 import { NAV, SITE } from '../config';
 import Logo from './Logo.astro';
+import ThemeSwitcher from './ThemeSwitcher.astro';
 
 const current = Astro.url.pathname;
 const isCurrent = (href: string) => current === href || current.startsWith(href);
@@ -16,6 +17,7 @@ const isCurrent = (href: string) => current === href || current.startsWith(href)
 
     <div class="flex items-center gap-2">
       <a href={url('/search/')} class="rounded-md px-3 py-2 text-sm font-medium text-fg no-underline hover:bg-bg">Search</a>
+      <ThemeSwitcher />
 
       {/* Mobile menu: <details> needs no JavaScript and works with the keyboard. */}
       <details class="group relative lg:hidden">

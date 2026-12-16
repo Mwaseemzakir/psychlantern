@@ -73,45 +73,56 @@ export const ADSENSE = {
   },
 } as const;
 
+/** Color family for a topic, matching a .tone-* class in global.css. */
+export type Tone = 'rose' | 'green' | 'violet' | 'amber' | 'blue' | 'gold';
+
 export interface Category {
   slug: string;
   name: string;
   intro: string;
+  /** The topic's color on cards, labels and its hub page. */
+  tone: Tone;
 }
 
 export const CATEGORIES = [
   {
     slug: 'relationships',
+    tone: 'rose',
     name: 'Relationships',
     intro:
       'How we connect with partners, friends and family: attraction, trust, conflict and the habits that keep relationships healthy.',
   },
   {
     slug: 'habits',
+    tone: 'green',
     name: 'Habits',
     intro:
       'Why routines stick or fall apart, and practical ways to build the habits you want and drop the ones you do not.',
   },
   {
     slug: 'personality',
+    tone: 'violet',
     name: 'Personality',
     intro:
       'What shapes the way people think, feel and act, and how to read personality frameworks without taking them too literally.',
   },
   {
     slug: 'emotions',
+    tone: 'amber',
     name: 'Emotions',
     intro:
       'Understanding everyday feelings like stress, joy, envy and boredom, and what they can tell you about yourself.',
   },
   {
     slug: 'brain-and-behavior',
+    tone: 'blue',
     name: 'Brain and Behavior',
     intro:
       'Plain-language explanations of how memory, attention and decision making work, and where our thinking shortcuts lead us astray.',
   },
   {
     slug: 'work-and-money',
+    tone: 'gold',
     name: 'Work and Money Psychology',
     intro:
       'The psychology behind motivation, productivity, spending and saving, and how to use it at work and at home.',
@@ -127,7 +138,7 @@ export function getCategory(slug: string): Category | undefined {
 }
 
 export const NAV = [
-  ...CATEGORIES.map((c) => ({ href: `${BASE}/${c.slug}/`, label: c.name })),
+  ...CATEGORIES.map((c) => ({ href: `${BASE}/${c.slug}/`, label: c.name, tone: c.tone as Tone })),
 ];
 
 export const FOOTER_LINKS = [

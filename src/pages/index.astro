@@ -1,5 +1,6 @@
 ---
 import { absoluteUrl, url } from '../lib/url';
+import HeroIllustration from '../components/HeroIllustration.astro';
 import PostGrid from '../components/PostGrid.astro';
 import { CATEGORIES, SITE } from '../config';
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -35,24 +36,48 @@ const jsonLd = [
 ---
 
 <BaseLayout description={SITE.description} jsonLd={jsonLd}>
-  <section class="border-b border-border bg-surface">
-    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
-      <h1 class="max-w-3xl text-4xl font-bold tracking-tight text-balance sm:text-5xl">{SITE.tagline}</h1>
-      <p class="mt-5 max-w-2xl text-lg text-muted">{SITE.description}</p>
-      <p class="mt-8 flex flex-wrap gap-3">
-        <a href={url('/blog/')} class="rounded-lg bg-accent px-5 py-3 font-semibold text-on-accent no-underline hover:bg-accent-strong hover:text-on-accent">
-          Read the latest articles
-        </a>
-        <a href={url('/about/')} class="rounded-lg border border-border px-5 py-3 font-semibold text-fg no-underline hover:bg-bg">
-          About {SITE.name}
-        </a>
-      </p>
+  {/* Hero: soft teal and lavender wash with the lantern illustration. No ad sits in or next to it. */}
+  <section class="relative overflow-hidden border-b border-border bg-surface">
+    <div
+      aria-hidden="true"
+      class="pointer-events-none absolute inset-0 bg-[radial-gradient(60rem_30rem_at_85%_-10%,var(--tint),transparent_70%),radial-gradient(40rem_24rem_at_0%_110%,var(--accent-soft),transparent_70%)]"
+    >
+    </div>
+    <div class="relative mx-auto grid max-w-6xl items-center gap-8 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-[1.15fr_1fr] lg:gap-12 lg:py-20">
+      <div>
+        <p class="inline-flex items-center gap-2 rounded-full border border-border bg-surface/80 px-3 py-1 text-sm font-medium text-accent-strong">
+          <span aria-hidden="true" class="size-2 rounded-full bg-glow"></span>
+          Everyday psychology, explained simply
+        </p>
+        <h1 class="mt-5 max-w-3xl text-4xl font-bold tracking-tight text-balance sm:text-5xl">{SITE.tagline}</h1>
+        <p class="mt-5 max-w-2xl text-lg text-muted">{SITE.description}</p>
+        <p class="mt-8 flex flex-wrap gap-3">
+          <a href={url('/blog/')} class="rounded-lg bg-accent px-5 py-3 font-semibold text-on-accent no-underline shadow-sm hover:bg-accent-strong hover:text-on-accent">
+            Read the latest articles
+          </a>
+          <a href={url('/tools/')} class="rounded-lg border border-border bg-surface px-5 py-3 font-semibold text-fg no-underline hover:border-accent hover:text-fg">
+            Try a free psychology test
+          </a>
+        </p>
+        <ul class="mt-8 flex flex-wrap gap-2" aria-label="Topics">
+          {
+            CATEGORIES.map((c) => (
+              <li>
+                <a href={url(`/${c.slug}/`)} class={`tone-${c.tone} inline-block rounded-full bg-tone-soft px-3 py-1 text-sm font-medium text-tone no-underline hover:text-tone hover:underline`}>
+                  {c.name}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <HeroIllustration class="mx-auto h-auto w-full max-w-[18rem] sm:max-w-sm lg:max-w-none" />
     </div>
   </section>
 
   <div class="mx-auto max-w-6xl space-y-16 px-4 py-12 sm:px-6">
     <section aria-labelledby="featured-title">
-      <h2 id="featured-title" class="text-2xl font-bold">Featured</h2>
+      <h2 id="featured-title" class="flex items-center gap-3 text-2xl font-bold"><span aria-hidden="true" class="h-6 w-1.5 rounded-full bg-glow"></span>Featured</h2>
       <div class="mt-6"><PostGrid posts={featured} /></div>
     </section>
 
@@ -60,7 +85,8 @@ const jsonLd = [
       latest.length > 0 && (
         <section aria-labelledby="latest-title">
           <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-            <h2 id="latest-title" class="text-2xl font-bold">
+            <h2 id="latest-title" class="flex items-center gap-3 text-2xl font-bold">
+              <span aria-hidden="true" class="h-6 w-1.5 rounded-full bg-accent" />
               Latest articles
             </h2>
             <a href={url('/blog/')} class="text-sm font-medium">
@@ -76,12 +102,13 @@ const jsonLd = [
 
     {
       rows.map((row) => (
-        <section aria-labelledby={`cat-${row.slug}`}>
+        <section aria-labelledby={`cat-${row.slug}`} class={`tone-${row.tone}`}>
           <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-            <h2 id={`cat-${row.slug}`} class="text-2xl font-bold">
+            <h2 id={`cat-${row.slug}`} class="flex items-center gap-3 text-2xl font-bold">
+              <span aria-hidden="true" class="h-6 w-1.5 rounded-full bg-tone" />
               {row.name}
             </h2>
-            <a href={url(`/${row.slug}/`)} class="text-sm font-medium">
+            <a href={url(`/${row.slug}/`)} class="text-sm font-medium text-tone hover:text-tone">
               More in {row.name}
             </a>
           </div>

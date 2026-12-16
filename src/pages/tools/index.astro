@@ -36,8 +36,8 @@ const jsonLd = [
   <h2 id="self-tests">Self-tests</h2>
   <ul class="not-prose mt-4 grid gap-4 sm:grid-cols-2">
     {
-      TESTS.map((t) => (
-        <li class="rounded-xl border border-border bg-surface p-5">
+      TESTS.map((t, i) => (
+        <li class:list={['rounded-xl border border-border border-t-4 border-t-tone bg-surface p-5', i % 2 ? 'tone-rose' : 'tone-violet']}>
           <h3 class="text-lg font-semibold">
             <a href={url(t.href)}>{t.title}</a>
           </h3>
@@ -53,7 +53,7 @@ const jsonLd = [
         <h2 id="try-classic-experiments">Try classic experiments</h2>
         <ul class="not-prose mt-4 grid gap-4 sm:grid-cols-2">
           {demos.map((d) => (
-            <li class="rounded-xl border border-border bg-surface p-5">
+            <li class="tone-blue rounded-xl border border-border border-t-4 border-t-tone bg-surface p-5">
               <h3 class="text-lg font-semibold">
                 <a href={d.href}>{d.title}</a>
               </h3>

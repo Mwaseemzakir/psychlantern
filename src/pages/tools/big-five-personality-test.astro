@@ -169,6 +169,13 @@ const traitData = JSON.stringify(TRAITS);
   import { toPercent } from '../../lib/tools';
 
   type Trait = { id: string; name: string; low: string; middle: string; high: string };
+  const TRAIT_TONES: Record<string, string> = {
+    O: 'tone-violet',
+    C: 'tone-green',
+    E: 'tone-amber',
+    A: 'tone-rose',
+    N: 'tone-blue',
+  };
 
   const form = document.getElementById('big-five-form') as HTMLFormElement | null;
   const results = document.getElementById('big-five-results') as HTMLElement | null;
@@ -215,6 +222,8 @@ const traitData = JSON.stringify(TRAITS);
           const pct = toPercent(sum, count);
           const band = pct < 35 ? 'low' : pct > 65 ? 'high' : 'middle';
           const li = document.createElement('li');
+          // Each trait has its own color (tone classes in global.css); the score is always in text too.
+          li.className = TRAIT_TONES[trait.id] ?? '';
           const head = document.createElement('div');
           head.className = 'flex items-baseline justify-between gap-4';
           const name = document.createElement('h3');
@@ -225,11 +234,11 @@ const traitData = JSON.stringify(TRAITS);
           score.textContent = `${pct} / 100`;
           head.append(name, score);
           const track = document.createElement('div');
-          track.className = 'mt-2 h-3 overflow-hidden rounded-full bg-accent-soft';
+          track.className = 'mt-2 h-3 overflow-hidden rounded-full bg-tone-soft';
           track.setAttribute('role', 'img');
           track.setAttribute('aria-label', `${trait.name}: ${pct} out of 100`);
           const fill = document.createElement('div');
-          fill.className = 'h-full rounded-full bg-accent';
+          fill.className = 'h-full rounded-full bg-tone';
           fill.style.width = `${Math.max(pct, 2)}%`;
           track.append(fill);
           const text = document.createElement('p');

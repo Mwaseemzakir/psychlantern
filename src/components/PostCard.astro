@@ -12,9 +12,17 @@ const { post, headingLevel = 3 } = Astro.props;
 const { title, description, category, heroImage, heroAlt, pubDate } = post.data;
 const Heading = `h${headingLevel}` as 'h2' | 'h3';
 const href = postUrl(post);
+const info = getCategory(category);
 ---
 
-<article class="group flex flex-col overflow-hidden rounded-xl border border-border bg-surface">
+{/* The top stripe and label take the topic's color (tone in config.ts), so a grid of text-only
+    cards still reads at a glance. The stripe is decoration; the label carries the topic in text. */}
+<article
+  class:list={[
+    'group flex flex-col overflow-hidden rounded-xl border border-border border-t-4 border-t-tone bg-surface shadow-sm shadow-black/5 transition hover:-translate-y-0.5 hover:shadow-md motion-reduce:transition-none motion-reduce:hover:translate-y-0',
+    info && `tone-${info.tone}`,
+  ]}
+>
   {
     heroImage && (
       <a href={href} tabindex="-1" aria-hidden="true">
@@ -29,8 +37,8 @@ const href = postUrl(post);
     )
   }
   <div class="flex flex-1 flex-col p-5">
-    <p class="text-xs font-semibold tracking-wide text-accent uppercase">{getCategory(category)?.name}</p>
-    <Heading class="mt-2 text-lg leading-snug font-semibold">
+    <p><span class="inline-block rounded-full bg-tone-soft px-2.5 py-1 text-xs font-semibold tracking-wide text-tone uppercase">{info?.name}</span></p>
+    <Heading class="mt-3 text-lg leading-snug font-semibold">
       <a href={href} class="text-fg no-underline group-hover:underline">{title}</a>
     </Heading>
     <p class="mt-2 line-clamp-3 text-sm text-muted">{description}</p>

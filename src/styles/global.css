@@ -2,53 +2,120 @@
 @plugin '@tailwindcss/typography';
 
 /* Colors live in CSS variables, so a theme is one block of overrides.
-   Light: warm ink on cream paper. Dark: a warm night with an amber lantern glow.
-   Every text color passes WCAG AA (4.5:1) on bg, surface and accent-soft in both themes.
+   Light: deep slate ink on a misty sage page, with a calm teal accent. Dark: a deep blue-green night.
+   The lantern glow (--glow) is amber in both themes and is used only for decoration, never for text.
+   Every text color passes WCAG AA (4.5:1) on bg, surface and accent-soft in both themes, and every
+   --tone-* text color passes on bg, surface and its own --tone-*-soft (checked with the WCAG formula).
 
    Theme choice: <html data-theme="light|dark"> is set before first paint by the inline script in
    BaseHead.astro when the visitor picked a theme (ThemeSwitcher.astro). Without it, the system
    setting decides. If you change --bg, update THEME_COLORS in BaseHead.astro to match. */
 :root {
-  --bg: #fbf8f3;
+  --bg: #f4f7f6;
   --surface: #ffffff;
-  --fg: #201b17;
-  --muted: #5f564e;
-  --border: #e8e0d5;
-  --accent: #a64b0a;
-  --accent-strong: #7f380a;
-  --accent-soft: #fbecd5;
+  --fg: #15232a;
+  --muted: #4d5c64;
+  --border: #d9e3e1;
+  --accent: #0d6b67;
+  --accent-strong: #094f4c;
+  --accent-soft: #d8efeb;
   --on-accent: #ffffff;
+  --glow: #e0962e;
+  --glow-soft: #fcebcf;
+  --tint: #e9eef9;
+  /* Tones: one hue per topic (see CATEGORY_TONES in config.ts) and per Big Five trait. */
+  --tone-rose: #b0234f;
+  --tone-rose-soft: #fce8ef;
+  --tone-green: #2e7031;
+  --tone-green-soft: #e4f3e2;
+  --tone-violet: #6741b8;
+  --tone-violet-soft: #efe9fc;
+  --tone-amber: #9a4a07;
+  --tone-amber-soft: #fcefdc;
+  --tone-blue: #1c5aa8;
+  --tone-blue-soft: #e3eefc;
+  --tone-gold: #6f580b;
+  --tone-gold-soft: #f7f0d4;
+  /* Hero illustration (HeroIllustration.astro). */
+  --hero-head-a: #2b8a83;
+  --hero-head-b: #12515a;
+  --hero-backdrop: #dfe9f7;
   color-scheme: light;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
-    --bg: #14110e;
-    --surface: #1e1915;
-    --fg: #f2ede6;
-    --muted: #ada297;
-    --border: #3a322b;
-    --accent: #f2b450;
-    --accent-strong: #f9cf8a;
-    --accent-soft: #3b2a15;
-    --on-accent: #1a140e;
+    --bg: #0d161b;
+    --surface: #142028;
+    --fg: #e8f0f1;
+    --muted: #a0b1b7;
+    --border: #283a41;
+    --accent: #5ccbbf;
+    --accent-strong: #9ae0d6;
+    --accent-soft: #113430;
+    --on-accent: #04211e;
+    --glow: #f2b450;
+    --glow-soft: #3a2a14;
+    --tint: #152238;
+    --tone-rose: #f59ab8;
+    --tone-rose-soft: #3a1a26;
+    --tone-green: #8fd48a;
+    --tone-green-soft: #183020;
+    --tone-violet: #c3aff6;
+    --tone-violet-soft: #2a2142;
+    --tone-amber: #f4b866;
+    --tone-amber-soft: #3a2a14;
+    --tone-blue: #93bff5;
+    --tone-blue-soft: #172a44;
+    --tone-gold: #e2cb6a;
+    --tone-gold-soft: #33290e;
+    --hero-head-a: #2f6f73;
+    --hero-head-b: #183d47;
+    --hero-backdrop: #1a2944;
     color-scheme: dark;
   }
 }
 
 /* Same values as the block above: a visitor who picked dark gets it whatever the system says. */
 :root[data-theme='dark'] {
-  --bg: #14110e;
-  --surface: #1e1915;
-  --fg: #f2ede6;
-  --muted: #ada297;
-  --border: #3a322b;
-  --accent: #f2b450;
-  --accent-strong: #f9cf8a;
-  --accent-soft: #3b2a15;
-  --on-accent: #1a140e;
+  --bg: #0d161b;
+  --surface: #142028;
+  --fg: #e8f0f1;
+  --muted: #a0b1b7;
+  --border: #283a41;
+  --accent: #5ccbbf;
+  --accent-strong: #9ae0d6;
+  --accent-soft: #113430;
+  --on-accent: #04211e;
+  --glow: #f2b450;
+  --glow-soft: #3a2a14;
+  --tint: #152238;
+  --tone-rose: #f59ab8;
+  --tone-rose-soft: #3a1a26;
+  --tone-green: #8fd48a;
+  --tone-green-soft: #183020;
+  --tone-violet: #c3aff6;
+  --tone-violet-soft: #2a2142;
+  --tone-amber: #f4b866;
+  --tone-amber-soft: #3a2a14;
+  --tone-blue: #93bff5;
+  --tone-blue-soft: #172a44;
+  --tone-gold: #e2cb6a;
+  --tone-gold-soft: #33290e;
+  --hero-head-a: #2f6f73;
+  --hero-head-b: #183d47;
+  --hero-backdrop: #1a2944;
   color-scheme: dark;
 }
+
+/* A tone class sets --tone and --tone-soft for everything inside it, so one component can be
+   colored per topic or per trait: class="tone-rose" then text-tone / bg-tone-soft. */
+.tone-rose { --tone: var(--tone-rose); --tone-soft: var(--tone-rose-soft); }
+.tone-green { --tone: var(--tone-green); --tone-soft: var(--tone-green-soft); }
+.tone-violet { --tone: var(--tone-violet); --tone-soft: var(--tone-violet-soft); }
+.tone-amber { --tone: var(--tone-amber); --tone-soft: var(--tone-amber-soft); }
+.tone-blue { --tone: var(--tone-blue); --tone-soft: var(--tone-blue-soft); }
+.tone-gold { --tone: var(--tone-gold); --tone-soft: var(--tone-gold-soft); }
 
 @theme {
   /* Small phones end here: below 420px the header shows icons instead of the Search and Topics labels. */
@@ -65,7 +132,19 @@
   --color-accent-strong: var(--accent-strong);
   --color-accent-soft: var(--accent-soft);
   --color-on-accent: var(--on-accent);
+  --color-glow: var(--glow);
+  --color-glow-soft: var(--glow-soft);
+  --color-tint: var(--tint);
 }
+
+/* Tone utilities read --tone where they are used, so a .tone-* class on an ancestor wins (a theme
+   color would be resolved once on :root instead). Without a tone they fall back to the accent. */
+@utility text-tone { color: var(--tone, var(--accent)); }
+@utility bg-tone { background-color: var(--tone, var(--accent)); }
+@utility bg-tone-soft { background-color: var(--tone-soft, var(--accent-soft)); }
+@utility border-tone { border-color: var(--tone, var(--accent)); }
+@utility border-t-tone { border-top-color: var(--tone, var(--accent)); }
+@utility border-l-tone { border-left-color: var(--tone, var(--accent)); }
 
 @layer base {
   html {

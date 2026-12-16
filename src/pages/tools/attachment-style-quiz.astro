@@ -132,13 +132,20 @@ const short = ['Strongly disagree', 'Disagree', 'Neutral', 'Agree', 'Strongly ag
 
     <figure class="mt-6">
       <div id="attachment-map" class="relative mx-auto aspect-square w-full max-w-sm rounded-xl border border-border bg-surface text-xs font-semibold text-muted" role="img">
+        {/* Each quarter of the map gets a soft tone; the labels keep the names in text. */}
+        <div aria-hidden="true" class="absolute inset-0 grid grid-cols-2 grid-rows-2 overflow-hidden rounded-xl">
+          <div class="tone-amber bg-tone-soft"></div>
+          <div class="tone-rose bg-tone-soft"></div>
+          <div class="tone-green bg-tone-soft"></div>
+          <div class="tone-blue bg-tone-soft"></div>
+        </div>
         <div class="absolute inset-x-0 top-1/2 border-t border-dashed border-border"></div>
         <div class="absolute inset-y-0 left-1/2 border-l border-dashed border-border"></div>
-        <span class="absolute top-1/4 left-1/4 -translate-1/2">Anxious</span>
-        <span class="absolute top-1/4 left-3/4 -translate-1/2">Fearful</span>
-        <span class="absolute top-3/4 left-1/4 -translate-1/2">Secure</span>
-        <span class="absolute top-3/4 left-3/4 -translate-1/2">Avoidant</span>
-        <span id="attachment-dot" class="absolute size-4 -translate-x-1/2 translate-y-1/2 rounded-full bg-accent ring-4 ring-accent-soft"></span>
+        <span class="tone-amber absolute top-1/4 left-1/4 -translate-1/2 text-tone">Anxious</span>
+        <span class="tone-rose absolute top-1/4 left-3/4 -translate-1/2 text-tone">Fearful</span>
+        <span class="tone-green absolute top-3/4 left-1/4 -translate-1/2 text-tone">Secure</span>
+        <span class="tone-blue absolute top-3/4 left-3/4 -translate-1/2 text-tone">Avoidant</span>
+        <span id="attachment-dot" class="absolute size-4 -translate-x-1/2 translate-y-1/2 rounded-full bg-fg ring-4 ring-surface"></span>
       </div>
       <figcaption class="mt-2 text-center text-sm text-muted">
         Left to right: avoidance from low to high. Bottom to top: anxiety from low to high.

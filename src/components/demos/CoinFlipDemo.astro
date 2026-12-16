@@ -1,0 +1,97 @@
+---
+// Coin-flip simulator for the gambler's fallacy article. The article holds the mount point:
+//   <div data-demo="coin-flip" class="not-prose"></div>
+// It flips a fair virtual coin many times, finds every run of five heads in a row and reports what
+// the very next flip was. All flips come from one long sequence, so the share is not affected by the
+// short-sequence bias described by Miller and Sanjurjo (2018).
+---
+
+<script>
+  const STREAK = 5;
+
+  function el<K extends keyof HTMLElementTagNameMap>(tag: K, className = '', text = ''): HTMLElementTagNameMap[K] {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  }
+
+  /** Fair coin flips from the browser's cryptographic random source: true is heads. */
+  function flips(count: number): boolean[] {
+    const bytes = new Uint8Array(count);
+    for (let offset = 0; offset < count; offset += 65536) crypto.getRandomValues(bytes.subarray(offset, offset + 65536));
+    return Array.from(bytes, (b) => (b & 1) === 1);
+  }
+
+  const fmt = (n: number) => n.toLocaleString('en-US');
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-demo="coin-flip"]')) {
+    const box = el('div', 'rounded-xl border border-border bg-surface p-5');
+    const intro = el(
+      'p',
+      'text-base leading-7',
+      `Pick a number of flips. The simulator flips a fair virtual coin, finds every time it landed heads ${STREAK} times in a row, and counts what came up on the very next flip.`,
+    );
+    const controls = el('div', 'mt-4 flex flex-wrap gap-2');
+    const output = el('div', 'mt-4 text-base leading-7');
+    output.setAttribute('aria-live', 'polite');
+
+    for (const count of [1000, 10000, 100000]) {
+      const button = el('button', 'rounded-lg border border-border px-4 py-2 font-semibold text-fg hover:border-accent', `Flip ${fmt(count)} coins`);
+      button.type = 'button';
+      button.addEventListener('click', () => run(count));
+      controls.append(button);
+    }
+
+    box.append(intro, controls, output);
+    root.replaceChildren(box);
+
+    function run(count: number) {
+      const seq = flips(count);
+      let streak = 0;
+      let after = 0;
+      let headsAfter = 0;
+      let longest = 0;
+      let current = 0;
+      for (let i = 0; i < seq.length; i++) {
+        if (streak >= STREAK) {
+          after += 1;
+          if (seq[i]) headsAfter += 1;
+        }
+        streak = seq[i] ? streak + 1 : 0;
+        current = i > 0 && seq[i] === seq[i - 1] ? current + 1 : 1;
+        longest = Math.max(longest, current);
+      }
+      const heads = seq.filter(Boolean).length;
+      const preview = seq
+        .slice(0, 40)
+        .map((h) => (h ? 'H' : 'T'))
+        .join(' ');
+
+      const lines = [
+        el('p', '', `Heads overall: ${fmt(heads)} of ${fmt(count)} flips (${((heads / count) * 100).toFixed(1)}%). Longest streak of one side: ${longest} in a row.`),
+        el('p', 'mt-1 font-mono text-sm break-words text-muted', `First 40 flips: ${preview}`),
+      ];
+      if (after === 0) {
+        lines.push(el('p', 'mt-2', `There was no run of ${STREAK} heads this time. Try more flips.`));
+      } else {
+        const share = (headsAfter / after) * 100;
+        lines.push(
+          el(
+            'p',
+            'mt-2 font-semibold',
+            `After ${fmt(after)} runs of ${STREAK} or more heads, the next flip was heads ${fmt(headsAfter)} times (${share.toFixed(1)}%) and tails ${fmt(after - headsAfter)} times (${(100 - share).toFixed(1)}%).`,
+          ),
+          el(
+            'p',
+            'mt-1',
+            count < 100000
+              ? 'With few streaks the share can drift away from 50% by chance. Run 100,000 flips and it settles close to half and half: tails was never "due".'
+              : 'Close to half and half: after a streak, tails was never "due".',
+          ),
+        );
+      }
+      output.replaceChildren(...lines);
+    }
+  }
+</script>

@@ -1,0 +1,34 @@
+---
+// One statement with a five-point answer scale, used by the self-tests under /tools/.
+// Plain radio buttons inside a fieldset, so it works with the keyboard and screen readers.
+export interface Props {
+  number: number;
+  text: string;
+  /** Five answer labels, lowest first. */
+  scale: string[];
+  /** Short labels shown on screen. The full label stays available to screen readers. */
+  short?: string[];
+  /** Data attributes the page script reads to score the answer. */
+  data: Record<string, string | number>;
+}
+const { number, text, scale, short = scale, data } = Astro.props;
+const dataAttrs = Object.fromEntries(Object.entries(data).map(([k, v]) => [`data-${k}`, String(v)]));
+---
+
+<fieldset class="likert-item rounded-xl border border-border bg-surface p-4" {...dataAttrs}>
+  <legend class="sr-only">Statement {number}: {text}</legend>
+  <p class="font-medium text-fg" aria-hidden="true"><span class="text-muted">{number}.</span> {text}</p>
+  <div class="mt-3 grid grid-cols-5 gap-1.5">
+    {
+      scale.map((label, i) => (
+        <label class="relative block cursor-pointer">
+          <input type="radio" name={`q${number}`} value={i + 1} required class="peer sr-only" />
+          <span class="flex h-full min-h-11 items-center justify-center rounded-lg border border-border px-1 py-2 text-center text-xs leading-tight text-muted peer-checked:border-accent peer-checked:bg-accent peer-checked:font-semibold peer-checked:text-on-accent peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent hover:border-accent">
+            <span aria-hidden="true">{short[i]}</span>
+            <span class="sr-only">{label}</span>
+          </span>
+        </label>
+      ))
+    }
+  </div>
+</fieldset>

@@ -55,6 +55,8 @@ The correct answers are blue, green, red, purple, blue, red. Now try naming the 
 
 For most people, the first row is noticeably harder. When the word and the ink color clash, the word gets in the way. When they match, the task is easy.
 
+<div data-demo="stroop" class="not-prose"></div>
+
 ## Stroop's original experiments
 
 The effect is named after John Ridley Stroop, who published it in 1935 as part of his doctoral research at George Peabody College in Nashville.

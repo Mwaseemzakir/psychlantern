@@ -5,6 +5,7 @@ import { getImage, Picture } from 'astro:assets';
 import AdSlot from '../components/AdSlot.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Disclaimer from '../components/Disclaimer.astro';
+import PostDemos from '../components/demos/PostDemos.astro';
 import PostFaq from '../components/PostFaq.astro';
 import PostMeta from '../components/PostMeta.astro';
 import PostSources from '../components/PostSources.astro';
@@ -120,6 +121,7 @@ if (faq?.length) {
     <div class="article-body prose mt-8">
       <slot />
     </div>
+    <PostDemos postId={post.id} />
 
     {/* 6. FAQ */}
     {faq?.length ? <PostFaq items={faq} /> : null}

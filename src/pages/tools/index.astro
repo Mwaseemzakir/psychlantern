@@ -1,0 +1,84 @@
+---
+// Hub for the free self-tests and the interactive demos inside articles. A demo is listed only once
+// its article is live, so this page never links to a post that is still scheduled.
+import { SITE } from '../../config';
+import PageLayout from '../../layouts/PageLayout.astro';
+import { collectionJsonLd } from '../../lib/jsonld';
+import { getPosts, isScheduled, postUrl } from '../../lib/posts';
+import { DEMOS, TESTS } from '../../lib/tools';
+import { url } from '../../lib/url';
+
+const title = 'Free Psychology Tests and Interactive Tools';
+const description =
+  'Free psychology tests and demos: a Big Five personality test, an attachment style quiz and hands-on versions of classic experiments, all scored in your browser.';
+
+const demos = (await getPosts())
+  .filter((post) => DEMOS[post.id] && !post.data.draft && !isScheduled(post.data))
+  .map((post) => ({ href: postUrl(post), ...DEMOS[post.id] }));
+
+const jsonLd = [
+  collectionJsonLd({
+    name: title,
+    description,
+    path: '/tools/',
+    urls: [...TESTS.map((t) => url(t.href)), ...demos.map((d) => d.href)],
+  }),
+];
+---
+
+{/* No ads: the page is mostly a list of links, where an ad could be mistaken for one. */}
+<PageLayout title={title} description={description} ads={false} jsonLd={jsonLd}>
+  <p>
+    Short tests and hands-on demos that let you try the ideas from our articles on yourself. Every tool is free, needs no
+    sign-up, and runs entirely in your browser: your answers are never sent to {SITE.name} or anyone else.
+  </p>
+
+  <h2 id="self-tests">Self-tests</h2>
+  <ul class="not-prose mt-4 grid gap-4 sm:grid-cols-2">
+    {
+      TESTS.map((t) => (
+        <li class="rounded-xl border border-border bg-surface p-5">
+          <h3 class="text-lg font-semibold">
+            <a href={url(t.href)}>{t.title}</a>
+          </h3>
+          <p class="mt-2 text-sm leading-6 text-muted">{t.summary}</p>
+        </li>
+      ))
+    }
+  </ul>
+
+  {
+    demos.length > 0 && (
+      <>
+        <h2 id="try-classic-experiments">Try classic experiments</h2>
+        <ul class="not-prose mt-4 grid gap-4 sm:grid-cols-2">
+          {demos.map((d) => (
+            <li class="rounded-xl border border-border bg-surface p-5">
+              <h3 class="text-lg font-semibold">
+                <a href={d.href}>{d.title}</a>
+              </h3>
+              <p class="mt-2 text-sm leading-6 text-muted">{d.summary}</p>
+            </li>
+          ))}
+        </ul>
+      </>
+    )
+  }
+
+  <h2 id="how-we-build-these-tools">How we build these tools</h2>
+  <ul>
+    <li>
+      Where a well-tested public-domain questionnaire exists, we use it and name the source. The Big Five test uses items
+      from the International Personality Item Pool.
+    </li>
+    <li>
+      Where the research questionnaires are not licensed for use on a website like this one, we write our own statements
+      around the same research model and say clearly that they are not validated.
+    </li>
+    <li>
+      We do not offer tests for mental health conditions. These tools are for self-reflection and learning, not diagnosis.
+      If you are worried about your mental health, please talk to a doctor or a qualified professional, and see our
+      <a href={url('/disclaimer/#crisis')}>crisis resources</a> if you need support right away.
+    </li>
+  </ul>
+</PageLayout>

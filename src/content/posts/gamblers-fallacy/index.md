@@ -43,6 +43,10 @@ A fair coin comes up heads about half the time over many flips, so people expect
 
 The flaw is that balancing does not happen through correction. Over thousands of flips, a streak of six heads simply gets diluted by everything that comes after it. The coin never "makes up" for it.
 
+You can check this yourself with the simulator below.
+
+<div data-demo="coin-flip" class="not-prose"></div>
+
 ## What happens in real casinos
 
 Laboratory experiments show the gambler's fallacy clearly, but do real gamblers with real money fall for it? In 2005, Rachel Croson and James Sundali analyzed security video from a roulette table in a Reno, Nevada casino: 18 hours of play, 139 players and more than 24,000 bets.

@@ -98,3 +98,5 @@ That figure is often misread. It does not mean 40% of your personality comes fro
 - Answer as you usually are, not as you wish you were. Big Five tests are self-reports, so the result is only as accurate as your answers. People are not always good judges of themselves, which we cover in our article on [the Dunning-Kruger effect](post:dunning-kruger-effect).
 - Look at your scores, not just a summary label. A percentile on each trait tells you more than a single "type".
 - Treat it as a starting point. A score is a description of your tendencies, not a verdict on who you can be.
+
+Our [free Big Five personality test](/tools/big-five-personality-test/) uses the IPIP's 50-item version, scores you on all five traits and runs entirely in your browser.

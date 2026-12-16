@@ -1,0 +1,279 @@
+---
+// Attachment style self-check: twelve original statements scored on the two research dimensions,
+// attachment anxiety and attachment avoidance. Not a validated questionnaire, and the page says so.
+// Scoring runs in the browser; answers never leave the visitor's device.
+import LikertItem from '../../components/LikertItem.astro';
+import PostFaq from '../../components/PostFaq.astro';
+import PostSources from '../../components/PostSources.astro';
+import { SITE } from '../../config';
+import PageLayout from '../../layouts/PageLayout.astro';
+import { absoluteUrl, url } from '../../lib/url';
+import { AGREE_SCALE, ATTACHMENT_ITEMS } from '../../lib/tools';
+
+const title = 'Attachment Style Quiz: Anxiety and Avoidance';
+const description =
+  'A free 12-question attachment style quiz that scores attachment anxiety and avoidance, the two dimensions researchers use, and shows where you fall on the map.';
+const path = '/tools/attachment-style-quiz/';
+
+const styles = {
+  secure: {
+    name: 'Secure',
+    text: 'Your answers fall in the low anxiety, low avoidance corner. People here tend to be comfortable with closeness and with independence, and do not spend much energy worrying about rejection.',
+  },
+  anxious: {
+    name: 'Anxious',
+    text: 'Your answers fall in the high anxiety, low avoidance corner. People here tend to want a lot of closeness and to worry about whether others really care or might leave.',
+  },
+  avoidant: {
+    name: 'Avoidant',
+    text: 'Your answers fall in the low anxiety, high avoidance corner. People here tend to value independence and to feel uneasy when others get very close or depend on them.',
+  },
+  fearful: {
+    name: 'Fearful',
+    text: 'Your answers fall in the high anxiety, high avoidance corner. People here tend to want closeness but also fear being hurt by it, so they may move toward others and then pull back.',
+  },
+};
+
+const faq = [
+  {
+    question: 'Is this a scientific attachment style test?',
+    answer:
+      'It follows the scientific model, scoring the two dimensions that research questionnaires use, but the statements were written by PsychLantern and have not been validated in a study. Use it for reflection, not as a measurement.',
+  },
+  {
+    question: 'What is the most common attachment style?',
+    answer:
+      'Secure. In a nationally representative survey of American adults, 59% described themselves as secure, 25% as avoidant and 11% as anxious.',
+  },
+  {
+    question: 'Can my attachment style change?',
+    answer:
+      'Yes, to a degree. Research finds that attachment security is only moderately stable over time, which leaves room for later relationships and experiences to change it.',
+  },
+  {
+    question: 'Do you store my answers?',
+    answer: 'No. The quiz is scored by your own browser. Your answers are not sent to us or anyone else.',
+  },
+];
+
+const sources = [
+  { title: 'APA Dictionary of Psychology. Attachment style. American Psychological Association.', url: 'https://dictionary.apa.org/attachment-style' },
+  { title: 'Fraley, Waller and Brennan (2000). An item response theory analysis of self-report measures of adult attachment. Journal of Personality and Social Psychology, 78(2), 350 to 365.', url: 'https://doi.org/10.1037/0022-3514.78.2.350' },
+  { title: 'Mickelson, Kessler and Shaver (1997). Adult attachment in a nationally representative sample. Journal of Personality and Social Psychology, 73(5), 1092 to 1106.', url: 'https://doi.org/10.1037/0022-3514.73.5.1092' },
+  { title: 'Fraley (2002). Attachment Stability From Infancy to Adulthood: Meta-Analysis and Dynamic Modeling of Developmental Mechanisms. Personality and Social Psychology Review, 6(2), 123 to 151.', url: 'https://doi.org/10.1207/S15327957PSPR0602_03' },
+];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: title,
+    description,
+    url: absoluteUrl(path),
+    inLanguage: SITE.lang,
+    isPartOf: { '@type': 'WebSite', name: SITE.name, url: absoluteUrl('/') },
+    about: { '@type': 'Thing', name: 'Attachment style' },
+    isAccessibleForFree: true,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })),
+  },
+];
+
+const short = ['Strongly disagree', 'Disagree', 'Neutral', 'Agree', 'Strongly agree'];
+---
+
+<PageLayout title={title} description={description} parents={[{ label: 'Free tests', href: '/tools/' }]} jsonLd={jsonLd}>
+  <p>
+    Your attachment style is the way you tend to relate to people in close relationships: how comfortable you are depending
+    on others, and how much you worry about being rejected. Most quizzes give you one label. Researchers usually measure two
+    things instead, attachment anxiety and attachment avoidance, and this quiz does the same.
+  </p>
+  <p>
+    Answer the 12 statements below with your close relationships in mind: a partner if you have one, or close friends and
+    family. Your answers are scored in your browser and are never sent anywhere. For the full background, read
+    <a href={url('/relationships/attachment-styles/')}>attachment styles explained</a>.
+  </p>
+
+  <h2 id="take-the-quiz">Take the quiz</h2>
+  <noscript>
+    <p><strong>This quiz needs JavaScript to calculate your scores.</strong> Please turn it on and reload the page.</p>
+  </noscript>
+
+  <form id="attachment-form" class="not-prose mt-4 space-y-3" autocomplete="off" novalidate>
+    {
+      ATTACHMENT_ITEMS.map((item, i) => (
+        <LikertItem number={i + 1} text={item.text} scale={AGREE_SCALE} short={short} data={{ dimension: item.dimension, key: item.key }} />
+      ))
+    }
+    <div class="pt-3">
+      <p id="attachment-progress" class="text-sm text-muted" aria-live="polite">0 of {ATTACHMENT_ITEMS.length} answered</p>
+      <p id="attachment-error" class="mt-2 hidden text-sm font-semibold text-accent-strong" role="alert"></p>
+      <button type="submit" class="mt-3 w-full rounded-lg bg-accent px-5 py-3 font-semibold text-on-accent hover:bg-accent-strong sm:w-auto">
+        See my results
+      </button>
+    </div>
+  </form>
+
+  <section id="attachment-results" class="not-prose mt-10 hidden" aria-labelledby="attachment-results-title" tabindex="-1" data-styles={JSON.stringify(styles)}>
+    <h2 id="attachment-results-title" class="text-2xl font-bold">Your results</h2>
+    <dl class="mt-4 grid grid-cols-2 gap-3">
+      <div class="rounded-xl border border-border bg-surface p-4">
+        <dt class="text-sm text-muted">Attachment anxiety</dt>
+        <dd id="result-anxiety" class="mt-1 text-2xl font-bold tabular-nums"></dd>
+      </div>
+      <div class="rounded-xl border border-border bg-surface p-4">
+        <dt class="text-sm text-muted">Attachment avoidance</dt>
+        <dd id="result-avoidance" class="mt-1 text-2xl font-bold tabular-nums"></dd>
+      </div>
+    </dl>
+
+    <figure class="mt-6">
+      <div id="attachment-map" class="relative mx-auto aspect-square w-full max-w-sm rounded-xl border border-border bg-surface text-xs font-semibold text-muted" role="img">
+        <div class="absolute inset-x-0 top-1/2 border-t border-dashed border-border"></div>
+        <div class="absolute inset-y-0 left-1/2 border-l border-dashed border-border"></div>
+        <span class="absolute top-1/4 left-1/4 -translate-1/2">Anxious</span>
+        <span class="absolute top-1/4 left-3/4 -translate-1/2">Fearful</span>
+        <span class="absolute top-3/4 left-1/4 -translate-1/2">Secure</span>
+        <span class="absolute top-3/4 left-3/4 -translate-1/2">Avoidant</span>
+        <span id="attachment-dot" class="absolute size-4 -translate-x-1/2 translate-y-1/2 rounded-full bg-accent ring-4 ring-accent-soft"></span>
+      </div>
+      <figcaption class="mt-2 text-center text-sm text-muted">
+        Left to right: avoidance from low to high. Bottom to top: anxiety from low to high.
+      </figcaption>
+    </figure>
+
+    <h3 id="attachment-style-name" class="mt-6 text-xl font-semibold"></h3>
+    <p id="attachment-style-text" class="mt-2 text-base leading-7"></p>
+    <p id="attachment-middle-note" class="mt-2 hidden text-base leading-7">
+      Both of your scores are close to the middle, so a small change in a few answers could move you into a different
+      corner. The two scores tell you more than the label.
+    </p>
+    <button id="attachment-retake" type="button" class="mt-8 rounded-lg border border-border px-4 py-2 text-sm font-semibold hover:border-accent">
+      Clear my answers and start again
+    </button>
+  </section>
+
+  <h2 id="how-the-quiz-works">How the quiz works</h2>
+  <p>
+    Six statements measure attachment anxiety: how much you worry about rejection and whether people really care about you.
+    The other six measure attachment avoidance: how uncomfortable you are with closeness and with depending on others. A
+    few statements are worded the other way round, so agreeing with them lowers the score. Each score runs from 0 to 100.
+  </p>
+  <p>
+    The four styles are the corners of this two-way map. Low anxiety and low avoidance is secure. High anxiety and low
+    avoidance is anxious. Low anxiety and high avoidance is avoidant. High on both is fearful. The quiz places the line
+    between low and high at the halfway point of each scale. That line is a simple rule for this quiz, not a cutoff from
+    research, which is one more reason to look at your two scores rather than only the label.
+  </p>
+
+  <h2 id="what-this-quiz-can-and-cannot-tell-you">What this quiz can and cannot tell you</h2>
+  <ul>
+    <li>
+      It can help you notice a pattern, such as worrying when someone is slow to reply or wanting space when things get
+      serious.
+    </li>
+    <li>
+      It is not a validated questionnaire. The statements were written by {SITE.name} to follow the research model, and
+      they have not been tested in a study. Validated scales, such as the Experiences in Close Relationships questionnaires,
+      are used in research.
+    </li>
+    <li>It is not a diagnosis. Insecure attachment styles are common and are not a mental health condition.</li>
+    <li>
+      It describes you, not a partner. Using a label to explain someone else's behavior can end a conversation that should
+      continue.
+    </li>
+  </ul>
+  <p>
+    If relationship patterns are causing you real distress, a therapist who works with couples or with attachment can help.
+    For a related pattern in arguments, see our guide to
+    <a href={url('/relationships/gottman-four-horsemen/')}>the four horsemen of relationship conflict</a>.
+  </p>
+
+  <div class="not-prose">
+    <PostFaq items={faq} />
+    <PostSources sources={sources} />
+  </div>
+
+  <p class="mt-10 text-sm text-muted">
+    More free tools: <a href={url('/tools/big-five-personality-test/')}>Big Five personality test</a> and the
+    <a href={url('/tools/')}>full list of free psychology tests</a>. This page is for general education, not diagnosis. See
+    our <a href={url('/disclaimer/')}>Disclaimer</a>, and our <a href={url('/disclaimer/#crisis')}>crisis resources</a> if you
+    need support right away.
+  </p>
+</PageLayout>
+
+<script>
+  import { toPercent } from '../../lib/tools';
+
+  type Style = { name: string; text: string };
+
+  const form = document.getElementById('attachment-form') as HTMLFormElement | null;
+  const results = document.getElementById('attachment-results') as HTMLElement | null;
+  if (form && results) {
+    const items = [...form.querySelectorAll<HTMLFieldSetElement>('.likert-item')];
+    const progress = document.getElementById('attachment-progress')!;
+    const error = document.getElementById('attachment-error')!;
+    const styles: Record<string, Style> = JSON.parse(results.dataset.styles ?? '{}');
+
+    const answerOf = (fs: HTMLFieldSetElement) => Number(fs.querySelector<HTMLInputElement>('input:checked')?.value ?? 0);
+    const updateProgress = () => {
+      progress.textContent = `${items.filter((fs) => answerOf(fs) > 0).length} of ${items.length} answered`;
+    };
+    form.addEventListener('change', updateProgress);
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const missing = items.find((fs) => answerOf(fs) === 0);
+      if (missing) {
+        const left = items.filter((fs) => answerOf(fs) === 0).length;
+        error.textContent = `Please answer every statement first. ${left} still ${left === 1 ? 'needs' : 'need'} an answer.`;
+        error.classList.remove('hidden');
+        missing.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        missing.querySelector('input')?.focus({ preventScroll: true });
+        return;
+      }
+      error.classList.add('hidden');
+
+      const totals = { anxiety: { sum: 0, count: 0 }, avoidance: { sum: 0, count: 0 } };
+      for (const fs of items) {
+        const dim = fs.dataset.dimension as keyof typeof totals;
+        const answer = answerOf(fs);
+        totals[dim].sum += fs.dataset.key === '-1' ? 6 - answer : answer;
+        totals[dim].count += 1;
+      }
+      const anxiety = toPercent(totals.anxiety.sum, totals.anxiety.count);
+      const avoidance = toPercent(totals.avoidance.sum, totals.avoidance.count);
+      const key = anxiety >= 50 ? (avoidance >= 50 ? 'fearful' : 'anxious') : avoidance >= 50 ? 'avoidant' : 'secure';
+      const style = styles[key];
+
+      document.getElementById('result-anxiety')!.textContent = `${anxiety} / 100`;
+      document.getElementById('result-avoidance')!.textContent = `${avoidance} / 100`;
+      const dot = document.getElementById('attachment-dot')!;
+      // Keep the dot inside the square at the extremes.
+      const inside = (v: number) => 5 + v * 0.9;
+      dot.style.left = `${inside(avoidance)}%`;
+      dot.style.bottom = `${inside(anxiety)}%`;
+      document
+        .getElementById('attachment-map')!
+        .setAttribute('aria-label', `Map of attachment styles. Your point: anxiety ${anxiety}, avoidance ${avoidance}, in the ${style.name.toLowerCase()} corner.`);
+      document.getElementById('attachment-style-name')!.textContent = `Closest style: ${style.name}`;
+      document.getElementById('attachment-style-text')!.textContent = style.text;
+      const nearMiddle = Math.abs(anxiety - 50) <= 10 && Math.abs(avoidance - 50) <= 10;
+      document.getElementById('attachment-middle-note')!.classList.toggle('hidden', !nearMiddle);
+
+      results.classList.remove('hidden');
+      results.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      results.focus({ preventScroll: true });
+    });
+
+    document.getElementById('attachment-retake')?.addEventListener('click', () => {
+      form.reset();
+      updateProgress();
+      results.classList.add('hidden');
+      form.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
+</script>

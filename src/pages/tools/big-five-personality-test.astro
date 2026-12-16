@@ -1,0 +1,259 @@
+---
+// Free Big Five test built on the public-domain 50-item IPIP markers. Scoring runs in the browser;
+// answers never leave the visitor's device.
+import LikertItem from '../../components/LikertItem.astro';
+import PostFaq from '../../components/PostFaq.astro';
+import PostSources from '../../components/PostSources.astro';
+import { SITE } from '../../config';
+import PageLayout from '../../layouts/PageLayout.astro';
+import { absoluteUrl, url } from '../../lib/url';
+import { BIG_FIVE_ITEMS, BIG_FIVE_SCALE, TRAITS } from '../../lib/tools';
+
+const title = 'Free Big Five Personality Test (50 Questions)';
+const description =
+  'Take a free 50-question Big Five personality test built on public-domain IPIP items and see your scores for openness, conscientiousness, extraversion and more.';
+const path = '/tools/big-five-personality-test/';
+
+const faq = [
+  {
+    question: 'How accurate is this Big Five test?',
+    answer:
+      'The 50 statements come from the International Personality Item Pool, whose Big Five markers were built to measure the same five factors as well-known commercial questionnaires. Any self-report test depends on answering honestly, and your scores can shift a little from one day to the next, so treat the result as a useful picture rather than an exact measurement.',
+  },
+  {
+    question: 'Is a score in the middle bad?',
+    answer:
+      'No. Each trait is a scale, and most people land somewhere in the middle on most of them. A middle score simply means you show both sides of the trait depending on the situation.',
+  },
+  {
+    question: 'Do you store my answers?',
+    answer:
+      'No. The test is scored by your own browser. Your answers are not sent to us or anyone else, and they disappear when you leave or reload the page.',
+  },
+  {
+    question: 'Is the Big Five the same as the Myers-Briggs (MBTI)?',
+    answer:
+      'No. The MBTI sorts people into 16 types, while the Big Five gives a score on five separate scales. Research has found that four MBTI scales overlap with four of the Big Five traits, but scores are spread along a range rather than falling into distinct types.',
+  },
+];
+
+const sources = [
+  { title: 'International Personality Item Pool (IPIP). A scientific collaboratory for the development of advanced measures of personality traits and other individual differences.', url: 'https://ipip.ori.org/' },
+  { title: 'IPIP. The 50-item IPIP representation of Goldberg (1992) markers for the Big-Five factor structure.', url: 'https://ipip.ori.org/New_IPIP-50-item-scale.htm' },
+  { title: 'Goldberg (1992). The development of markers for the Big-Five factor structure. Psychological Assessment, 4(1), 26 to 42.', url: 'https://doi.org/10.1037/1040-3590.4.1.26' },
+  { title: 'APA Dictionary of Psychology. Big Five personality model. American Psychological Association.', url: 'https://dictionary.apa.org/big-five-personality-model' },
+];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: title,
+    description,
+    url: absoluteUrl(path),
+    inLanguage: SITE.lang,
+    isPartOf: { '@type': 'WebSite', name: SITE.name, url: absoluteUrl('/') },
+    about: { '@type': 'Thing', name: 'Big Five personality traits', sameAs: 'https://en.wikipedia.org/wiki/Big_Five_personality_traits' },
+    isAccessibleForFree: true,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })),
+  },
+];
+
+const short = ['Very inaccurate', 'Inaccurate', 'Neutral', 'Accurate', 'Very accurate'];
+const traitData = JSON.stringify(TRAITS);
+---
+
+<PageLayout title={title} description={description} parents={[{ label: 'Free tests', href: '/tools/' }]} jsonLd={jsonLd}>
+  <p>
+    The Big Five is the model most personality psychologists use to describe how people differ. This free test gives you a
+    score on each of its five traits: openness to experience, conscientiousness, extraversion, agreeableness and
+    neuroticism. If you want the background first, read our guide to
+    <a href={url('/personality/big-five-personality-traits/')}>the Big Five personality traits explained</a>.
+  </p>
+  <p>
+    There are 50 short statements. For each one, choose how accurately it describes you as you generally are now, not as
+    you wish to be. Your answers are scored in your browser and are never sent anywhere.
+  </p>
+
+  <h2 id="take-the-test">Take the test</h2>
+  <noscript>
+    <p><strong>This test needs JavaScript to calculate your scores.</strong> Please turn it on and reload the page.</p>
+  </noscript>
+
+  <form id="big-five-form" class="not-prose mt-4 space-y-3" autocomplete="off" novalidate>
+    {
+      BIG_FIVE_ITEMS.map((item, i) => (
+        <LikertItem number={i + 1} text={item.text} scale={BIG_FIVE_SCALE} short={short} data={{ trait: item.trait, key: item.key }} />
+      ))
+    }
+    <div class="pt-3">
+      <p id="big-five-progress" class="text-sm text-muted" aria-live="polite">0 of {BIG_FIVE_ITEMS.length} answered</p>
+      <p id="big-five-error" class="mt-2 hidden text-sm font-semibold text-accent-strong" role="alert"></p>
+      <button type="submit" class="mt-3 w-full rounded-lg bg-accent px-5 py-3 font-semibold text-on-accent hover:bg-accent-strong sm:w-auto">
+        See my results
+      </button>
+    </div>
+  </form>
+
+  <section id="big-five-results" class="not-prose mt-10 hidden" aria-labelledby="results-title" tabindex="-1" data-traits={traitData}>
+    <h2 id="results-title" class="text-2xl font-bold">Your results</h2>
+    <p class="mt-2 text-sm text-muted">
+      Each bar shows where your answers put you between the lowest possible score (0) and the highest (100). It is not a
+      comparison with other people.
+    </p>
+    <ol id="big-five-bars" class="mt-6 space-y-6"></ol>
+    <button id="big-five-retake" type="button" class="mt-8 rounded-lg border border-border px-4 py-2 text-sm font-semibold hover:border-accent">
+      Clear my answers and start again
+    </button>
+  </section>
+
+  <h2 id="how-to-read-your-scores">How to read your scores</h2>
+  <p>
+    Each trait is measured by ten statements. Some are worded so that agreeing raises the score and some so that agreeing
+    lowers it, which stops a habit of always agreeing from pushing every score up. Your answers are added up and shown on a
+    scale from 0 to 100.
+  </p>
+  <ul>
+    <li>A score below about 35 means most of your answers leaned toward the low end of the trait.</li>
+    <li>A score from about 35 to 65 means your answers were mixed or near the middle, which is where most people land.</li>
+    <li>A score above about 65 means most of your answers leaned toward the high end.</li>
+  </ul>
+  <p>
+    These bands describe your own answers. They are not percentiles, so a score of 70 does not mean you scored higher than
+    70% of people. Neither end of any trait is better than the other: each comes with strengths and trade-offs.
+  </p>
+
+  <h2 id="what-the-five-traits-measure">What the five traits measure</h2>
+  <ul>
+    <li>Openness to experience: curiosity, imagination and interest in ideas and new experiences.</li>
+    <li>Conscientiousness: organization, self-discipline and follow-through.</li>
+    <li>
+      Extraversion: sociability and how much energy you get from being around people. Our article on
+      <a href={url('/personality/introvert-vs-extrovert/')}>introverts and extroverts</a> covers this trait in depth.
+    </li>
+    <li>Agreeableness: warmth, trust and cooperation with others.</li>
+    <li>Neuroticism: how strongly you tend to feel stress, worry and changes in mood.</li>
+  </ul>
+
+  <h2 id="about-this-test">About this test</h2>
+  <p>
+    The statements are the 50-item International Personality Item Pool (IPIP) version of Lewis Goldberg's markers for the
+    Big Five. The IPIP is a public-domain collection of personality items run by researchers, and its items can be used for
+    any purpose without permission or a fee. We made two small changes: each statement starts with "I", and the fourth
+    trait is scored as neuroticism rather than its opposite, emotional stability, to match our article. The IPIP calls the
+    fifth trait intellect or imagination; we use the more common name, openness to experience.
+  </p>
+  <p>
+    This is a self-report questionnaire for personal insight and learning. It is not a clinical assessment, and it should
+    not be used to make decisions about hiring, health or anyone else.
+  </p>
+
+  <div class="not-prose">
+    <PostFaq items={faq} />
+    <PostSources sources={sources} />
+  </div>
+
+  <p class="mt-10 text-sm text-muted">
+    More free tools: <a href={url('/tools/attachment-style-quiz/')}>attachment style quiz</a> and the
+    <a href={url('/tools/')}>full list of free psychology tests</a>. This page is for general education, not diagnosis. See our
+    <a href={url('/disclaimer/')}>Disclaimer</a>, and our <a href={url('/disclaimer/#crisis')}>crisis resources</a> if you need
+    support right away.
+  </p>
+</PageLayout>
+
+<script>
+  import { toPercent } from '../../lib/tools';
+
+  type Trait = { id: string; name: string; low: string; middle: string; high: string };
+
+  const form = document.getElementById('big-five-form') as HTMLFormElement | null;
+  const results = document.getElementById('big-five-results') as HTMLElement | null;
+  if (form && results) {
+    const items = [...form.querySelectorAll<HTMLFieldSetElement>('.likert-item')];
+    const progress = document.getElementById('big-five-progress')!;
+    const error = document.getElementById('big-five-error')!;
+    const bars = document.getElementById('big-five-bars')!;
+    const traits: Trait[] = JSON.parse(results.dataset.traits ?? '[]');
+
+    const answerOf = (fs: HTMLFieldSetElement) => Number(fs.querySelector<HTMLInputElement>('input:checked')?.value ?? 0);
+    const updateProgress = () => {
+      progress.textContent = `${items.filter((fs) => answerOf(fs) > 0).length} of ${items.length} answered`;
+    };
+    form.addEventListener('change', updateProgress);
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const missing = items.find((fs) => answerOf(fs) === 0);
+      if (missing) {
+        const left = items.filter((fs) => answerOf(fs) === 0).length;
+        error.textContent = `Please answer every statement first. ${left} still ${left === 1 ? 'needs' : 'need'} an answer.`;
+        error.classList.remove('hidden');
+        missing.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        missing.querySelector('input')?.focus({ preventScroll: true });
+        return;
+      }
+      error.classList.add('hidden');
+
+      const sums = new Map<string, { sum: number; count: number }>();
+      for (const fs of items) {
+        const trait = fs.dataset.trait!;
+        const answer = answerOf(fs);
+        const scored = fs.dataset.key === '-1' ? 6 - answer : answer;
+        const entry = sums.get(trait) ?? { sum: 0, count: 0 };
+        entry.sum += scored;
+        entry.count += 1;
+        sums.set(trait, entry);
+      }
+
+      bars.replaceChildren(
+        ...traits.map((trait) => {
+          const { sum, count } = sums.get(trait.id)!;
+          const pct = toPercent(sum, count);
+          const band = pct < 35 ? 'low' : pct > 65 ? 'high' : 'middle';
+          const li = document.createElement('li');
+          const head = document.createElement('div');
+          head.className = 'flex items-baseline justify-between gap-4';
+          const name = document.createElement('h3');
+          name.className = 'text-lg font-semibold';
+          name.textContent = trait.name;
+          const score = document.createElement('span');
+          score.className = 'font-semibold tabular-nums';
+          score.textContent = `${pct} / 100`;
+          head.append(name, score);
+          const track = document.createElement('div');
+          track.className = 'mt-2 h-3 overflow-hidden rounded-full bg-accent-soft';
+          track.setAttribute('role', 'img');
+          track.setAttribute('aria-label', `${trait.name}: ${pct} out of 100`);
+          const fill = document.createElement('div');
+          fill.className = 'h-full rounded-full bg-accent';
+          fill.style.width = `${Math.max(pct, 2)}%`;
+          track.append(fill);
+          const text = document.createElement('p');
+          text.className = 'mt-2 text-base leading-7';
+          text.textContent =
+            band === 'low'
+              ? trait.low
+              : band === 'high'
+                ? trait.high
+                : trait.middle;
+          li.append(head, track, text);
+          return li;
+        }),
+      );
+      results.classList.remove('hidden');
+      results.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      results.focus({ preventScroll: true });
+    });
+
+    document.getElementById('big-five-retake')?.addEventListener('click', () => {
+      form.reset();
+      updateProgress();
+      results.classList.add('hidden');
+      form.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
+</script>

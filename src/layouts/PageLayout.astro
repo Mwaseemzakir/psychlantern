@@ -14,9 +14,11 @@ export interface Props {
   updated?: string;
   /** Extra structured data, added after the breadcrumbs. */
   jsonLd?: Record<string, unknown>[];
+  /** Crumbs between Home and this page, for pages inside a section such as /tools/. */
+  parents?: { label: string; href: string }[];
 }
-const { title, description, ads = true, updated, jsonLd: extraJsonLd = [] } = Astro.props;
-const crumbs = [{ label: 'Home', href: '/' }, { label: title }];
+const { title, description, ads = true, updated, jsonLd: extraJsonLd = [], parents = [] } = Astro.props;
+const crumbs = [{ label: 'Home', href: '/' }, ...parents, { label: title }];
 // Path without the base path: absoluteUrl() inside breadcrumbJsonLd adds it back.
 const pathname = Astro.url.pathname;
 const path = BASE && pathname.startsWith(`${BASE}/`) ? pathname.slice(BASE.length) : pathname;

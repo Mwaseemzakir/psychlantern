@@ -1,0 +1,142 @@
+---
+// Timed Stroop demo. The article holds the mount point:
+//   <div data-demo="stroop" class="not-prose"></div>
+// Readers without JavaScript still get the static word rows written in the article.
+---
+
+<script>
+  const COLORS = [
+    { name: 'red', hex: '#ef4444' },
+    { name: 'blue', hex: '#3b82f6' },
+    { name: 'green', hex: '#22c55e' },
+    { name: 'purple', hex: '#a855f7' },
+  ];
+  const TRIALS = 10;
+
+  function el<K extends keyof HTMLElementTagNameMap>(tag: K, className = '', text = ''): HTMLElementTagNameMap[K] {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  }
+
+  function pick<T>(list: T[], not?: T): T {
+    const options = not === undefined ? list : list.filter((x) => x !== not);
+    return options[Math.floor(Math.random() * options.length)];
+  }
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-demo="stroop"]')) {
+    const box = el('div', 'rounded-xl border border-border bg-surface p-5');
+    const intro = el(
+      'p',
+      'text-base leading-7',
+      `Time yourself. In each round, click the button for the ink color of the word, or press keys 1 to 4. Round one has ${TRIALS} words whose color matches the word. Round two has ${TRIALS} words whose color clashes with it.`,
+    );
+    const stage = el('div', 'mt-4 flex min-h-28 items-center justify-center rounded-lg bg-bg');
+    const word = el('span', 'text-4xl font-extrabold tracking-wide select-none');
+    word.setAttribute('aria-live', 'polite');
+    stage.append(word);
+    const buttons = el('div', 'mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4');
+    const status = el('p', 'mt-4 text-sm text-muted');
+    status.setAttribute('aria-live', 'polite');
+    const start = el('button', 'mt-4 rounded-lg bg-accent px-5 py-3 font-semibold text-on-accent hover:bg-accent-strong', 'Start round one');
+    start.type = 'button';
+    const summary = el('div', 'mt-4 hidden text-base leading-7');
+
+    const colorButtons = COLORS.map((c, i) => {
+      const b = el('button', 'rounded-lg border border-border px-3 py-3 font-semibold text-fg hover:border-accent disabled:opacity-50', `${i + 1}. ${c.name}`);
+      b.type = 'button';
+      b.disabled = true;
+      b.addEventListener('click', () => answer(c));
+      buttons.append(b);
+      return b;
+    });
+
+    box.append(intro, stage, buttons, status, start, summary);
+    root.replaceChildren(box);
+
+    let round = 0;
+    let trial = 0;
+    let ink = COLORS[0];
+    let shownAt = 0;
+    let errors = 0;
+    const times: number[][] = [[], []];
+    const mistakes = [0, 0];
+
+    function next() {
+      const text = pick(COLORS);
+      ink = round === 0 ? text : pick(COLORS, text);
+      word.textContent = text.name.toUpperCase();
+      word.style.color = ink.hex;
+      status.textContent = `Round ${round + 1}, word ${trial + 1} of ${TRIALS}`;
+      shownAt = performance.now();
+    }
+
+    function answer(choice: (typeof COLORS)[number]) {
+      if (!shownAt) return;
+      if (choice !== ink) {
+        errors += 1;
+        status.textContent = `Not quite: that ink is ${ink.name}. Try again.`;
+        return;
+      }
+      times[round].push(performance.now() - shownAt);
+      mistakes[round] = errors;
+      trial += 1;
+      if (trial < TRIALS) return next();
+      finishRound();
+    }
+
+    function finishRound() {
+      shownAt = 0;
+      word.textContent = '';
+      colorButtons.forEach((b) => (b.disabled = true));
+      if (round === 0) {
+        round = 1;
+        trial = 0;
+        errors = 0;
+        status.textContent = 'Round one done. Ready for the clashing colors?';
+        start.textContent = 'Start round two';
+        start.hidden = false;
+        return;
+      }
+      const avg = times.map((t) => t.reduce((a, b) => a + b, 0) / t.length / 1000);
+      const diff = avg[1] - avg[0];
+      summary.replaceChildren(
+        el('p', '', `Matching colors: ${avg[0].toFixed(2)} seconds per word, ${mistakes[0]} wrong ${mistakes[0] === 1 ? 'click' : 'clicks'}.`),
+        el('p', '', `Clashing colors: ${avg[1].toFixed(2)} seconds per word, ${mistakes[1]} wrong ${mistakes[1] === 1 ? 'click' : 'clicks'}.`),
+        el(
+          'p',
+          'mt-2 font-semibold',
+          diff > 0
+            ? `You were ${diff.toFixed(2)} seconds slower per word when the word and the ink clashed. That delay is the Stroop effect.`
+            : 'You were not slower on the clashing round this time. Clicking adds time of its own, which can hide the effect, so try again and go as fast as you can.',
+        ),
+      );
+      summary.classList.remove('hidden');
+      status.textContent = 'Done.';
+      start.textContent = 'Try again';
+      start.hidden = false;
+      round = 0;
+      trial = 0;
+      errors = 0;
+      times[0] = [];
+      times[1] = [];
+    }
+
+    start.addEventListener('click', () => {
+      start.hidden = true;
+      if (round === 0) summary.classList.add('hidden');
+      colorButtons.forEach((b) => (b.disabled = false));
+      next();
+      colorButtons[0].focus();
+    });
+
+    box.addEventListener('keydown', (event) => {
+      const index = Number(event.key) - 1;
+      if (shownAt && index >= 0 && index < COLORS.length) {
+        event.preventDefault();
+        answer(COLORS[index]);
+      }
+    });
+  }
+</script>

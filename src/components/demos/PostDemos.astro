@@ -1,0 +1,16 @@
+---
+// Interactive demos for specific articles. Each demo mounts into a placeholder written in the
+// article's Markdown (for example <div data-demo="stroop" class="not-prose"></div>), so it appears
+// inside the section it belongs to. Only the article that uses a demo loads its script.
+import CoinFlipDemo from './CoinFlipDemo.astro';
+import StroopDemo from './StroopDemo.astro';
+
+export interface Props {
+  postId: string;
+}
+
+const { postId } = Astro.props;
+---
+
+{postId === 'stroop-effect' && <StroopDemo />}
+{postId === 'gamblers-fallacy' && <CoinFlipDemo />}

@@ -83,4 +83,4 @@ Stretching outside your comfort zone can feel good, but forcing yourself to act 
 - If you are in the middle, use your flexibility. Grant's research suggests the ability to switch between talking and listening is a real strength.
 - At work, remember that being the loudest in the room is not the same as being the most effective.
 
-Whatever your score, it describes a tendency, not a limit. If you are curious where you fall, look for a Big Five test that gives you a score on extraversion rather than a single label.
+Whatever your score, it describes a tendency, not a limit. If you are curious where you fall, try our [free Big Five personality test](/tools/big-five-personality-test/), which gives you a score on extraversion rather than a single label.

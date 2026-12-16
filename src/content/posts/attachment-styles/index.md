@@ -66,7 +66,7 @@ Quizzes usually give you one label. Researchers increasingly do something differ
 
 The four styles are really corners of this two-way map. Low anxiety and low avoidance is secure. High anxiety and low avoidance is anxious. Low anxiety and high avoidance is avoidant. High on both is fearful.
 
-This matters because most people are not at a corner. Two people both labeled "anxious" by a quiz can be very different, and a person close to the middle may get a different label on a different day. If you take a test, the scores on each dimension tell you more than the label.
+This matters because most people are not at a corner. Two people both labeled "anxious" by a quiz can be very different, and a person close to the middle may get a different label on a different day. If you take a test, the scores on each dimension tell you more than the label. Our [attachment style quiz](/tools/attachment-style-quiz/) shows both of your scores on this map.
 
 ## What shapes your attachment style?
 

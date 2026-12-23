@@ -40,7 +40,7 @@ It is one of the best-known ideas in behavioral economics, and it helps explain 
 
 Loss aversion was part of prospect theory, published in 1979 by psychologists Daniel Kahneman and Amos Tversky. Kahneman later won the Nobel Prize in economics, largely for this work.
 
-Classic economics assumed people judge outcomes by their final wealth. Kahneman and Tversky argued that people actually judge outcomes as gains or losses from a reference point, usually what they have now or what they expected. And, crucially, the two sides are not symmetrical: losses weigh more.
+Classic economics assumed people judge outcomes by their final wealth. Kahneman and Tversky argued that people actually judge outcomes as gains or losses from a reference point, usually what they have now or what they expected. And the two sides are not symmetrical: losses weigh more.
 
 You can feel this in a simple bet. Imagine a coin flip: heads you win $110, tails you lose $100. On paper it is a good deal. Many people still say no, because the thought of losing $100 outweighs the thought of winning a bit more.
 
@@ -66,7 +66,7 @@ Not everyone accepts loss aversion as a general law. In 2018, David Gal and Dere
 
 Other researchers responded in the same journal. Some agreed loss aversion is less firmly established than usually assumed, while others disputed parts of Gal and Rucker's evidence and said their conclusion went too far.
 
-A fair summary of where things stand:
+The evidence so far:
 
 - Loss aversion shows up often, and the average effect across many studies is close to two.
 - It is not a fixed constant. Its size varies widely between people, situations and amounts of money.

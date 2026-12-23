@@ -1,0 +1,75 @@
+---
+// Playable version of Wason's 2-4-6 task for the confirmation bias article. Mount point:
+//   <div data-demo="rule-game" class="not-prose"></div>
+// The hidden rule is Wason's own: any three numbers in increasing order.
+---
+
+<script>
+  function el<K extends keyof HTMLElementTagNameMap>(tag: K, className = '', text = ''): HTMLElementTagNameMap[K] {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  }
+  const buttonClass = 'rounded-lg border border-border px-4 py-2 font-semibold text-fg hover:border-accent';
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-demo="rule-game"]')) {
+    const box = el('div', 'rounded-xl border border-border bg-surface p-5 text-base leading-7');
+    const form = el('form', 'mt-4 flex flex-wrap items-end gap-2');
+    const inputs = ['First', 'Second', 'Third'].map((name) => {
+      const label = el('label', 'text-sm', name);
+      const input = el('input', 'mt-1 block w-20 rounded-lg border border-border bg-bg px-3 py-2 text-base text-fg');
+      input.type = 'number';
+      input.step = 'any';
+      input.required = true;
+      label.append(input);
+      form.append(label);
+      return input;
+    });
+    const test = el('button', buttonClass, 'Test these numbers');
+    test.type = 'submit';
+    form.append(test);
+
+    const status = el('p', 'mt-3 font-semibold');
+    status.setAttribute('role', 'status');
+    const log = el('ul', 'mt-3 space-y-1');
+    log.append(el('li', '', '2, 4, 6: yes, fits the rule'));
+    const reveal = el('button', `mt-4 ${buttonClass}`, 'I know the rule, show me the answer');
+    reveal.type = 'button';
+    const answer = el('p', 'mt-4');
+    answer.setAttribute('role', 'status');
+
+    let yes = 0;
+    let no = 0;
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const [a, b, c] = inputs.map((input) => input.valueAsNumber);
+      const fits = a < b && b < c;
+      if (fits) yes += 1;
+      else no += 1;
+      const result = `${a}, ${b}, ${c}: ${fits ? 'yes, fits the rule' : 'no, does not fit'}`;
+      status.textContent = result;
+      log.append(el('li', '', result));
+      inputs[0].focus();
+    });
+    reveal.addEventListener('click', () => {
+      const tally =
+        yes + no === 0
+          ? 'You did not test any numbers first.'
+          : no === 0
+            ? `You ran ${yes} ${yes === 1 ? 'test' : 'tests'} and every answer was yes, so nothing you tried could have shown a wrong guess to be wrong.`
+            : `You ran ${yes + no} tests and got ${no} "no" ${no === 1 ? 'answer' : 'answers'}. A "no" is useful, because it shows where the rule stops.`;
+      answer.textContent = `The rule is any three numbers in increasing order. ${tally}`;
+    });
+
+    box.append(
+      el('p', '', 'The numbers 2, 4, 6 fit a hidden rule. Test as many sets of three as you like, then decide what the rule is before you reveal it.'),
+      form,
+      status,
+      log,
+      reveal,
+      answer,
+    );
+    root.replaceChildren(box);
+  }
+</script>

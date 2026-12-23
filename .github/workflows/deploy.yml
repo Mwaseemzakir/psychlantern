@@ -58,7 +58,7 @@ jobs:
 
   # Cloudflare Pages builds from Git, so it only sees new commits. On the daily run, this asks it to
   # rebuild too, so scheduled posts appear there on their date. Create a deploy hook in Cloudflare
-  # (Pages project > Settings > Builds & deployments > Deploy hooks) and save its URL as the
+  # (Workers & Pages > psychlantern > Settings > Builds > Deploy Hooks) and save its URL as the
   # repository secret CLOUDFLARE_DEPLOY_HOOK. Without the secret this job does nothing.
   cloudflare:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
@@ -69,7 +69,7 @@ jobs:
           HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
         run: |
           if [ -z "$HOOK" ]; then
-            echo "CLOUDFLARE_DEPLOY_HOOK is not set; skipping."
+            echo "::warning::CLOUDFLARE_DEPLOY_HOOK is not set, so psychlantern.com was not rebuilt and scheduled posts will not appear there."
             exit 0
           fi
           curl -fsS -X POST "$HOOK" > /dev/null

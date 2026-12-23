@@ -11,7 +11,7 @@
 import type { Element } from 'hast';
 import type { HastPluginDefinition } from 'satteri';
 import { ADSENSE, IS_PRODUCTION } from '../config';
-import { adAttributes, adsEnabled, IN_ARTICLE_AD } from '../lib/ads';
+import { adAttributes, adUnitsEnabled, IN_ARTICLE_AD } from '../lib/ads';
 
 /** Articles shorter than this get only the first in-article unit. */
 const MIN_WORDS_FOR_MID_AD = 700;
@@ -47,8 +47,8 @@ export const adSlots: HastPluginDefinition = {
   // and the production flag are part of this name, which Astro hashes with the config, so changing them re-renders every post.
   name: `ad-slots:${IS_PRODUCTION}:${JSON.stringify(ADSENSE)}`,
   before(root, ctx) {
-    // Only post bodies get ads, and only when a publisher ID is set.
-    if (!adsEnabled || !ctx.fileURL?.pathname.includes('/src/content/posts/')) return;
+    // Only post bodies get ads, and only when ad units are switched on.
+    if (!adUnitsEnabled || !ctx.fileURL?.pathname.includes('/src/content/posts/')) return;
 
     const children = root.children;
     const words = children.map((child) => ctx.textContent(child).split(/\s+/).filter(Boolean).length);

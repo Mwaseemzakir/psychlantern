@@ -29,7 +29,7 @@ Imposter syndrome is the persistent belief that you are not as capable as others
 
 If you have ever got a promotion and thought "they made a mistake", or put a success down to luck, timing or other people, you know the feeling.
 
-## Where the idea came from
+## The 1978 study that named it
 
 The term was introduced in 1978 by the psychologists Pauline Rose Clance and Suzanne Imes, who called it the "impostor phenomenon". Through therapy, groups and college classes, they had worked with over 150 highly successful women: people with PhDs, respected professionals and students recognized for academic excellence.
 

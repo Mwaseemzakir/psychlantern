@@ -4,6 +4,7 @@ description: "People with low skill tend to overrate themselves. What the 1999 D
 category: brain-and-behavior
 tags: ["cognitive biases", "self-awareness"]
 pubDate: 2026-11-12
+updatedDate: 2026-12-23
 glossary:
   - term: "Dunning-Kruger effect"
     definition: "The finding that people who are least skilled at something tend to overestimate how good they are at it. Psychologists still debate how much of it is real psychology and how much is a statistical quirk."
@@ -33,6 +34,14 @@ That much comes from a real 1999 study. But two things about the effect are wide
 Justin Kruger and David Dunning ran four studies in which participants took tests of humor, grammar and logical reasoning. Afterward, each person estimated how well they had done and how they ranked against the other participants.
 
 The headline result: people who scored in the bottom quarter scored, on average, at the 12th percentile but estimated they were at the 62nd. They thought they were above average when they were near the bottom.
+
+```chart
+title: Lowest-scoring quarter: real rank and estimated rank (percentile)
+max: 100
+note: Data: Kruger and Dunning (1999). A percentile of 50 is the middle of the group.
+Where they actually ranked | 12
+Where they thought they ranked | 62
+```
 
 Kruger and Dunning called this a "dual burden". People with low skill in an area make mistakes, and the same lack of skill stops them from recognizing those mistakes. They also found the reverse side of this: when they trained low scorers in the skill being tested, those people became better at seeing the limits of their own ability.
 
@@ -79,7 +88,7 @@ David Dunning has responded that the critics are only arguing about the cause of
 | Only unskilled people misjudge themselves | Top scorers underestimated their rank, and most people rate themselves above average |
 | The effect is settled science | Researchers still debate how much is psychology and how much comes from regression to the mean |
 
-### Where that leaves us
+### What we can say today
 
 A fair reading of the evidence today:
 

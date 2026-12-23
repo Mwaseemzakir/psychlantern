@@ -61,6 +61,10 @@ The build checks the front matter. A title that is too long, a description outsi
 
 **Glossary:** `/glossary/` lists every term from the posts' `glossary` front matter, A to Z, each linking to its post (or to `section` in it). A post's terms appear when the post goes live. The build fails if a `section` is not a heading in the post, or if two posts define the same term. Keep definitions to what the article and its sources say.
 
+**Charts:** a fenced `chart` block becomes a bar chart (see `src/plugins/charts.ts` for the format). Use only numbers that are in the article and come from one of its sources.
+
+**Topic guides:** the "Where to start" text on each topic page lives in `src/lib/topic-guides.ts`.
+
 **Table of contents:** added automatically to posts over 1,200 words.
 
 ## Site settings and AdSense
@@ -68,9 +72,10 @@ The build checks the front matter. A title that is too long, a description outsi
 Everything site-wide lives in `src/config.ts`: name, URL, tagline, contact email, owner details, categories (with their intro text) and AdSense.
 
 - **AdSense ID:** `ADSENSE.publisherId`. It currently holds the same publisher ID as the owner's other approved sites. Set it to `''` to remove every ad tag, ad slot and consent snippet from the whole site.
+- **Showing ads:** `ADSENSE.showUnits`. It is `false` until AdSense approves the site, so readers never see empty ad boxes. Set it to `true` after approval. The AdSense script and `ads.txt` are there either way.
 - **Ad units:** `ADSENSE.slots`. Ad units belong to the AdSense account, not to a site, so the in-article and display units from the other sites are reused here.
 - **ads.txt** is generated from the publisher ID at `/ads.txt`. Nothing to edit by hand.
-- Ads never load on Privacy Policy, Terms, Disclaimer, Contact, Search, tag pages or the 404 page.
+- Ads never load on Privacy Policy, Terms, Disclaimer, Contact, Search, article lists (topic pages, tag pages and the archive) or the 404 page.
 
 Owner details (name, website, country, email) are in `SITE.owner` and `SITE.email` in `src/config.ts`; the About page and legal pages read them from there.
 
@@ -79,7 +84,9 @@ Owner details (name, website, country, email) are in `SITE.owner` and `SITE.emai
 1. Publish enough real, original articles first. Google does not publish a minimum, but a site with a handful of thin posts is the most common reason for a "low value content" rejection.
 2. Deploy, then in AdSense go to **Sites > Add site** and enter the domain. The AdSense script and `ads.txt` are already in place.
 3. In AdSense go to **Privacy & messaging** and publish a **European regulations** message for this site (Google's own consent banner, required for visitors from the EEA, the UK and Switzerland). Optionally add a **US state regulations** message. The Consent Mode defaults in `src/components/BaseHead.astro` match the setup on the other approved sites.
-4. Request review. Keep publishing while you wait.
+4. Check that the live site shows the newest article. Cloudflare only rebuilds on a push unless `CLOUDFLARE_DEPLOY_HOOK` is set, and without it scheduled posts do not appear.
+5. Request review. Keep publishing while you wait.
+6. After approval, set `ADSENSE.showUnits` to `true` in `src/config.ts`.
 
 ## Deploy to Cloudflare Pages
 

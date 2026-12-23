@@ -5,12 +5,16 @@ import PostGrid from '../components/PostGrid.astro';
 import { CATEGORIES, SITE } from '../config';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getPosts } from '../lib/posts';
+import { TESTS } from '../lib/tools';
 
 const posts = await getPosts();
 const featured = [...posts.filter((p) => p.data.featured), ...posts.filter((p) => !p.data.featured)].slice(0, 3);
 const featuredIds = new Set(featured.map((p) => p.id));
-const latest = posts.filter((p) => !featuredIds.has(p.id)).slice(0, 9);
-const rows = CATEGORIES.map((c) => ({ ...c, posts: posts.filter((p) => p.data.category === c.slug).slice(0, 3) })).filter(
+const shownIds = new Set(featuredIds);
+const latest = posts.filter((p) => !featuredIds.has(p.id)).slice(0, 6);
+latest.forEach((p) => shownIds.add(p.id));
+// Each topic row shows articles that are not already on the page.
+const rows = CATEGORIES.map((c) => ({ ...c, posts: posts.filter((p) => p.data.category === c.slug && !shownIds.has(p.id)).slice(0, 3) })).filter(
   (row) => row.posts.length > 0,
 );
 
@@ -100,6 +104,22 @@ const jsonLd = [
       )
     }
 
+    <section aria-labelledby="try-title">
+      <h2 id="try-title" class="flex items-center gap-3 text-2xl font-bold"><span aria-hidden="true" class="h-6 w-1.5 rounded-full bg-accent"></span>Try it yourself</h2>
+      <p class="mt-4 max-w-3xl text-muted">Free tests that run in your browser. Your answers are never sent anywhere.</p>
+      <ul class="mt-6 grid gap-6 sm:grid-cols-2">
+        {
+          TESTS.map((t) => (
+            <li class="rounded-xl border border-border bg-surface p-5">
+              <h3 class="text-lg font-semibold"><a href={url(t.href)}>{t.title}</a></h3>
+              <p class="mt-2 text-sm leading-6 text-muted">{t.summary}</p>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="mt-4"><a href={url('/tools/')}>See all tests and classic experiments</a></p>
+    </section>
+
     {
       rows.map((row) => (
         <section aria-labelledby={`cat-${row.slug}`} class={`tone-${row.tone}`}>
@@ -118,5 +138,14 @@ const jsonLd = [
         </section>
       ))
     }
+
+    <section aria-labelledby="how-title" class="max-w-3xl">
+      <h2 id="how-title" class="flex items-center gap-3 text-2xl font-bold"><span aria-hidden="true" class="h-6 w-1.5 rounded-full bg-glow"></span>How we write</h2>
+      <p class="mt-4 leading-7">
+        Every article lists the studies and references behind it, and says so when a famous finding is disputed or has
+        failed to replicate. Read our <a href={url('/editorial-policy/')}>editorial policy</a>, find out{' '}
+        <a href={url('/about/')}>who runs the site</a>, or <a href={url('/contact/')}>report a mistake</a>.
+      </p>
+    </section>
   </div>
 </BaseLayout>

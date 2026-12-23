@@ -4,6 +4,7 @@ description: "In Milgram's obedience study, most people gave what they believed 
 category: brain-and-behavior
 tags: ["social psychology", "famous experiments", "obedience"]
 pubDate: 2026-12-22
+updatedDate: 2026-12-23
 glossary:
   - term: "Milgram experiment"
     definition: "A series of studies by Stanley Milgram, beginning in the early 1960s, that tested how far people would obey an authority figure who told them to give someone electric shocks. No one was actually shocked."
@@ -42,6 +43,15 @@ In Milgram's 1963 paper, which described the first study with 40 men:
 
 - 26 obeyed fully, continuing to the highest shock on the generator.
 - 14 stopped at some point after the learner protested and refused to answer.
+
+```chart
+title: What the 40 participants did
+unit: people
+max: 40
+note: Data: Milgram (1963).
+Continued to the highest shock | 26
+Stopped before the end | 14
+```
 
 The numbers were only part of the story. Milgram reported that the procedure caused extreme tension in some participants. Profuse sweating, trembling and stuttering were typical, and many showed nervous laughter, which in some cases became uncontrollable. People obeyed, but they were clearly not comfortable doing so.
 

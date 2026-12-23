@@ -4,6 +4,7 @@ description: "Do New Year's resolutions work? What studies of real resolvers fou
 category: habits
 tags: ["habits", "motivation", "behavior change"]
 pubDate: 2026-11-24
+updatedDate: 2026-12-23
 glossary:
   - term: "Fresh start effect"
     definition: "The finding that people are more likely to start working on goals after a temporal landmark, such as a new year, a new month, a Monday or a birthday, which makes past failures feel like part of an old chapter."
@@ -70,6 +71,15 @@ A fresh start gives you a push. It does not carry you through February. The rese
 ### Aim at something, not away from something
 
 The clearest finding of the Swedish study was about how resolutions were worded. People whose goals were approach-oriented (something to do) were more successful than people with avoidance-oriented goals (something to stop): 58.9 percent versus 47.1 percent.
+
+```chart
+title: People who succeeded with their resolution
+unit: %
+max: 100
+note: Data: Oscarsson and colleagues (2020). Success was self-reported.
+Goal to do something | 58.9
+Goal to stop something | 47.1
+```
 
 Stockholm University gave an example: instead of "cut out sweets", try "eat fruit several times a day". Instead of "stop scrolling at night", try "read a book in bed".
 

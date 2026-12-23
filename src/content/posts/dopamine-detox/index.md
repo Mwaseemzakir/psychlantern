@@ -26,7 +26,7 @@ A dopamine detox (or "dopamine fast") usually means cutting out stimulating thin
 
 The short answer to whether it works: the name is wrong, but part of the idea is useful. You cannot fast from dopamine, and avoiding stimulation does not lower it. But taking deliberate breaks from compulsive habits can genuinely help, and there is research to back that up.
 
-## Where the idea came from
+## What Dr. Sepah originally meant
 
 According to Harvard Health Publishing, the "dopamine fast" was created by a California psychiatrist, Dr. Cameron Sepah. His original version had very little to do with either fasting or dopamine. Sepah himself has said that dopamine is just a mechanism that explains how addictions can be reinforced, and that it "makes for a catchy title".
 

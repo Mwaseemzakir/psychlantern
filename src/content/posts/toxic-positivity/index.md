@@ -52,7 +52,7 @@ The difference is not between positive and negative words. It is between making 
 
 In 2003, psychologists James Gross and Oliver John studied two ways people manage emotions. Reappraisal means changing how you think about a situation. Expressive suppression means hiding the outward signs of a feeling, such as keeping a cheerful face when you are upset.
 
-People who habitually suppressed their emotions felt more negative emotion and less positive emotion, and had lower well-being, than people who did not. Hiding feelings, in other words, did not make them feel better. People who habitually reappraised did better on the same measures.
+People who habitually suppressed their emotions felt more negative emotion and less positive emotion, and had lower well-being, than people who did not. Hiding feelings did not make them feel better. People who habitually reappraised did better on the same measures.
 
 Suppression also affects relationships. In a separate 2003 study, Emily Butler and colleagues had pairs of strangers discuss an upsetting topic while one of them hid their emotions. Their results suggested that suppression disrupts communication and makes interactions more stressful.
 

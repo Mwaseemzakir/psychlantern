@@ -62,9 +62,9 @@ In 2015, Alexander Chernev, Ulf Böckenholt and Joseph Goodman took a different 
 
 When these factors were taken into account, the effect of larger assortments on choice overload was significant. The authors also found that choice overload shows up in several ways: lower satisfaction or confidence, more regret, putting off the decision, and a greater chance of switching to a different option later.
 
-## Where that leaves us
+## When more choice helps and when it hurts
 
-A fair summary:
+Taken together, the studies suggest:
 
 - More choice is not bad in general. For many everyday decisions, more options do no harm, and they can help people find something that fits.
 - Choice overload is real under specific conditions. It is most likely when options are hard to compare, the decision is difficult, and you are unsure what you want.

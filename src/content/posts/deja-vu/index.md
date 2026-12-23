@@ -52,7 +52,7 @@ In her early studies, Cleary showed that people could sense that something was f
 
 In a 2012 study, Cleary and her colleagues built scenes in the video game *The Sims* and showed them to people in virtual reality. Some new scenes were laid out exactly like earlier ones: different objects, but in the same positions. An aquarium scene, for example, might share its layout with a doctor's waiting room seen earlier.
 
-People were more likely to report déjà vu in new scenes that matched the layout of a scene they had seen but could not remember. The more closely a new scene matched an old one, the stronger the familiarity and the more often people reported déjà vu. Crucially, this happened when people could not recall the earlier scene.
+People were more likely to report déjà vu in new scenes that matched the layout of a scene they had seen but could not remember. The more closely a new scene matched an old one, the stronger the familiarity and the more often people reported déjà vu. This happened when people could not recall the earlier scene.
 
 So a common trigger may be this: you walk into a café you have never visited, and its layout echoes a room you were in years ago and have forgotten. Your memory registers the match. You just cannot see why.
 

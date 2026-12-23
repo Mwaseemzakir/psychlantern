@@ -29,7 +29,7 @@ Codependency is a pattern of putting another person's needs, moods and problems 
 
 It is a widely used term, but not a medical diagnosis. Researchers still disagree about exactly how to define it. That makes it useful as a way to describe a pattern, but something to apply with care rather than as a fixed label.
 
-## Where the idea came from
+## From Al-Anon to self-help books
 
 The idea grew out of work with families of people with alcohol problems. Organizations such as Al-Anon, founded in the 1950s for relatives of people with alcoholism, saw addiction as something that affected the whole family. Partners often organized their lives around the drinker: covering for them, managing crises and trying to control the drinking.
 

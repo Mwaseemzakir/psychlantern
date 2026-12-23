@@ -4,6 +4,7 @@ description: "Loneliness is the gap between the connection you want and the conn
 category: emotions
 tags: ["loneliness", "relationships", "emotions"]
 pubDate: 2026-10-13
+updatedDate: 2026-12-23
 glossary:
   - term: "Loneliness"
     definition: "The painful feeling of a gap between the connection you want and the connection you have. You can feel lonely among many people, because it is about feeling unseen, not about being alone."
@@ -58,11 +59,21 @@ Loneliness is not only painful. A large body of research links social connection
 - A 2010 meta-analysis by Julianne Holt-Lunstad and colleagues combined 148 studies with over 300,000 people. People with stronger social relationships had a 50% greater likelihood of survival over the study periods. The authors concluded that the effect of social relationships on mortality risk is comparable to well-established risk factors.
 - A 2015 follow-up looked separately at loneliness and isolation. After accounting for other factors, loneliness was linked with a 26% higher likelihood of death, social isolation with 29%, and living alone with 32%.
 
+```chart
+title: Higher likelihood of death over the study periods
+unit: %
+max: 100
+note: Data: Holt-Lunstad and colleagues (2015), after accounting for other factors. These are links across large groups, not a prediction for one person.
+Loneliness | 26
+Social isolation | 29
+Living alone | 32
+```
+
 Hawkley and Cacioppo's review describes how loneliness may affect the body: the constant alertness to social threat can disrupt sleep and other physiological processes over time.
 
 None of this means a lonely period will harm your health. These are averages across large groups and long periods. But it is a good reason to treat lasting loneliness as something worth addressing, not just putting up with.
 
-## What actually helps
+## How to feel less lonely
 
 In 2011, Christopher Masi and colleagues analyzed studies of programs designed to reduce loneliness. They grouped them into four approaches:
 

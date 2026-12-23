@@ -34,7 +34,7 @@ Seeing it that way changes what actually helps.
 
 The psychologists Fuschia Sirois and Timothy Pychyl describe it as a form of self-regulation failure that has "a great deal to do with short-term mood repair and emotion regulation".
 
-Their explanation goes like this. Procrastination often happens when a task feels aversive, in other words unpleasant. That might be because it is boring, confusing or stressful, or because you are worried about doing it badly. Avoiding the task makes the unpleasant feeling go away, at least for now, so your mood improves in the moment.
+Their explanation goes like this. Procrastination often happens when a task feels aversive, meaning unpleasant. That might be because it is boring, confusing or stressful, or because you are worried about doing it badly. Avoiding the task makes the unpleasant feeling go away, at least for now, so your mood improves in the moment.
 
 The trade-off, they point out, is that the cost of procrastinating is "typically borne by the future self". It is the you of next week who faces the rushed deadline, the late fee or the worse result. Because that future self can feel like a different person, it is easy to hand them the problem.
 
@@ -70,7 +70,7 @@ In a study of university students by Michael Wohl, Timothy Pychyl and Shannon Be
 
 This was one study of students, using self-reported measures, so it shows a link rather than proof of cause. But it fits the mood-repair explanation: shame is another bad feeling to avoid, and avoidance is what procrastination is.
 
-## What actually helps
+## Ways to start sooner
 
 Because procrastination is about feelings as much as time, the most useful strategies make the task feel more manageable, bring the payoff closer, or take the decision out of the moment.
 

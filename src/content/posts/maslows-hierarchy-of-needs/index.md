@@ -4,6 +4,7 @@ description: "The five levels of Maslow's hierarchy of needs, explained. Plus wh
 category: work-and-money
 tags: ["motivation", "well-being"]
 pubDate: 2026-11-17
+updatedDate: 2026-12-23
 glossary:
   - term: "Maslow's hierarchy of needs"
     definition: "Abraham Maslow's 1943 theory of motivation: people have five kinds of basic needs, in rough order of priority: physiological, safety, love and belonging, esteem, and self-actualization."
@@ -55,6 +56,18 @@ It is not a fixed order. He wrote: "We have spoken so far as if this hierarchy w
 Needs do not have to be fully met first. He warned against "the false impression that a need must be satisfied 100 per cent before the next need emerges." Instead, he described each need as emerging gradually as the one below it is partly satisfied.
 
 Most people are partly satisfied at every level at once. To illustrate, Maslow offered what he called arbitrary figures: the average person might be satisfied about 85% in physiological needs, 70% in safety, 50% in love, 40% in esteem and 10% in self-actualization. Everyone is working on several levels at the same time.
+
+```chart
+title: Maslow's illustration of how far an average person's needs are met
+unit: %
+max: 100
+note: These are figures Maslow called arbitrary, given to explain his idea. They are not measurements.
+Physiological needs | 85
+Safety | 70
+Love | 50
+Esteem | 40
+Self-actualization | 10
+```
 
 So a more accurate picture is less like a staircase and more like overlapping waves, with lower needs usually, but not always, taking priority.
 

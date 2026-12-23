@@ -4,6 +4,7 @@ description: "Narcissism is a trait everyone has to some degree. Narcissistic pe
 category: personality
 tags: ["narcissism", "personality traits"]
 pubDate: 2026-10-07
+updatedDate: 2026-12-23
 glossary:
   - term: "Narcissism"
     definition: "A personality trait everyone has to some degree, involving self-focus, a need for admiration and a sense of being special. It is not the same as narcissistic personality disorder."
@@ -53,6 +54,16 @@ The key word is pattern. Everyone is self-centered or defensive sometimes. A dis
 ### How common is it?
 
 Estimates vary depending on how it is measured. One large US survey, in which 34,653 adults were interviewed face to face in 2004 and 2005, estimated that 6.2% met the criteria for NPD at some point in their lives: 7.7% of men and 4.8% of women. That figure comes from one survey using the diagnostic criteria of the time, so treat it as an estimate rather than a settled number.
+
+```chart
+title: US adults who met the criteria for NPD at some point in life
+unit: %
+max: 10
+note: Data: a survey of 34,653 US adults in 2004 and 2005. The scale runs from 0 to 10%.
+Men | 7.7
+Women | 4.8
+All adults | 6.2
+```
 
 ## Grandiose and vulnerable narcissism
 

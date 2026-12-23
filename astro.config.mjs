@@ -7,6 +7,7 @@ import tailwindcss from '@tailwindcss/vite';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { BASE, SITE } from './src/config.ts';
+import { charts } from './src/plugins/charts.ts';
 import { postLinks } from './src/plugins/post-links.ts';
 import { adSlots } from './src/plugins/ad-slots.ts';
 import { tableScroll } from './src/plugins/table-scroll.ts';
@@ -73,7 +74,7 @@ export default defineConfig({
   markdown: {
     // Sätteri is Astro 7's default Markdown processor. .mdx files inherit these plugins.
     processor: satteri({
-      mdastPlugins: [postLinks],
+      mdastPlugins: [charts, postLinks],
       hastPlugins: [adSlots, tableScroll],
     }),
   },

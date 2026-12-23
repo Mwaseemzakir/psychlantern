@@ -3,7 +3,7 @@ title: "Stockholm Syndrome: Is It Real? The Story Behind the Name"
 description: "Stockholm syndrome is the idea that hostages bond with captors. Where the name came from, why it isn't a diagnosis, and what better explains bonds with abusers."
 category: relationships
 tags: ["emotional abuse", "relationships", "social psychology"]
-pubDate: 2026-10-15
+pubDate: 2026-12-09
 glossary:
   - term: "Stockholm syndrome"
     definition: "A popular term for hostages or abuse victims developing positive feelings toward their captors or abusers. It comes from a 1973 bank robbery in Stockholm, but it is not a recognized diagnosis and has little research behind it."

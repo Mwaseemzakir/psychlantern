@@ -3,7 +3,7 @@ title: "Is Willpower a Limited Resource? What Happened to Ego Depletion"
 description: "The idea that willpower runs out like fuel was hugely influential, but large replications found little effect. What the evidence shows and what works instead."
 category: habits
 tags: ["self-control", "motivation", "habits"]
-pubDate: 2026-10-21
+pubDate: 2026-12-08
 glossary:
   - term: "Ego depletion"
     definition: "The idea that willpower is a limited resource, so every act of self-control uses some up. When researchers tried to repeat the key experiments on a large scale, the effect largely disappeared."

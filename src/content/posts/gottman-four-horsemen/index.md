@@ -3,7 +3,7 @@ title: "The Four Horsemen: Gottman's Warning Signs in Relationship Conflict"
 description: "Criticism, contempt, defensiveness and stonewalling: what Gottman's four horsemen are, the antidote to each, and how much the divorce-prediction research shows."
 category: relationships
 tags: ["relationships", "conflict", "communication"]
-pubDate: 2026-11-04
+pubDate: 2026-12-08
 glossary:
   - term: "Four horsemen (Gottman)"
     definition: "Four ways of arguing that psychologist John Gottman identified as warning signs for a relationship: criticism, contempt, defensiveness and stonewalling. Each has a practical antidote."

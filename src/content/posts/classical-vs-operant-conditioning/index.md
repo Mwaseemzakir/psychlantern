@@ -3,7 +3,7 @@ title: "Classical vs Operant Conditioning: The Difference, With Examples"
 description: "Classical conditioning links two stimuli; operant conditioning links a behavior to its consequence. Pavlov, Skinner, clear examples and how both shape habits."
 category: brain-and-behavior
 tags: ["learning", "habits", "famous experiments"]
-pubDate: 2026-12-03
+pubDate: 2026-12-09
 glossary:
   - term: "Classical conditioning"
     definition: "Learning in which a neutral signal comes to trigger an automatic response because it has been repeatedly paired with something that naturally causes that response, as when Pavlov's dogs salivated at a sound that came before food."

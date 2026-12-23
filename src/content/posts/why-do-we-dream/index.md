@@ -3,7 +3,7 @@ title: "Why Do We Dream? The Main Theories and What the Evidence Says"
 description: "Why do we dream? Scientists still don't fully know. The leading theories, from memory to rehearsing threats, what brain studies show, and what dreams can't say."
 category: brain-and-behavior
 tags: ["memory", "emotions", "brain myths"]
-pubDate: 2026-11-14
+pubDate: 2026-12-09
 glossary:
   - term: "REM sleep"
     definition: "Rapid eye movement sleep, a stage of sleep with active brain activity and vivid dreams, during which most muscles are temporarily paralyzed. Dreams also happen in other stages of sleep, though often less vividly."

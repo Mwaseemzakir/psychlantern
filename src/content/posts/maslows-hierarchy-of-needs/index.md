@@ -3,7 +3,7 @@ title: "Maslow's Hierarchy of Needs: What Maslow Actually Said"
 description: "The five levels of Maslow's hierarchy of needs, explained. Plus what most summaries miss: Maslow never drew the pyramid, and he said the order was not rigid."
 category: work-and-money
 tags: ["motivation", "well-being"]
-pubDate: 2026-11-17
+pubDate: 2026-12-08
 updatedDate: 2026-12-23
 glossary:
   - term: "Maslow's hierarchy of needs"

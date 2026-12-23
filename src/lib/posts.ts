@@ -22,7 +22,8 @@ export async function getPosts(): Promise<Post[]> {
     'posts',
     ({ data }) => import.meta.env.DEV || (!data.draft && !isScheduled(data)),
   );
-  return posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+  // Launch articles share a date, so the folder name settles ties and keeps the order stable.
+  return posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || a.id.localeCompare(b.id));
 }
 
 export function postUrl(post: Post): string {

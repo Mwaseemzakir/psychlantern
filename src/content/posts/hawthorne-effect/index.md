@@ -3,7 +3,7 @@ title: "The Hawthorne Effect: Do People Work Harder When Watched?"
 description: "The Hawthorne effect says people change their behavior when observed. The factory studies behind it, what a reanalysis of the data found, and what it means."
 category: work-and-money
 tags: ["work", "productivity", "research methods"]
-pubDate: 2026-12-06
+pubDate: 2026-12-09
 glossary:
   - term: "Hawthorne effect"
     definition: "The idea that people change their behavior, often for the better, simply because they know they are being observed or studied. It is named after factory experiments in the 1920s, whose original findings have since been questioned."

@@ -3,7 +3,7 @@ title: "Toxic Positivity: When \"Just Stay Positive\" Makes Things Worse"
 description: "Toxic positivity is insisting on good vibes when someone is struggling. Why it backfires, what research says about accepting feelings, and what to say instead."
 category: emotions
 tags: ["emotions", "well-being", "communication"]
-pubDate: 2026-10-01
+pubDate: 2026-12-09
 glossary:
   - term: "Toxic positivity"
     definition: "Pushing yourself or others to stay positive in a way that dismisses real difficulties and painful feelings, such as answering grief or stress with \"everything happens for a reason\"."

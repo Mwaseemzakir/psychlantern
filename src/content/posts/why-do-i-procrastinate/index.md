@@ -3,7 +3,7 @@ title: "Why Do I Procrastinate? The Emotional Reason We Put Things Off"
 description: "Procrastination is less about laziness or poor time management than about avoiding bad feelings. What research shows about why we delay, and how to get started."
 category: work-and-money
 tags: ["motivation", "productivity", "emotions"]
-pubDate: 2026-08-16
+pubDate: 2026-12-08
 glossary:
   - term: "Procrastination"
     definition: "Putting off a task even though delay will make things harder later. Research describes it as a way of managing emotions: you delay to escape the bad feelings the task brings up."

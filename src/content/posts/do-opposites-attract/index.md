@@ -3,7 +3,7 @@ title: "Do Opposites Attract? What Research on Couples Shows"
 description: "Do opposites attract? Studies of thousands of couples say mostly no: partners tend to be alike. Where differences help, and why feeling similar matters most."
 category: relationships
 tags: ["relationships", "dating", "social psychology"]
-pubDate: 2026-09-01
+pubDate: 2026-12-09
 glossary:
   - term: "Similarity-attraction effect"
     definition: "The well-replicated finding that people tend to be drawn to others who share their attitudes, values and traits. It is the main reason research does not support the saying that opposites attract."

@@ -3,7 +3,7 @@ title: "Envy vs Jealousy: What's the Difference?"
 description: "Envy is wanting what someone else has. Jealousy is fearing you'll lose what you have to someone else. How to tell them apart, and how envy can push you forward."
 category: emotions
 tags: ["emotions", "relationships", "self-awareness"]
-pubDate: 2026-08-14
+pubDate: 2026-12-09
 glossary:
   - term: "Envy"
     definition: "The painful feeling of wanting something another person has, such as a quality, success or possession, sometimes with a wish that they did not have it. It involves two people: you and the person you compare yourself with."

@@ -3,7 +3,7 @@ title: "The Big Five Personality Traits, Explained in Plain Language"
 description: "What each of the Big Five personality traits means, from openness to neuroticism, whether your personality can change, and how the model compares to MBTI."
 category: personality
 tags: ["personality traits", "self-awareness"]
-pubDate: 2026-08-12
+pubDate: 2026-12-08
 updatedDate: 2026-12-23
 glossary:
   - term: "Big Five personality traits"

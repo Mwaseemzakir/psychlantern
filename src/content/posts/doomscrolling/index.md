@@ -3,7 +3,7 @@ title: "Doomscrolling: Why You Can't Stop Reading Bad News (and How to Stop)"
 description: "Doomscrolling is compulsively scrolling bad news. Why our brains are drawn to it, what studies show about its effect on mood, and ways to break the habit."
 category: habits
 tags: ["habits", "technology", "anxiety"]
-pubDate: 2026-10-31
+pubDate: 2026-12-09
 glossary:
   - term: "Doomscrolling"
     definition: "Compulsively scrolling through news or social media feeds looking for the latest bad news, often for long stretches and despite feeling worse. Researchers have found it is distinct from simply staying informed."

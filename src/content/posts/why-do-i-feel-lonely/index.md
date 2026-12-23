@@ -3,7 +3,7 @@ title: "Why Do I Feel Lonely? What Loneliness Is and What Actually Helps"
 description: "Loneliness is the gap between the connection you want and the connection you have. Why it can happen around people, how it affects health, and what helps most."
 category: emotions
 tags: ["loneliness", "relationships", "emotions"]
-pubDate: 2026-10-13
+pubDate: 2026-12-08
 updatedDate: 2026-12-23
 glossary:
   - term: "Loneliness"

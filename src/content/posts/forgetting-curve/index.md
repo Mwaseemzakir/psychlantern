@@ -3,7 +3,7 @@ title: "The Forgetting Curve: Why You Forget and How to Remember More"
 description: "Ebbinghaus showed that we forget fastest right after learning. What the forgetting curve really shows, and the two study methods research rates most effective."
 category: brain-and-behavior
 tags: ["memory", "learning"]
-pubDate: 2026-11-26
+pubDate: 2026-12-08
 updatedDate: 2026-12-23
 glossary:
   - term: "Forgetting curve"

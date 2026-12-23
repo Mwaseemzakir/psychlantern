@@ -3,7 +3,7 @@ title: "Anchoring Bias: How the First Number You See Shapes Your Decisions"
 description: "Anchoring bias is relying too much on the first number you hear, even a random one. The famous studies, how it affects prices and pay, and how to resist it."
 category: work-and-money
 tags: ["cognitive biases", "decision making", "money"]
-pubDate: 2026-08-19
+pubDate: 2026-12-09
 updatedDate: 2026-12-23
 glossary:
   - term: "Anchoring bias"

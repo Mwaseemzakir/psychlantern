@@ -3,7 +3,7 @@ title: "Déjà Vu: What Causes That Strange \"I've Been Here\" Feeling"
 description: "Déjà vu is the feeling that a new moment has happened before. What experiments show about its cause, why it feels like a premonition, and when to see a doctor."
 category: brain-and-behavior
 tags: ["memory", "brain myths"]
-pubDate: 2026-10-10
+pubDate: 2026-12-09
 glossary:
   - term: "Déjà vu"
     definition: "The strange feeling that a new experience has happened before, while knowing it cannot have. Research suggests it happens when a situation feels familiar but your memory cannot find where the familiarity comes from."

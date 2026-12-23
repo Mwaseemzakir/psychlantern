@@ -3,7 +3,7 @@ title: "What Is Love Bombing? Signs, Causes and What the Research Shows"
 description: "Love bombing is an overwhelming flood of affection early in a relationship. How to tell it from genuine enthusiasm, why people do it, and what research shows."
 category: relationships
 tags: ["manipulation", "emotional abuse", "dating"]
-pubDate: 2026-11-30
+pubDate: 2026-12-08
 glossary:
   - term: "Love bombing"
     definition: "A pattern of over-the-top affection and attention at the start of a relationship: constant messages, lavish compliments and gifts, very early declarations of love and pressure to commit quickly."

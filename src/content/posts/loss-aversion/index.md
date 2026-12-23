@@ -3,7 +3,7 @@ title: "Loss Aversion: Why Losing Hurts More Than Winning Feels Good"
 description: "Loss aversion is the idea that a loss feels about twice as strong as an equal gain. Where it comes from, how big it really is, the debate, and money decisions."
 category: work-and-money
 tags: ["money", "decision making", "cognitive biases"]
-pubDate: 2026-09-23
+pubDate: 2026-12-09
 glossary:
   - term: "Loss aversion"
     definition: "The tendency for a loss to feel stronger than a gain of the same size, so that losing $100 hurts more than finding $100 pleases. It is a central idea in prospect theory."

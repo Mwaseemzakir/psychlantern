@@ -3,7 +3,7 @@ title: "How Long Does It Take to Form a Habit? What the Research Says"
 description: "Not 21 days. In the best-known study, habits took about 66 days on average, ranging from 18 to 254. What that means and what makes habits form faster."
 category: habits
 tags: ["habits", "motivation", "behavior change"]
-pubDate: 2026-09-03
+pubDate: 2026-12-08
 updatedDate: 2026-12-23
 featured: true
 glossary: []

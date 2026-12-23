@@ -3,7 +3,7 @@ title: "Self-Esteem: What It Is, How It Changes With Age, and Why It Matters"
 description: "Self-esteem is how much you value yourself. What decades of research say it does and doesn't do, how it rises and falls across life, and how to build it."
 category: personality
 tags: ["self-awareness", "well-being", "personality traits"]
-pubDate: 2026-11-28
+pubDate: 2026-12-09
 glossary:
   - term: "Self-esteem"
     definition: "Your overall judgment of your own worth: how much you like, accept and respect yourself. It is not the same as confidence in a particular skill, and it tends to change slowly across life."

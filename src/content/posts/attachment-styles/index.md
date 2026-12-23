@@ -3,7 +3,7 @@ title: "Attachment Styles Explained: What the Research Actually Says"
 description: "Secure, anxious, avoidant and fearful: what each attachment style means, where the idea came from, how common each one is, and whether your style can change."
 category: relationships
 tags: ["attachment", "relationships"]
-pubDate: 2026-08-21
+pubDate: 2026-12-08
 glossary:
   - term: "Attachment style"
     definition: "The way you tend to relate to people in close relationships: how comfortable you are depending on others, how much you worry about rejection, and how you react when someone you love pulls away."

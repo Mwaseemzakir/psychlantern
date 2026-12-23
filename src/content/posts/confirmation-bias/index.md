@@ -3,7 +3,7 @@ title: "Confirmation Bias: Why We See What We Expect, and How to Catch It"
 description: "Confirmation bias is the tendency to favor evidence that supports what we already believe. The classic experiments behind it and a fix shown to work."
 category: brain-and-behavior
 tags: ["cognitive biases", "decision making", "self-awareness"]
-pubDate: 2026-08-30
+pubDate: 2026-12-08
 updatedDate: 2026-12-23
 glossary:
   - term: "Confirmation bias"

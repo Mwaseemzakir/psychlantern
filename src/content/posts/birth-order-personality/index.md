@@ -3,7 +3,7 @@ title: "Does Birth Order Affect Personality? What Big Studies Found"
 description: "Are firstborns bossy and youngest children rebels? Studies of hundreds of thousands of people found birth order barely affects personality."
 category: personality
 tags: ["personality traits", "research methods"]
-pubDate: 2026-10-23
+pubDate: 2026-12-09
 glossary:
   - term: "Birth order effect"
     definition: "The popular idea that whether you are a firstborn, middle or youngest child shapes your personality. Large studies have found little or no effect on personality, and only a very small effect on intelligence."

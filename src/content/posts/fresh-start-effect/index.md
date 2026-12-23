@@ -3,7 +3,7 @@ title: "Why New Year's Resolutions Fail, and the Fresh Start Effect"
 description: "Do New Year's resolutions work? What studies of real resolvers found, why January 1 feels like a fresh start, and how to set a resolution that lasts the year."
 category: habits
 tags: ["habits", "motivation", "behavior change"]
-pubDate: 2026-11-24
+pubDate: 2026-12-09
 updatedDate: 2026-12-23
 glossary:
   - term: "Fresh start effect"

@@ -3,7 +3,7 @@ title: "Hindsight Bias: Why We Think We Knew It All Along"
 description: "Hindsight bias is the feeling, after something happens, that we saw it coming. The classic Nixon study, three levels of the bias, and how to judge fairly."
 category: brain-and-behavior
 tags: ["cognitive biases", "memory", "decision making"]
-pubDate: 2027-02-23
+pubDate: 2026-12-23
 glossary:
   - term: "Hindsight bias"
     definition: "The tendency, after learning how something turned out, to believe the outcome was more predictable than it really was, often called the knew-it-all-along effect."
@@ -77,4 +77,4 @@ Hindsight bias is hard to switch off because it feels like real insight. A few h
 - Ask what was knowable then. When judging a decision, list what the person knew at the time, not what you know now.
 - Separate decisions from luck. A good process can produce a bad result, and the reverse.
 
-Hindsight bias is one of several ways our minds tidy up the past. [Survivorship bias](post:survivorship-bias) hides the failures we never hear about, and [confirmation bias](post:confirmation-bias) helps us notice the evidence that fits the story we already believe.
+Hindsight bias is one of several ways our minds tidy up the past. [Self-serving bias](post:self-serving-bias) shapes how we explain our own successes and failures, and [confirmation bias](post:confirmation-bias) helps us notice the evidence that fits the story we already believe.

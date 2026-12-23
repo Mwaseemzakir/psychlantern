@@ -3,7 +3,7 @@ title: "Pareidolia: Why We See Faces in Clouds, Toast and Power Outlets"
 description: "Pareidolia is seeing faces or patterns in random things like clouds, toast or a car's front. Why the brain does it, what scans show, and why it is normal."
 category: brain-and-behavior
 tags: ["perception", "faces", "illusions"]
-pubDate: 2027-02-17
+pubDate: 2026-12-23
 glossary:
   - term: "Pareidolia"
     definition: "Perceiving a meaningful image, most often a face, in something random or unrelated, such as a cloud, a stain or the front of a car."
@@ -80,6 +80,6 @@ So even a face made of two screws and a slot is not neutral to the brain: it ten
 
 ## Pareidolia beyond faces
 
-The term also covers other meaningful patterns, such as hearing words in random noise or seeing animals in clouds. Psychologists have long been interested in how people find meaning in ambiguous shapes. The inkblot test discussed in our article on the [Rorschach inkblot test](post:rorschach-inkblot-test) also asks people what they see in ambiguous shapes.
+The term also covers other meaningful patterns, such as hearing words in random noise or seeing animals in clouds.
 
-Pareidolia is a reminder that perception is partly built by the brain, not simply recorded. For more on how attention and expectation shape what we see, see our articles on the [invisible gorilla experiment](post:invisible-gorilla-experiment) and the [Baader-Meinhof phenomenon](post:baader-meinhof-phenomenon).
+Pareidolia is a reminder that perception is partly built by the brain, not simply recorded. For more on how the brain filters what we perceive, see our articles on the [cocktail party effect](post:cocktail-party-effect) and [déjà vu](post:deja-vu).

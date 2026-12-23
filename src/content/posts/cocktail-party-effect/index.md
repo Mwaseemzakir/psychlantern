@@ -3,7 +3,7 @@ title: "The Cocktail Party Effect: How You Hear Your Name Across a Room"
 description: "The cocktail party effect is focusing on one voice in a noisy room yet still catching your own name. The classic studies and what they show about attention."
 category: brain-and-behavior
 tags: ["attention", "hearing", "classic experiments"]
-pubDate: 2027-03-06
+pubDate: 2026-12-23
 glossary:
   - term: "Cocktail party effect"
     definition: "The ability to focus on one conversation in a noisy setting while filtering out others, and the related tendency to notice personally important words, such as your own name, in the conversations you were ignoring."
@@ -78,6 +78,6 @@ The researchers concluded that people with higher working memory capacity are be
 
 Attention works less like a spotlight that ignores everything else and more like a filter that lets important signals through. That is useful: it lets us concentrate while staying alert to things that might matter, like our name or a warning.
 
-The same filtering explains other attention effects. The [invisible gorilla experiment](post:invisible-gorilla-experiment) shows how we can miss obvious things we aren't looking for, and research on [multitasking](post:can-you-multitask) shows the costs of splitting attention between tasks.
+Attention is not the only filter between us and the world. Our article on [pareidolia](post:pareidolia) looks at how the brain finds faces in random patterns.
 
 If you find it increasingly hard to follow conversations in noisy places, it is worth asking a doctor or audiologist to check your hearing.

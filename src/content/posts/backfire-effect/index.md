@@ -3,7 +3,7 @@ title: "The Backfire Effect: Do Facts Make People Believe Myths More?"
 description: "The backfire effect is the idea that correcting a false belief makes it stronger. What the original study found, why later research rarely confirms it."
 category: brain-and-behavior
 tags: ["misinformation", "beliefs", "cognitive biases"]
-pubDate: 2027-03-08
+pubDate: 2026-12-23
 glossary:
   - term: "Backfire effect"
     definition: "The idea that correcting a false belief can make some people hold it more strongly. It was reported in a 2010 study but has rarely been found in larger later research."
@@ -80,4 +80,4 @@ If corrections usually work, why do misperceptions last? Nyhan points to several
 - Repetition helps. Because corrections fade, accurate information may need repeating.
 - Be patient. One conversation rarely changes a deeply held view, but that does not mean it had no effect.
 
-The backfire effect is also a reminder about our own beliefs. Surprising, memorable findings can spread far faster than the later studies that question them. Similar stories have played out with [power posing](post:do-power-poses-work) and other famous findings caught up in psychology's replication debates.
+The backfire effect is also a reminder about our own beliefs. Surprising, memorable findings can spread far faster than the later studies that question them. Similar stories have played out with other famous findings, such as the [Stanford prison experiment](post:stanford-prison-experiment), whose conclusions have been heavily questioned.

@@ -3,7 +3,7 @@ title: "Active Constructive Responding: How to React to Good News"
 description: "How you react when someone shares good news matters to the relationship. The four response styles from Shelly Gable's research and how to use the helpful one."
 category: relationships
 tags: ["communication", "relationships", "positive psychology"]
-pubDate: 2027-02-19
+pubDate: 2026-12-23
 glossary:
   - term: "Active constructive responding"
     definition: "Reacting to someone's good news with genuine, engaged enthusiasm, such as asking questions and sharing their excitement. Research links it to closer, more satisfying relationships."

@@ -3,7 +3,7 @@ title: "The Framing Effect: How Wording Changes Our Decisions"
 description: "The framing effect is when the same facts lead to different choices depending on wording. The classic disease problem, everyday examples and defenses."
 category: work-and-money
 tags: ["decision making", "cognitive biases", "persuasion"]
-pubDate: 2027-02-18
+pubDate: 2026-12-23
 glossary:
   - term: "Framing effect"
     definition: "When people make different choices about the same options depending on how they are described, for example as gains or as losses."
@@ -97,4 +97,4 @@ Interestingly, the effect shrank once people actually tasted the meat. Direct ex
 - Get direct experience. As the beef study showed, trying something yourself reduces the power of the label.
 - Ask for the missing half. A success rate implies a failure rate, and a saving implies a price. Ask for both.
 
-Framing is one of several ways that presentation shapes choice. Our articles on [anchoring bias](post:anchoring-bias) and the [decoy effect](post:decoy-effect) cover two others.
+Framing is one of several ways that presentation shapes choice. Our articles on [anchoring bias](post:anchoring-bias) and the [paradox of choice](post:paradox-of-choice) cover two others.

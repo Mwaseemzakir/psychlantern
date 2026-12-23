@@ -3,7 +3,7 @@ title: "The Pratfall Effect: Why Small Mistakes Can Make You More Likable"
 description: "The pratfall effect is when a competent person becomes more likable after a small blunder. Aronson's coffee-spill study, its limits and when it applies."
 category: relationships
 tags: ["likability", "social psychology", "first impressions"]
-pubDate: 2027-02-25
+pubDate: 2026-12-23
 glossary:
   - term: "Pratfall effect"
     definition: "The finding that a highly competent person can become more likable after making a small, clumsy mistake, while the same mistake makes a less competent person seem less likable."
@@ -46,8 +46,6 @@ The superior contestant who spilled his coffee was rated the most attractive of 
 
 The experiment measured liking, not the reasons behind it. The usual explanation is that a person who seems almost perfect can feel hard to relate to. A small, harmless slip narrows that distance. For someone who already seems ordinary, the same slip simply adds to the impression of not being very capable.
 
-This fits with research on how we compare ourselves to others. Our article on [social comparison theory](post:social-comparison-theory) covers how people who seem far above us can make us feel worse about ourselves.
-
 ## Important limits
 
 The pratfall effect is often presented as a general rule. The original evidence is much narrower:
@@ -70,4 +68,4 @@ The effect appeared only under specific conditions. The negative detail had to c
 - Competence comes first. The effect only helped people who were already seen as highly capable.
 - Small slips are survivable. Once people know you are good at what you do, a minor mistake is unlikely to cost you much, and owning it gracefully may make you more relatable.
 - Don't stage it. A clumsy moment that feels planned is likely to come across as insincere.
-- Perfection isn't required. If fear of making any mistake is holding you back, our articles on [imposter syndrome](post:imposter-syndrome) and [the spotlight effect](post:spotlight-effect) explain why others usually notice and remember our slips far less than we think.
+- Perfection isn't required. If fear of making any mistake is holding you back, our article on [imposter syndrome](post:imposter-syndrome) may help.

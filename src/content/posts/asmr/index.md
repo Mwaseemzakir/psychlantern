@@ -3,7 +3,7 @@ title: "What Is ASMR? The Science Behind the Tingles"
 description: "ASMR is a tingling, relaxing feeling some people get from whispers and soft sounds. What surveys and lab studies have found, and what they can't yet claim."
 category: emotions
 tags: ["ASMR", "relaxation", "sleep"]
-pubDate: 2027-03-04
+pubDate: 2026-12-23
 glossary:
   - term: "ASMR (autonomous sensory meridian response)"
     definition: "A tingling sensation, usually starting on the scalp or back of the head, that some people feel in response to triggers such as whispering or soft sounds, along with feelings of calm."
@@ -31,7 +31,7 @@ ASMR videos are hugely popular online, while scientific research on the experien
 
 An early study of ASMR, published in 2015 by Emma Barratt and Nick Davis, surveyed 475 people who said they experienced it. They had been recruited through ASMR groups on Facebook and Reddit.
 
-Most described a tingling that started in a consistent place. The back of the head was the most common starting point (41%), followed by the shoulders (29%). When the feeling was strong, about half said it spread down the spine. The authors described ASMR as a "flow-like" mental state, comparing it with the absorbed focus covered in our article on [flow](post:flow-state).
+Most described a tingling that started in a consistent place. The back of the head was the most common starting point (41%), followed by the shoulders (29%). When the feeling was strong, about half said it spread down the spine. The authors described ASMR as a "flow-like" mental state.
 
 ## Common triggers
 

@@ -3,7 +3,7 @@ title: "Temptation Bundling: Pair a Treat With a Chore to Stick With It"
 description: "Temptation bundling means only enjoying a guilty pleasure while doing something you put off. What the gym studies found and how to try it yourself."
 category: habits
 tags: ["habits", "motivation", "exercise"]
-pubDate: 2027-02-22
+pubDate: 2026-12-23
 glossary:
   - term: "Temptation bundling"
     definition: "Pairing something you enjoy but may overindulge in, such as a gripping audiobook, with something good for you that you tend to avoid, such as exercise, and allowing the treat only during the chore."

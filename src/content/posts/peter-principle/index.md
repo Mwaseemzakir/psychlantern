@@ -3,7 +3,7 @@ title: "The Peter Principle: Do People Rise to Their Level of Incompetence?"
 description: "The Peter Principle says people get promoted until they reach a job they can't do well. What a study of 131 firms found, why it happens, and how to avoid it."
 category: work-and-money
 tags: ["work", "careers", "management"]
-pubDate: 2027-02-24
+pubDate: 2026-12-23
 glossary:
   - term: "Peter Principle"
     definition: "The idea, from Laurence Peter's 1969 book, that people in a hierarchy are promoted based on success in their current role until they reach a role they are not good at, where they stay."

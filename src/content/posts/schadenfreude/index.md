@@ -3,7 +3,7 @@ title: "Schadenfreude: Why We Enjoy Other People's Misfortune"
 description: "Schadenfreude is pleasure at someone else's bad luck. The three forms psychologists describe, what brain scans of envy show, and when it turns harmful."
 category: emotions
 tags: ["emotions", "envy", "social comparison"]
-pubDate: 2027-02-26
+pubDate: 2026-12-23
 glossary:
   - term: "Schadenfreude"
     definition: "Pleasure or satisfaction at another person's misfortune. The word is German and combines the words for harm and joy."
@@ -47,7 +47,7 @@ The rivalry form of schadenfreude is closely tied to envy. In a 2009 study publi
 
 When participants read about someone who was better off in an area that mattered to them, they reported envy, and a brain region linked to processing pain, the anterior cingulate cortex, became more active. When they later read about misfortunes befalling that envied person, they reported pleasure, and the striatum, a region involved in reward, became more active. People whose brains responded most strongly to envy showed the strongest reward response to the envied person's bad luck.
 
-The researchers described envy as a painful emotion and schadenfreude as a rewarding one. A rival's setback seems to ease the sting of comparison. Our articles on [envy and jealousy](post:envy-vs-jealousy) and [social comparison theory](post:social-comparison-theory) explore that sting in more detail.
+The researchers described envy as a painful emotion and schadenfreude as a rewarding one. A rival's setback seems to ease the sting of comparison. Our article on [envy and jealousy](post:envy-vs-jealousy) explores that sting in more detail.
 
 ## Rivalry between groups
 

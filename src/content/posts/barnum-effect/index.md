@@ -3,7 +3,7 @@ title: "The Barnum Effect: Why Horoscopes and Personality Tests Feel Accurate"
 description: "The Barnum effect, or Forer effect, is why vague descriptions that fit almost anyone feel personal. Forer's classroom test, why it works and how to spot it."
 category: personality
 tags: ["personality tests", "cognitive biases", "astrology"]
-pubDate: 2027-02-21
+pubDate: 2026-12-23
 glossary:
   - term: "Barnum effect"
     definition: "The tendency to accept vague, general personality descriptions as accurate descriptions of ourselves, even though they would fit almost anyone. Also called the Forer effect."
@@ -65,7 +65,7 @@ A 1985 review of the research by Dickson and Kelly concluded that acceptance dep
 
 - Horoscopes and astrology readings.
 - Online personality quizzes that tell you which character, color or city you are.
-- Some popular personality typologies. Our articles on [the Myers-Briggs test](post:is-myers-briggs-accurate) and [the Enneagram](post:is-the-enneagram-accurate) look at how well those hold up.
+- Some popular personality typologies. Our article on [the Myers-Briggs test](post:is-myers-briggs-accurate) looks at how well one of the best known holds up.
 - Psychics and "cold reading", where general statements are offered and refined based on the listener's reactions.
 - Marketing that tells you a product was chosen "just for you".
 

@@ -3,7 +3,7 @@ title: "Mental Accounting: Why We Treat Some Money Differently"
 description: "Mental accounting is our habit of sorting money into separate mental pots, which shapes how we spend and save. Classic examples, costs and how to use it well."
 category: work-and-money
 tags: ["money", "behavioral economics", "decision making"]
-pubDate: 2027-03-02
+pubDate: 2026-12-23
 glossary:
   - term: "Mental accounting"
     definition: "Richard Thaler's term for the way people sort money into separate mental accounts, such as bills, holidays or windfalls, and judge spending by its effect on one account rather than on their overall finances."

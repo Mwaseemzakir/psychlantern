@@ -3,7 +3,7 @@ title: "Emotional Contagion: Why Moods Spread From Person to Person"
 description: "Emotional contagion is how we catch other people's moods, often without noticing. How it works, what the Facebook study found, and how to protect your mood."
 category: emotions
 tags: ["emotions", "social influence", "social media"]
-pubDate: 2027-02-20
+pubDate: 2026-12-23
 glossary:
   - term: "Emotional contagion"
     definition: "The tendency to catch the emotions of people around us, often automatically, so that our own mood moves toward theirs."
@@ -42,7 +42,7 @@ Hatfield and her colleagues proposed a two-step process, set out in their 1994 b
 
 The first step has good experimental support. In a study published in 2000, Ulf Dimberg and colleagues showed people pictures of happy, angry or neutral faces for just 30 milliseconds, each one immediately followed by a neutral face so that viewers did not consciously see it. Even so, the participants' facial muscles reacted in ways that matched the happy and angry faces they hadn't knowingly seen.
 
-The second step, that our expressions feed back into our feelings, is more debated. Our article on [whether smiling makes you happier](post:does-smiling-make-you-happier) looks at what the evidence on facial feedback shows and where it is weaker than once claimed.
+The second step, that our expressions feed back into our feelings, is not tested by the studies described here, and the evidence for it is less direct.
 
 ## The Facebook experiment
 

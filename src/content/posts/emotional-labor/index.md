@@ -3,7 +3,7 @@ title: "Emotional Labor: The Hidden Work of Managing Feelings on the Job"
 description: "Emotional labor is managing your feelings as part of a job. Surface vs deep acting, what 95 studies found about burnout, and how to reduce the strain."
 category: work-and-money
 tags: ["work", "burnout", "emotions"]
-pubDate: 2027-03-07
+pubDate: 2026-12-23
 glossary:
   - term: "Emotional labor"
     definition: "Managing your feelings and how you express them as part of your job, such as staying cheerful with customers or calm with angry callers. Sociologist Arlie Hochschild introduced the term."

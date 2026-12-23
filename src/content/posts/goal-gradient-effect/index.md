@@ -3,7 +3,7 @@ title: "The Goal-Gradient Effect: Why We Speed Up Near the Finish Line"
 description: "The goal-gradient effect is our tendency to work harder as a goal gets closer. The coffee card study, why motivation dips in the middle, and how to use it."
 category: habits
 tags: ["motivation", "goals", "habits"]
-pubDate: 2027-02-28
+pubDate: 2026-12-23
 glossary:
   - term: "Goal-gradient effect"
     definition: "The tendency to put in more effort as we get closer to a goal or reward, first described by psychologist Clark Hull in the 1930s and later found in shoppers and app users."

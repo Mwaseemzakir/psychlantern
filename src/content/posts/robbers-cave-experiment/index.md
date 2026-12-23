@@ -3,7 +3,7 @@ title: "The Robbers Cave Experiment: How Rival Groups Made Peace"
 description: "In the 1954 Robbers Cave experiment, two groups of boys became bitter rivals, then made peace through shared goals. What happened and the later criticism."
 category: relationships
 tags: ["classic experiments", "group behavior", "conflict"]
-pubDate: 2027-03-03
+pubDate: 2026-12-23
 glossary:
   - term: "Robbers Cave experiment"
     definition: "A 1954 field study by Muzafer Sherif and colleagues in which two groups of boys at a summer camp developed hostility through competition and reduced it by working together on shared goals."
@@ -73,7 +73,7 @@ At the end, the two groups traveled home together on one bus.
 
 Sherif's findings support what became known as realistic conflict theory: hostility between groups grows when they compete for things only one side can have. The boys were chosen to be alike, so their rivalry could not be explained by background or personality.
 
-The study also suggests that contact alone doesn't heal conflict. What helped was the experience of needing each other. That idea still shapes thinking about teams, communities and peace-building. Related research on [groupthink](post:groupthink) and the [Asch conformity experiment](post:asch-conformity-experiment) looks at other ways groups shape behavior.
+The study also suggests that contact alone doesn't heal conflict. What helped was the experience of needing each other. That idea still shapes thinking about teams, communities and peace-building. Our articles on the [Milgram experiment](post:milgram-experiment) and the [bystander effect](post:bystander-effect) look at other ways social situations shape behavior.
 
 ## The criticism
 

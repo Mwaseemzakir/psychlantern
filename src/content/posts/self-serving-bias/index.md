@@ -3,7 +3,7 @@ title: "Self-Serving Bias: Why We Take Credit and Shift Blame"
 description: "Self-serving bias is crediting ourselves for success and blaming circumstances for failure. What a 266-study analysis found and how to work with it."
 category: personality
 tags: ["cognitive biases", "self-esteem", "attribution"]
-pubDate: 2027-02-27
+pubDate: 2026-12-23
 glossary:
   - term: "Self-serving bias"
     definition: "The tendency to credit our successes to our own abilities and effort, while blaming our failures on outside factors such as bad luck, other people or unfair circumstances."
@@ -76,7 +76,7 @@ A little self-serving bias may keep us motivated. Too much of it gets in the way
 ## How to work with it
 
 - Run a fair review. After a success, ask what luck or help contributed. After a failure, ask what part was within your control.
-- Use the same standard for others. If you'd blame bad luck for your own result, consider that it may explain theirs too. Our article on the [fundamental attribution error](post:fundamental-attribution-error) covers how we judge other people.
+- Use the same standard for others. If you'd blame bad luck for your own result, consider that it may explain theirs too.
 - Separate the decision from the outcome. A good decision can turn out badly, and a bad one can get lucky.
 - Ask someone you trust. Other people can often see our blind spots more clearly than we can.
 

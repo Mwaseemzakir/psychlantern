@@ -3,7 +3,7 @@ title: "The Availability Heuristic: When What Comes to Mind Feels Most Likely"
 description: "The availability heuristic is judging how common something is by how easily examples come to mind. The classic studies, their limits and how to correct for it."
 category: brain-and-behavior
 tags: ["cognitive biases", "heuristics", "decision making"]
-pubDate: 2027-03-01
+pubDate: 2026-12-23
 glossary:
   - term: "Availability heuristic"
     definition: "A mental shortcut in which we judge how frequent or likely something is by how easily examples of it come to mind, which can mislead when memorable events are rare."
@@ -76,7 +76,7 @@ When people were told that most people find recalling childhood events difficult
 | **Self-image** | Recent mistakes or successes | Your overall track record |
 | **Health** | A relative's rare reaction to a treatment | How common that reaction really is |
 
-News and social media can feed this. Events that are rare enough to be newsworthy get repeated, become easy to recall, and start to feel common. Our article on [doomscrolling](post:doomscrolling) looks at what a constant stream of bad news can do, and [negativity bias](post:negativity-bias) explains why bad events stick in memory.
+News and social media can feed this. Events that are rare enough to be newsworthy get repeated, become easy to recall, and start to feel common. Our article on [doomscrolling](post:doomscrolling) looks at what a constant stream of bad news can do.
 
 ## How to correct for it
 
@@ -85,4 +85,4 @@ News and social media can feed this. Events that are rare enough to be newsworth
 - Ask what you aren't seeing. Common, uneventful outcomes rarely make the news or stick in memory.
 - Be wary of difficulty. If you struggle to think of examples, that may say more about memory than about the world.
 
-The availability heuristic often works together with other biases. The [Baader-Meinhof phenomenon](post:baader-meinhof-phenomenon) makes something seem to appear everywhere once we notice it, and [confirmation bias](post:confirmation-bias) helps us recall the examples that fit what we already believe.
+The availability heuristic often works together with other biases. The [false consensus effect](post:false-consensus-effect) is another way our surroundings skew our sense of what is common, and [confirmation bias](post:confirmation-bias) helps us recall the examples that fit what we already believe.

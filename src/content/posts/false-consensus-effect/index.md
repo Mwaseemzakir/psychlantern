@@ -3,7 +3,7 @@ title: "The False Consensus Effect: Why We Think Others Agree With Us"
 description: "The false consensus effect is overestimating how many people share our views. The sandwich board study, a climate survey and how to check your assumptions."
 category: personality
 tags: ["cognitive biases", "social perception", "opinions"]
-pubDate: 2027-03-05
+pubDate: 2026-12-23
 glossary:
   - term: "False consensus effect"
     definition: "The tendency to overestimate how many other people share our own opinions, choices and habits, and to see different choices as less common and more unusual."
@@ -81,4 +81,4 @@ It can also make disagreement feel more personal. If we think almost everyone ag
 - Picture the other side. Try to explain the opposite choice in terms of reasonable motives, not character flaws.
 - Hold estimates loosely. If you are sure "everyone" thinks something, treat that as a guess to test.
 
-The false consensus effect is related to other social biases. The [spotlight effect](post:spotlight-effect) makes us overestimate how much others notice us, the [fundamental attribution error](post:fundamental-attribution-error) leads us to blame people's character for their choices, and [confirmation bias](post:confirmation-bias) helps us find evidence that others agree.
+The false consensus effect is related to other social biases. The [availability heuristic](post:availability-heuristic) makes whatever comes to mind easily seem common, and [confirmation bias](post:confirmation-bias) helps us find evidence that others agree.

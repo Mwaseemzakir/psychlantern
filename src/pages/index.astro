@@ -14,6 +14,7 @@ const shownIds = new Set(featuredIds);
 const latest = posts.filter((p) => !featuredIds.has(p.id)).slice(0, 6);
 latest.forEach((p) => shownIds.add(p.id));
 // Each topic row shows articles that are not already on the page.
+const counts = Object.fromEntries(CATEGORIES.map((c) => [c.slug, posts.filter((p) => p.data.category === c.slug).length]));
 const rows = CATEGORIES.map((c) => ({ ...c, posts: posts.filter((p) => p.data.category === c.slug && !shownIds.has(p.id)).slice(0, 3) })).filter(
   (row) => row.posts.length > 0,
 );
@@ -63,23 +64,38 @@ const jsonLd = [
             Try a free psychology test
           </a>
         </p>
-        <ul class="mt-8 flex flex-wrap gap-2" aria-label="Topics">
-          {
-            CATEGORIES.map((c) => (
-              <li>
-                <a href={url(`/${c.slug}/`)} class={`tone-${c.tone} inline-block rounded-full bg-tone-soft px-3 py-1 text-sm font-medium text-tone no-underline hover:text-tone hover:underline`}>
-                  {c.name}
-                </a>
-              </li>
-            ))
-          }
-        </ul>
       </div>
-      <HeroIllustration class="mx-auto h-auto w-full max-w-[18rem] sm:max-w-sm lg:max-w-none" />
+      {/* Hidden on phones so the first screen leads straight to the topics and articles. */}
+      <HeroIllustration class="mx-auto hidden h-auto w-full sm:block sm:max-w-sm lg:max-w-none" />
     </div>
   </section>
 
   <div class="mx-auto max-w-6xl space-y-16 px-4 py-12 sm:px-6">
+    {/* Topic directory first: a visitor can see every subject the site covers, what each one is
+        about and how much there is to read, before scrolling through article lists. */}
+    <section aria-labelledby="topics-title">
+      <h2 id="topics-title" class="flex items-center gap-3 text-2xl font-bold"><span aria-hidden="true" class="h-6 w-1.5 rounded-full bg-accent"></span>Explore by topic</h2>
+      <ul class="mt-6 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
+        {
+          CATEGORIES.map((c) => (
+            <li class={`tone-${c.tone} flex`}>
+              <a
+                href={url(`/${c.slug}/`)}
+                class="group flex w-full flex-col rounded-xl border border-border border-l-4 border-l-tone bg-surface p-4 text-fg no-underline shadow-sm sm:p-5 shadow-black/5 transition hover:-translate-y-0.5 hover:shadow-md hover:text-fg motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+              >
+                <span class="flex flex-col gap-2 sm:flex-row sm:items-baseline sm:justify-between sm:gap-3">
+                  <span class="font-heading text-base font-semibold group-hover:underline sm:text-lg">{c.name}</span>
+                  <span class="self-start rounded-full bg-tone-soft px-2.5 py-0.5 text-xs font-semibold text-tone sm:shrink-0">{counts[c.slug]} articles</span>
+                </span>
+                {/* The one-line summary is left out on phones to keep the directory compact. */}
+                <span class="mt-2 hidden text-sm leading-6 text-muted sm:block">{c.intro}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
     <section aria-labelledby="featured-title">
       <h2 id="featured-title" class="flex items-center gap-3 text-2xl font-bold"><span aria-hidden="true" class="h-6 w-1.5 rounded-full bg-glow"></span>Featured</h2>
       <div class="mt-6"><PostGrid posts={featured} /></div>
@@ -133,7 +149,7 @@ const jsonLd = [
             </a>
           </div>
           <div class="mt-6">
-            <PostGrid posts={row.posts} />
+            <PostGrid posts={row.posts} showCategory={false} />
           </div>
         </section>
       ))

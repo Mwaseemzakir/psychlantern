@@ -56,7 +56,7 @@ const jsonLd = [collectionJsonLd({ name: title, description, path, urls: posts.m
       )
     }
     <div class="mt-10">
-      <PostGrid posts={posts} headingLevel={guide ? 3 : 2} />
+      <PostGrid posts={posts} headingLevel={guide ? 3 : 2} showCategory={false} />
     </div>
     <Pagination current={page} last={lastPage} href={(n) => listPageHref(base, n)} />
   </div>

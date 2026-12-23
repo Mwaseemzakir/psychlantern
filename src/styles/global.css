@@ -2,7 +2,10 @@
 @plugin '@tailwindcss/typography';
 
 /* Colors live in CSS variables, so a theme is one block of overrides.
-   Light: deep slate ink on a misty sage page, with a calm teal accent. Dark: a deep blue-green night.
+   Light: deep slate ink on a warm paper page, with a calm teal accent. Warm off-white reads as
+   approachable and is easier on the eyes for long reading than a cool, clinical white; blue-green
+   is the hue most associated with calm and trust, which suits a site about mental life.
+   Dark: a deep blue-green night.
    The lantern glow (--glow) is amber in both themes and is used only for decoration, never for text.
    Every text color passes WCAG AA (4.5:1) on bg, surface and accent-soft in both themes, and every
    --tone-* text color passes on bg, surface and its own --tone-*-soft (checked with the WCAG formula).
@@ -11,11 +14,11 @@
    BaseHead.astro when the visitor picked a theme (ThemeSwitcher.astro). Without it, the system
    setting decides. If you change --bg, update THEME_COLORS in BaseHead.astro to match. */
 :root {
-  --bg: #f4f7f6;
+  --bg: #f8f6f2;
   --surface: #ffffff;
   --fg: #15232a;
-  --muted: #4d5c64;
-  --border: #d9e3e1;
+  --muted: #4a5960;
+  --border: #e3ded5;
   --accent: #0d6b67;
   --accent-strong: #094f4c;
   --accent-soft: #d8efeb;

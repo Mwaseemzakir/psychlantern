@@ -7,8 +7,10 @@ export interface Props {
   post: Post;
   /** Heading level for the title, so the page outline stays in order. */
   headingLevel?: 2 | 3;
+  /** Hide the topic label, for grids that already sit under a topic heading. */
+  showCategory?: boolean;
 }
-const { post, headingLevel = 3 } = Astro.props;
+const { post, headingLevel = 3, showCategory = true } = Astro.props;
 const { title, description, category, heroImage, heroAlt, pubDate } = post.data;
 const Heading = `h${headingLevel}` as 'h2' | 'h3';
 const href = postUrl(post);
@@ -37,8 +39,8 @@ const info = getCategory(category);
     )
   }
   <div class="flex flex-1 flex-col p-5">
-    <p><span class="inline-block rounded-full bg-tone-soft px-2.5 py-1 text-xs font-semibold tracking-wide text-tone uppercase">{info?.name}</span></p>
-    <Heading class="mt-3 text-lg leading-snug font-semibold">
+    {showCategory && <p class="mb-3"><span class="inline-block rounded-full bg-tone-soft px-2.5 py-1 text-xs font-semibold tracking-wide text-tone uppercase">{info?.name}</span></p>}
+    <Heading class="text-lg leading-snug font-semibold">
       <a href={href} class="text-fg no-underline group-hover:underline">{title}</a>
     </Heading>
     <p class="mt-2 line-clamp-3 text-sm text-muted">{description}</p>

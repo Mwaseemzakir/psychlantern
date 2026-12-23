@@ -5,8 +5,9 @@ import PostCard from './PostCard.astro';
 export interface Props {
   posts: Post[];
   headingLevel?: 2 | 3;
+  showCategory?: boolean;
 }
-const { posts, headingLevel } = Astro.props;
+const { posts, headingLevel, showCategory } = Astro.props;
 ---
 
 {
@@ -14,7 +15,7 @@ const { posts, headingLevel } = Astro.props;
     <ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
       {posts.map((post) => (
         <li class="flex">
-          <PostCard post={post} headingLevel={headingLevel} />
+          <PostCard post={post} headingLevel={headingLevel} showCategory={showCategory} />
         </li>
       ))}
     </ul>

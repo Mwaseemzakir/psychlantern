@@ -86,6 +86,8 @@ export interface Category {
   intro: string;
   /** The topic's color on cards, labels and its hub page. */
   tone: Tone;
+  /** Shorter label for tight spaces such as the header menu. Falls back to name. */
+  shortName?: string;
 }
 
 export const CATEGORIES = [
@@ -128,6 +130,7 @@ export const CATEGORIES = [
     slug: 'work-and-money',
     tone: 'gold',
     name: 'Work and Money Psychology',
+    shortName: 'Work and Money',
     intro:
       'The psychology behind motivation, productivity, spending and saving, and how to use it at work and at home.',
   },
@@ -142,7 +145,7 @@ export function getCategory(slug: string): Category | undefined {
 }
 
 export const NAV = [
-  ...CATEGORIES.map((c) => ({ href: `${BASE}/${c.slug}/`, label: c.name, tone: c.tone as Tone })),
+  ...(CATEGORIES as readonly Category[]).map((c) => ({ href: `${BASE}/${c.slug}/`, label: c.shortName ?? c.name, tone: c.tone as Tone })),
   { href: `${BASE}/tools/`, label: 'Free Tests', tone: 'violet' as Tone },
   { href: `${BASE}/about/`, label: 'About', tone: 'blue' as Tone },
 ];

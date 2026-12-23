@@ -3,7 +3,7 @@ title: "What Is Codependency? Signs, Origins and What Research Says"
 description: "Codependency is putting someone else's needs and moods at the center of your life at your own expense. Its signs, where the idea came from, and how to change."
 category: relationships
 tags: ["relationships", "attachment", "self-awareness"]
-pubDate: 2026-11-22
+pubDate: 2026-12-09
 glossary:
   - term: "Codependency"
     definition: "A pattern of focusing so much on another person's needs, moods or problems, often a partner or family member, that you lose track of your own. It is not a formal diagnosis, and its definition is still debated."
@@ -29,7 +29,7 @@ Codependency is a pattern of putting another person's needs, moods and problems 
 
 It is a widely used term, but not a medical diagnosis. Researchers still disagree about exactly how to define it. That makes it useful as a way to describe a pattern, but something to apply with care rather than as a fixed label.
 
-## Where the idea came from
+## From Al-Anon to self-help books
 
 The idea grew out of work with families of people with alcohol problems. Organizations such as Al-Anon, founded in the 1950s for relatives of people with alcoholism, saw addiction as something that affected the whole family. Partners often organized their lives around the drinker: covering for them, managing crises and trying to control the drinking.
 

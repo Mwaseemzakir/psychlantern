@@ -3,12 +3,12 @@ import BaseHead, { type Props as HeadProps } from '../components/BaseHead.astro'
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import { SITE } from '../config';
-import { pageShowsAds } from '../lib/ads';
+import { adUnitsEnabled, pageShowsAds } from '../lib/ads';
 
 export type Props = HeadProps;
 
 const props = Astro.props;
-const loadAds = pageShowsAds(props.ads ?? true, props.noindex ?? false);
+const fillUnits = adUnitsEnabled && pageShowsAds(props.ads ?? true, props.noindex ?? false);
 ---
 
 <!doctype html>
@@ -30,7 +30,7 @@ const loadAds = pageShowsAds(props.ads ?? true, props.noindex ?? false);
     </main>
     <Footer />
     {
-      loadAds && (
+      fillUnits && (
         <script is:inline>
           document.querySelectorAll('ins.adsbygoogle:not([data-adsbygoogle-status])').forEach(function () {
             try {

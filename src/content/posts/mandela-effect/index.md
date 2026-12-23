@@ -3,7 +3,7 @@ title: "The Mandela Effect: Why So Many People Share the Same False Memory"
 description: "The Mandela effect is when many people remember the same thing wrongly, like a monocle on Mr. Monopoly. What the research found and why memory goes wrong."
 category: brain-and-behavior
 tags: ["memory", "cognitive biases"]
-pubDate: 2026-08-27
+pubDate: 2026-12-09
 glossary:
   - term: "Mandela effect"
     definition: "When many people share the same specific false memory, such as remembering a monocle on the Monopoly mascot, who has never worn one. The name comes from a widespread false memory that Nelson Mandela died in prison in the 1980s."

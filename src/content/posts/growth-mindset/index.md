@@ -76,7 +76,7 @@ Burnette and colleagues looked at 53 samples and focused on who benefits. When i
 
 ### Where that leaves us
 
-A fair summary of the evidence today:
+The evidence today:
 
 - Growth mindset is not a powerful lever for everyone. Average effects on grades are small, and the strongest studies find little or nothing for the typical student.
 - It may help some students in some settings, especially those who are struggling, when the surrounding culture backs it up.

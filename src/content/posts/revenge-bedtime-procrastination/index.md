@@ -3,7 +3,7 @@ title: "Revenge Bedtime Procrastination: Why You Stay Up Too Late"
 description: "Revenge bedtime procrastination is staying up late to win back free time after a busy day. Why it happens, what research says, and how to reclaim evenings."
 category: habits
 tags: ["habits", "self-control", "well-being"]
-pubDate: 2026-09-18
+pubDate: 2026-12-09
 glossary:
   - term: "Revenge bedtime procrastination"
     definition: "Staying up later than you planned, with no outside reason, to win back personal time that a busy day left you without. The phrase spread online from a Chinese expression in 2020."

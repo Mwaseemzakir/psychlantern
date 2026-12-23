@@ -3,7 +3,7 @@ title: "Why Do We Cry? What Science Says About Emotional Tears"
 description: "Why do we cry when sad, happy or angry? What research says crying does for us, whether a good cry really helps, and why it works better with someone around."
 category: emotions
 tags: ["emotions", "mind and body", "well-being"]
-pubDate: 2026-11-10
+pubDate: 2026-12-09
 glossary:
   - term: "Emotional crying"
     definition: "Shedding tears in response to feelings such as sadness, joy, frustration or being moved, rather than because of irritation or to keep the eyes moist. Research suggests it both calms the crier and signals a need for support."

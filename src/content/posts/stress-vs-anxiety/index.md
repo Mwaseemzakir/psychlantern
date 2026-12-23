@@ -3,7 +3,7 @@ title: "Stress vs Anxiety: How to Tell the Difference"
 description: "Stress is a response to a pressure you can name and eases when it passes. Anxiety can linger without one. How they differ, overlap, and when to get help."
 category: emotions
 tags: ["stress", "anxiety", "emotions"]
-pubDate: 2026-09-21
+pubDate: 2026-12-08
 featured: true
 glossary:
   - term: "Stress"

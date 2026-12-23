@@ -4,6 +4,8 @@ import { getCategory } from '../config';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { breadcrumbJsonLd, collectionJsonLd } from '../lib/jsonld';
 import { listPageHref, postUrl, type Post } from '../lib/posts';
+import { getTopicGuide } from '../lib/topic-guides';
+import { url } from '../lib/url';
 import Breadcrumbs from './Breadcrumbs.astro';
 import Pagination from './Pagination.astro';
 import PostGrid from './PostGrid.astro';
@@ -24,10 +26,12 @@ const crumbs =
   page === 1
     ? [{ label: 'Home', href: '/' }, { label: info.name }]
     : [{ label: 'Home', href: '/' }, { label: info.name, href: base }, { label: `Page ${page}` }];
+const guide = page === 1 ? getTopicGuide(category) : undefined;
 const jsonLd = [collectionJsonLd({ name: title, description, path, urls: posts.map(postUrl) }), breadcrumbJsonLd(crumbs, path)];
 ---
 
-<BaseLayout title={title} description={description} jsonLd={jsonLd}>
+{/* No ads: this page is mostly a list of links. */}
+<BaseLayout title={title} description={description} ads={false} jsonLd={jsonLd}>
   <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
     <Breadcrumbs items={crumbs} />
     <header class={`tone-${info.tone} mt-6 rounded-2xl border border-border border-l-4 border-l-tone bg-tone-soft px-6 py-7 sm:px-8`}>
@@ -35,8 +39,24 @@ const jsonLd = [collectionJsonLd({ name: title, description, path, urls: posts.m
       <h1 class="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">{info.name}</h1>
       <p class="mt-3 max-w-3xl text-lg text-fg/80">{info.intro}</p>
     </header>
+    {
+      guide && (
+        <section aria-labelledby="start-here" class="mt-10 max-w-3xl">
+          <h2 id="start-here" class="text-2xl font-bold">Where to start</h2>
+          {guide.paragraphs.map((text) => <p class="mt-4 leading-7">{text}</p>)}
+          <ul class="mt-5 list-disc space-y-2 pl-5 leading-7">
+            {guide.start.map((item) => (
+              <li>
+                <a href={url(`/${category}/${item.slug}/`)}>{item.title}</a>: {item.why}
+              </li>
+            ))}
+          </ul>
+          <h2 class="mt-10 text-2xl font-bold">All {info.name} articles</h2>
+        </section>
+      )
+    }
     <div class="mt-10">
-      <PostGrid posts={posts} headingLevel={2} />
+      <PostGrid posts={posts} headingLevel={guide ? 3 : 2} />
     </div>
     <Pagination current={page} last={lastPage} href={(n) => listPageHref(base, n)} />
   </div>

@@ -3,7 +3,7 @@ title: "The Bystander Effect: What Really Happens When Someone Needs Help"
 description: "The bystander effect says people help less when others are around. Why the famous Kitty Genovese story is wrong, what CCTV studies show, and how to get help."
 category: brain-and-behavior
 tags: ["social psychology", "helping"]
-pubDate: 2026-10-17
+pubDate: 2026-12-08
 glossary:
   - term: "Bystander effect"
     definition: "The finding that people are less likely to help someone in an emergency when other people are present, partly because responsibility feels spread across everyone there."

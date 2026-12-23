@@ -29,6 +29,14 @@ export const DEMOS: Record<string, { title: string; summary: string }> = {
     title: 'Stroop test',
     summary: 'Name the ink color of each word as fast as you can and see how much slower you are when the word and the color clash.',
   },
+  'confirmation-bias': {
+    title: 'The 2-4-6 puzzle',
+    summary: 'Work out a hidden number rule by testing your own examples, as people did in a 1960 study of how we check our guesses.',
+  },
+  'forgetting-curve': {
+    title: 'Review date planner',
+    summary: 'Enter the day you learn something and the day of your test to see when one review is likely to help most.',
+  },
   'gamblers-fallacy': {
     title: 'Coin flip streak simulator',
     summary: 'Flip up to 100,000 virtual coins and check what really comes after five heads in a row.',

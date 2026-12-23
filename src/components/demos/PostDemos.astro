@@ -3,6 +3,8 @@
 // article's Markdown (for example <div data-demo="stroop" class="not-prose"></div>), so it appears
 // inside the section it belongs to. Only the article that uses a demo loads its script.
 import CoinFlipDemo from './CoinFlipDemo.astro';
+import ReviewPlannerDemo from './ReviewPlannerDemo.astro';
+import RuleGameDemo from './RuleGameDemo.astro';
 import StroopDemo from './StroopDemo.astro';
 
 export interface Props {
@@ -14,3 +16,5 @@ const { postId } = Astro.props;
 
 {postId === 'stroop-effect' && <StroopDemo />}
 {postId === 'gamblers-fallacy' && <CoinFlipDemo />}
+{postId === 'confirmation-bias' && <RuleGameDemo />}
+{postId === 'forgetting-curve' && <ReviewPlannerDemo />}

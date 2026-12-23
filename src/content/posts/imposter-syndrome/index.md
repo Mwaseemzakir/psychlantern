@@ -3,7 +3,7 @@ title: "Imposter Syndrome: What It Is, Who Gets It and What Helps"
 description: "Imposter syndrome is the persistent feeling that you are a fraud despite real success. Where the idea came from, how common it is, and how to handle it."
 category: work-and-money
 tags: ["imposter syndrome", "self-awareness", "work"]
-pubDate: 2026-10-04
+pubDate: 2026-12-08
 featured: true
 glossary:
   - term: "Imposter syndrome"
@@ -29,7 +29,7 @@ Imposter syndrome is the persistent belief that you are not as capable as others
 
 If you have ever got a promotion and thought "they made a mistake", or put a success down to luck, timing or other people, you know the feeling.
 
-## Where the idea came from
+## The 1978 study that named it
 
 The term was introduced in 1978 by the psychologists Pauline Rose Clance and Suzanne Imes, who called it the "impostor phenomenon". Through therapy, groups and college classes, they had worked with over 150 highly successful women: people with PhDs, respected professionals and students recognized for academic excellence.
 

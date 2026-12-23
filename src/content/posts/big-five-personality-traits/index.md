@@ -3,7 +3,8 @@ title: "The Big Five Personality Traits, Explained in Plain Language"
 description: "What each of the Big Five personality traits means, from openness to neuroticism, whether your personality can change, and how the model compares to MBTI."
 category: personality
 tags: ["personality traits", "self-awareness"]
-pubDate: 2026-08-12
+pubDate: 2026-12-08
+updatedDate: 2026-12-23
 glossary:
   - term: "Big Five personality traits"
     definition: "The model most personality psychologists use to describe how people differ, built on five broad dimensions: openness to experience, conscientiousness, extraversion, agreeableness and neuroticism."
@@ -89,6 +90,16 @@ So your score is a snapshot of where you are now, not a fixed label for life.
 ## How much is genetic?
 
 A 2015 meta-analysis by Tena Vukasović and Denis Bratko, covering more than 100,000 people, estimated that about 40% of the differences in personality between people are linked to genetic differences, and about 60% to environmental ones. Twin studies gave a higher estimate (47%) than family and adoption studies (22%).
+
+```chart
+title: Share of personality differences linked to genes, by type of study
+unit: %
+max: 100
+note: Data: Vukasović and Bratko (2015).
+All studies combined | 40
+Twin studies | 47
+Family and adoption studies | 22
+```
 
 That figure is often misread. It does not mean 40% of your personality comes from your genes. It describes how much of the variation across a whole population is associated with genetic differences.
 

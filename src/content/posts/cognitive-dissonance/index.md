@@ -3,7 +3,7 @@ title: "Cognitive Dissonance: Meaning, Examples and Why We Justify Choices"
 description: "Cognitive dissonance is the discomfort of acting against your beliefs or holding two that clash. The famous $1 experiment, everyday examples, and how to use it."
 category: brain-and-behavior
 tags: ["cognitive biases", "decision making"]
-pubDate: 2026-09-25
+pubDate: 2026-12-08
 glossary:
   - term: "Cognitive dissonance"
     definition: "The uncomfortable tension of holding two beliefs that clash, or of acting against what you believe. People often ease it by changing the belief rather than the behavior."

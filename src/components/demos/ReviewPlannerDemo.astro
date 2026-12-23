@@ -1,0 +1,81 @@
+---
+// Review date planner for the forgetting curve article. Mount point:
+//   <div data-demo="review-planner" class="not-prose"></div>
+// Cepeda and colleagues (2008) report a best gap of about 20 to 40% of the delay for a test one week
+// away and 5 to 10% for a test one year away. Between those points the share is interpolated on a log
+// scale, which is our estimate and is labelled as such in the output.
+---
+
+<script>
+  const DAY = 86_400_000;
+  const WEEK = 7;
+  const YEAR = 365;
+
+  function el<K extends keyof HTMLElementTagNameMap>(tag: K, className = '', text = ''): HTMLElementTagNameMap[K] {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  }
+
+  /** Lowest and highest share of the delay to wait before reviewing. */
+  function shares(days: number): [number, number] {
+    const t = Math.min(1, Math.max(0, Math.log(days / WEEK) / Math.log(YEAR / WEEK)));
+    return [0.2 * (0.05 / 0.2) ** t, 0.4 * (0.1 / 0.4) ** t];
+  }
+
+  // Dates are handled as UTC midnights so daylight saving changes cannot shift a day.
+  const iso = (ms: number) => new Date(ms).toISOString().slice(0, 10);
+  const show = (ms: number) =>
+    new Date(ms).toLocaleDateString('en-US', { weekday: 'short', month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-demo="review-planner"]')) {
+    const now = new Date();
+    const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+    const box = el('div', 'rounded-xl border border-border bg-surface p-5 text-base leading-7');
+    const form = el('form', 'mt-4 flex flex-wrap items-end gap-3');
+    const field = (name: string, value: number) => {
+      const label = el('label', 'text-sm', name);
+      const input = el('input', 'mt-1 block rounded-lg border border-border bg-bg px-3 py-2 text-base text-fg');
+      input.type = 'date';
+      input.required = true;
+      input.value = iso(value);
+      label.append(input);
+      form.append(label);
+      return input;
+    };
+    const start = field('Day you learn it', today);
+    const end = field('Day of the test', today + 30 * DAY);
+    const submit = el('button', 'rounded-lg border border-border px-4 py-2 font-semibold text-fg hover:border-accent', 'Find my review day');
+    submit.type = 'submit';
+    form.append(submit);
+    const output = el('div', 'mt-4');
+    output.setAttribute('role', 'status');
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const days = Math.round((end.valueAsNumber - start.valueAsNumber) / DAY);
+      if (!(days >= WEEK && days <= YEAR)) {
+        output.replaceChildren(el('p', '', 'Pick a test between one week and one year after you learn the material. The study does not support a guide outside that range.'));
+        return;
+      }
+      const [low, high] = shares(days).map((share) => Math.max(1, Math.round(days * share)));
+      const from = start.valueAsNumber + low * DAY;
+      const to = start.valueAsNumber + high * DAY;
+      output.replaceChildren(
+        el('p', 'font-semibold', low === high ? `Review on ${show(from)}.` : `Review between ${show(from)} and ${show(to)}.`),
+        el('p', 'mt-1', `That is ${low === high ? low : `${low} to ${high}`} days after learning, for a test ${days} days away. Test yourself on that day instead of rereading.`),
+        el(
+          'p',
+          'mt-1 text-sm text-muted',
+          days === WEEK || days === YEAR
+            ? 'Based on the ranges reported by Cepeda and colleagues (2008).'
+            : 'The study reported ranges for one week and one year. For dates in between, this is our estimate, so treat it as a rough guide.',
+        ),
+      );
+    });
+
+    box.append(el('p', '', 'Enter two dates to see when one review session is likely to help most.'), form, output);
+    root.replaceChildren(box);
+  }
+</script>

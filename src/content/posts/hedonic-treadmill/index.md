@@ -74,7 +74,7 @@ In 2012, Maike Luhmann and colleagues pooled long-term data from 188 publication
 
 ## Where that leaves us
 
-A fair summary:
+The evidence now points to this:
 
 - Adaptation is real and common. Many changes, especially material ones, feel less exciting over time.
 - It is not complete or inevitable. Some events change well-being for years, and people differ in how they adapt.

@@ -3,7 +3,7 @@ title: "Introvert vs Extrovert (and Ambivert): What the Difference Really Is"
 description: "Introversion and extraversion are two ends of one scale, and most people fall in between. What each means, whether ambiverts are real, and what helps."
 category: personality
 tags: ["personality traits", "introversion", "extraversion"]
-pubDate: 2026-09-12
+pubDate: 2026-12-08
 glossary:
   - term: "Introversion and extraversion"
     definition: "Two ends of a single personality scale. Extraverts direct their energy toward people and things around them, introverts toward their inner world of thoughts and feelings. Most people fall in between."

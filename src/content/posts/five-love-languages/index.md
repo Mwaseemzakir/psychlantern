@@ -38,7 +38,7 @@ It is one of the most popular relationship ideas of the last few decades. But un
 
 In Chapman's model, people tend to give love in the way they would like to receive it. So a partner who shows love through acts of service may not notice that their partner, who values words of affirmation, feels unappreciated.
 
-## What the research says
+## What studies say about the five types
 
 ### There is surprisingly little of it
 

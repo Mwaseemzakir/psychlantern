@@ -45,7 +45,7 @@ The MBTI places you on four pairs of preferences:
 
 One letter from each pair gives your four-letter type, such as INTJ or ESFP, for 16 types in total.
 
-## What the research says
+## How the MBTI holds up in studies
 
 ### The scales do measure something
 

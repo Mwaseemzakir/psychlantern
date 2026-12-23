@@ -25,7 +25,8 @@ const crumbs =
 const jsonLd = [collectionJsonLd({ name: title, description, path, urls: page.data.map(postUrl) }), breadcrumbJsonLd(crumbs, path)];
 ---
 
-<BaseLayout title={title} description={description} jsonLd={jsonLd}>
+{/* No ads: this page is a list of links. */}
+<BaseLayout title={title} description={description} ads={false} jsonLd={jsonLd}>
   <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
     <Breadcrumbs items={crumbs} />
     <h1 class="mt-6 text-3xl font-bold tracking-tight sm:text-4xl">All articles</h1>

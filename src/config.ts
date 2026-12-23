@@ -65,6 +65,10 @@ export const TOOLS = {
 // Ad units are account-wide, so the units below can be reused across sites.
 export const ADSENSE = {
   publisherId: 'ca-pub-8285710597902135',
+  // Show the ad units. Keep false until AdSense approves the site: before that the units cannot
+  // fill, so readers and reviewers would see empty boxes labelled Advertisement. The AdSense script
+  // and ads.txt, which the site review needs, stay in place either way.
+  showUnits: false,
   slots: {
     // Native "in-article" unit, placed between paragraphs.
     inArticle: '5561567331',
@@ -139,6 +143,8 @@ export function getCategory(slug: string): Category | undefined {
 
 export const NAV = [
   ...CATEGORIES.map((c) => ({ href: `${BASE}/${c.slug}/`, label: c.name, tone: c.tone as Tone })),
+  { href: `${BASE}/tools/`, label: 'Free Tests', tone: 'violet' as Tone },
+  { href: `${BASE}/about/`, label: 'About', tone: 'blue' as Tone },
 ];
 
 export const FOOTER_LINKS = [

@@ -3,7 +3,8 @@ title: "Confirmation Bias: Why We See What We Expect, and How to Catch It"
 description: "Confirmation bias is the tendency to favor evidence that supports what we already believe. The classic experiments behind it and a fix shown to work."
 category: brain-and-behavior
 tags: ["cognitive biases", "decision making", "self-awareness"]
-pubDate: 2026-08-30
+pubDate: 2026-12-08
+updatedDate: 2026-12-23
 glossary:
   - term: "Confirmation bias"
     definition: "The tendency to look for, interpret and remember information in a way that supports what you already believe, while overlooking evidence against it."
@@ -37,9 +38,13 @@ It helps to see that confirmation bias works at more than one stage:
 
 ## The 2-4-6 experiment: looking only for "yes"
 
+You can try the puzzle yourself before reading how it turned out.
+
+<div data-demo="rule-game" class="not-prose"></div>
+
 In 1960, the psychologist Peter Wason gave people a simple puzzle. He told them that the sequence 2, 4, 6 fitted a rule he had in mind. Their job was to work out the rule by suggesting other sets of three numbers. For each one, he would tell them whether it fitted.
 
-A typical approach was to form a guess, such as "numbers going up by two", and then tested it with examples that fitted their guess: 8, 10, 12, then 20, 22, 24. Each time they heard "yes", so they grew confident.
+A typical approach was to form a guess, such as "numbers going up by two", and then test it with examples that fitted their guess: 8, 10, 12, then 20, 22, 24. Each time they heard "yes", so they grew confident.
 
 The actual rule was simply any three numbers in increasing order. Sequences like 1, 2, 3 or 5, 17, 100 would also have fitted. The way to find that out was to test a sequence that should fail under your guess. Few people did.
 

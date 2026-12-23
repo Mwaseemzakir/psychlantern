@@ -3,7 +3,7 @@ title: "Type A Personality: Traits, Heart Risk and the Tobacco Twist"
 description: "Type A means competitive, impatient and driven. It began as a heart disease theory, tobacco money shaped it, and only hostility held up. What it means for you."
 category: personality
 tags: ["personality traits", "stress", "health"]
-pubDate: 2026-09-09
+pubDate: 2026-12-09
 glossary:
   - term: "Type A personality"
     definition: "A pattern of behavior marked by competitiveness, impatience, a sense of time urgency and sometimes hostility. Cardiologists described it in the 1950s as a heart disease risk; it is not a personality type that modern psychologists use."

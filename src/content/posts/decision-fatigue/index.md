@@ -3,7 +3,7 @@ title: "Decision Fatigue: Is It Real? The Hungry Judges Study Revisited"
 description: "Decision fatigue says choices drain you, so later decisions get worse. The famous judges study, why researchers doubt it, and what helps with tiring decisions."
 category: work-and-money
 tags: ["decision making", "self-control", "productivity"]
-pubDate: 2026-11-06
+pubDate: 2026-12-09
 glossary:
   - term: "Decision fatigue"
     definition: "The idea that making many decisions wears down your ability to choose well, leading to shortcuts, avoidance or sticking with the default. The popular version rests on studies that have been seriously questioned."

@@ -3,7 +3,8 @@ title: "The Forgetting Curve: Why You Forget and How to Remember More"
 description: "Ebbinghaus showed that we forget fastest right after learning. What the forgetting curve really shows, and the two study methods research rates most effective."
 category: brain-and-behavior
 tags: ["memory", "learning"]
-pubDate: 2026-11-26
+pubDate: 2026-12-08
+updatedDate: 2026-12-23
 glossary:
   - term: "Forgetting curve"
     definition: "The pattern, first measured by Hermann Ebbinghaus in the 1880s, in which memory of something new fades quickly at first and then more slowly."
@@ -66,6 +67,10 @@ A 2006 meta-analysis by Nicholas Cepeda and colleagues pulled together 839 measu
 How long should the gap be? A 2008 study by Cepeda and colleagues tried to answer exactly that. They taught more than 1,350 people a set of facts, gave them a review after a gap of up to 3.5 months, and tested them up to a year later. A gap that was too short and a gap that was too long both did worse than one in between. The best gap grew as the test got further away, but it shrank as a share of that time: about 20 to 40% of the delay for a test one week away, and about 5 to 10% for a test one year away.
 
 As a rough illustration (this is our arithmetic, not a figure from the paper): for a test a week away, a review a day and a half to three days after first learning would fall in that range. For a test a year away, it would be a review roughly three to five weeks later. The study used a set of facts and one kind of test, so treat these as a guide, not a rule.
+
+This planner does the same arithmetic for your own dates.
+
+<div data-demo="review-planner" class="not-prose"></div>
 
 ### 2. Practice testing
 

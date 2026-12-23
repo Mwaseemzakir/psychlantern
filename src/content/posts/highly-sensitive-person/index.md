@@ -3,7 +3,7 @@ title: "Highly Sensitive Person (HSP): What the Research Actually Says"
 description: "About a third of people score high on sensory processing sensitivity. What being a highly sensitive person means, how it differs from introversion, and more."
 category: personality
 tags: ["personality traits", "sensitivity"]
-pubDate: 2026-10-29
+pubDate: 2026-12-08
 glossary:
   - term: "Highly sensitive person (HSP)"
     definition: "Someone high in sensory processing sensitivity: a trait of being more strongly affected than other people by surroundings and experiences, both bad and good. Elaine and Arthur Aron introduced the term in 1997."

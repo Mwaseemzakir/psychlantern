@@ -1,10 +1,13 @@
 import { ADSENSE, IS_PRODUCTION } from '../config';
 
 /**
- * True when a publisher ID is set and this is a build of the real domain. Otherwise no ad script,
- * slot or consent code is rendered anywhere (AdSense serves only the approved domain anyway).
+ * True when a publisher ID is set and this is a build of the real domain. Otherwise no ad script
+ * or consent code is rendered anywhere (AdSense serves only the approved domain anyway).
  */
 export const adsEnabled = IS_PRODUCTION && ADSENSE.publisherId.trim().length > 0;
+
+/** True when ad units render too. ADSENSE.showUnits stays false until AdSense approves the site. */
+export const adUnitsEnabled = adsEnabled && ADSENSE.showUnits;
 
 export interface AdUnitOptions {
   /** Ad unit ID from the AdSense dashboard. */

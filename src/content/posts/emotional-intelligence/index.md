@@ -3,7 +3,7 @@ title: "What Is Emotional Intelligence? The Science Behind EQ"
 description: "Emotional intelligence is the ability to understand and manage emotions in yourself and others. Its four skills, what it predicts, and whether it can grow."
 category: emotions
 tags: ["emotional intelligence", "emotions", "self-awareness"]
-pubDate: 2026-11-08
+pubDate: 2026-12-08
 glossary:
   - term: "Emotional intelligence (EQ)"
     definition: "The ability to recognize, understand and manage emotions, both your own and other people's, and to use that understanding to think and act well."

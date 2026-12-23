@@ -3,7 +3,8 @@ title: "Anchoring Bias: How the First Number You See Shapes Your Decisions"
 description: "Anchoring bias is relying too much on the first number you hear, even a random one. The famous studies, how it affects prices and pay, and how to resist it."
 category: work-and-money
 tags: ["cognitive biases", "decision making", "money"]
-pubDate: 2026-08-19
+pubDate: 2026-12-09
+updatedDate: 2026-12-23
 glossary:
   - term: "Anchoring bias"
     definition: "The tendency to rely too heavily on the first number or piece of information you encounter when making a judgment, so that later estimates stay too close to it, even when it is irrelevant."
@@ -40,6 +41,15 @@ The classic demonstration comes from Amos Tversky and Daniel Kahneman's famous 1
 People watched a wheel of fortune that had been secretly rigged to stop on either 10 or 65. They were then asked whether the percentage of African countries in the United Nations was higher or lower than that number, and then to give their own estimate.
 
 The wheel had nothing to do with the question, and everyone could see it was random. Yet the people who saw 10 gave a typical estimate of 25 percent, while those who saw 65 gave 45 percent. A meaningless number shifted their answers by 20 points.
+
+```chart
+title: Typical estimate of the share of African countries in the UN
+unit: %
+max: 100
+note: Data: Tversky and Kahneman (1974).
+People who saw the wheel stop on 10 | 25
+People who saw the wheel stop on 65 | 45
+```
 
 Tversky and Kahneman called this anchoring and adjustment: people start from the number they have and adjust away from it, but not far enough.
 

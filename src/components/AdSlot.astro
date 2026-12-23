@@ -1,7 +1,7 @@
 ---
-// One AdSense unit. Renders nothing when no publisher ID is set in src/config.ts.
+// One AdSense unit. Renders nothing without a publisher ID or while showUnits is false in src/config.ts.
 // In-article units inside post bodies are added by src/plugins/ad-slots.ts, not by this component.
-import { adAttributes, adsEnabled } from '../lib/ads';
+import { adAttributes, adUnitsEnabled } from '../lib/ads';
 
 export interface Props {
   slot: string;
@@ -14,7 +14,7 @@ const attrs = adAttributes(Astro.props);
 ---
 
 {
-  adsEnabled && (
+  adUnitsEnabled && (
     <aside class="ad-slot" aria-label="Advertisement" data-pagefind-ignore>
       <div class="ad-label">Advertisement</div>
       <ins {...attrs} />

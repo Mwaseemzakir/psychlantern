@@ -3,7 +3,7 @@ title: "How to Stop Overthinking: What Research Says About Rumination"
 description: "Overthinking is repetitive thought that circles instead of solving. Why it keeps you stuck, when thinking things through helps, and research-backed ways out."
 category: emotions
 tags: ["overthinking", "anxiety", "emotions"]
-pubDate: 2026-08-24
+pubDate: 2026-12-08
 glossary:
   - term: "Overthinking"
     definition: "Going over the same worry, conversation or decision again and again, which psychologists call repetitive thought. It feels productive but usually is not."

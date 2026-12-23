@@ -14,7 +14,7 @@ The site earns from AdSense and depends on search traffic, so every article must
 - Answer the search intent early, then add depth. No padding or word-count targets. Include FAQs only for questions readers really ask. Vary the structure to fit the topic.
 - Never copy text from other sites.
 - Every post feeds the glossary at `/glossary/` through its required `glossary` front matter. For each new post, add its main term and any related terms it really explains (with `section` set to the heading id), written as one or two plain sentences that match the article and its sources. Use `glossary: []` only for posts that define no term, such as how-to or question articles. Never add a glossary term without an article that explains it, and never create standalone definition pages: the glossary is one page that links to full articles.
-- `pubDate` is either in the past (published on the next build) or a future date (scheduled). Scheduled posts stay out of builds, the sitemap, RSS and search until their date; the daily run of `.github/workflows/deploy.yml` publishes them, so a visitor never sees a future date. Never give several posts the same date. When backfilling posts into the past, spread their dates across earlier weeks (irregular gaps, mixing categories) and keep them after the latest existing `pubDate`. When scheduling, use one post per day unless the owner asks otherwise, and mix categories.
+- `pubDate` is either in the past (published on the next build) or a future date (scheduled). Scheduled posts stay out of builds, the sitemap, RSS and search until their date; the daily run of `.github/workflows/deploy.yml` publishes them, so a visitor never sees a future date. Never date a post before the day it was added to the site: `pubDate` is a claim to readers about when it was published. (The launch articles share 8 and 9 December 2026 because that is when they went up.) When scheduling, use one post per day unless the owner asks otherwise, and mix categories.
 - An internal `post:` link may only point to a post that is already live or that goes live on or before the linking post's date (the build enforces this), so a scheduled post can only link to posts scheduled before it.
 - Never bold words or phrases inside running sentences or paragraphs in articles (it reads as AI-written). Bold is allowed only in table header or first-column cells; do not bold list-item labels, numbers, key terms or definitions. Italics are for titles of journals, books and films and for quoted example thoughts, never for emphasis on a word. Also avoid other AI tells: "In other words", "Put simply", "In short", "The good news", "The lesson/takeaway is", "Crucially", "a twist", "Here is what X, Y and Z" roadmap sentences at the end of an intro, "So the fair summary is", and "not X, but Y" or "It is not X. It is Y." contrasts used for effect. State the point directly.
 - Never use the em dash character anywhere (content, UI copy, comments, docs). Use a comma, colon, parentheses or two sentences instead.
@@ -22,9 +22,10 @@ The site earns from AdSense and depends on search traffic, so every article must
 ## Ad rules
 
 - Writers never put ad code in Markdown. `src/plugins/ad-slots.ts` inserts in-article units; `AdSlot.astro` places the closing unit after the disclaimer.
-- No ads on legal pages, Contact, Search, tag pages, 404, or any `noindex` page (AdSense policy). Pass `ads={false}` or `noindex` to the layout for new pages of that kind.
+- No ads on legal pages, Contact, Search, article lists (topic pages, tag pages, archive), 404, or any `noindex` page (AdSense policy). Pass `ads={false}` or `noindex` to the layout for new pages of that kind.
 - Do not place ads where they could be mistaken for navigation or content, or right next to buttons and links.
 - Every ad slot reserves its height (CSS in `global.css`) to keep CLS near zero.
+- Ad units render only when `ADSENSE.showUnits` is true. Keep it false until AdSense approves the site. The AdSense script stays on so the review can find it.
 - With `ADSENSE.publisherId` empty, no ad or consent code may render anywhere.
 
 ## Technical notes

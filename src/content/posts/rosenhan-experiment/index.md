@@ -16,6 +16,10 @@ faq:
   - question: "What did the pseudopatients say to get admitted?"
     answer: "According to the paper, they said they heard an unfamiliar voice saying \"empty\", \"hollow\" and \"thud\", and otherwise told the truth about their lives."
 sources:
+  - title: "NPR (2019). The Great Pretender investigates a landmark moment in psychiatric history."
+    url: "https://www.npr.org/2019/11/13/777172316/the-great-pretender-investigates-a-landmark-moment-in-psychiatric-history"
+  - title: "Stanford Law School. David L. Rosenhan, Professor of Law and Psychology, Emeritus."
+    url: "https://law.stanford.edu/stanford-lawyer/articles/david-l-rosenhan-professor-of-law-and-psychology-emeritus/"
   - title: "Rosenhan (1973). On being sane in insane places. Science, 179(4070), 250 to 258."
     url: "https://doi.org/10.1126/science.179.4070.250"
   - title: "Scull (2023). Rosenhan revisited: Successful scientific fraud. History of Psychiatry."

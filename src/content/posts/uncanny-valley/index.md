@@ -35,7 +35,7 @@ Japanese roboticist Masahiro Mori described it in a short essay in 1970, long be
 
 The hand was his central example. It might pass for real at a glance. Then you shake it, feel something cold and limp, and the feeling turns.
 
-Movement makes the effect stronger, Mori argued. A still artificial hand is odd, and one that moves is worse. He also described a robot at the 1970 World Expo in Osaka whose smile was built from dozens of small motions. Run it slowly, and the smile became creepy.
+Movement makes the effect stronger, Mori argued. A still artificial hand is odd, and one that moves is worse. He also described a robot at the 1970 World Expo in Osaka that could smile. Slowed down, the smile became creepy.
 
 His advice to designers was to stop short of the valley. Aim for something attractive that is clearly not human.
 

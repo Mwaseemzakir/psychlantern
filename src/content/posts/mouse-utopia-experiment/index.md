@@ -50,7 +50,7 @@ He called this breakdown the behavioral sink.
 
 ## Everyone's favorite lesson
 
-As the historian Sam Kean points out, the study works like an inkblot test. Different readers have used it to prove that:
+As the science writer Sam Kean points out, the study works like an inkblot test. Different readers have used it to prove that:
 
 - the world has too many people,
 - cities drive us mad,

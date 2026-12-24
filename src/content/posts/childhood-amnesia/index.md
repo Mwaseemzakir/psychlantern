@@ -12,10 +12,12 @@ glossary:
     section: "babies-do-remember-things"
 faq:
   - question: "What is the earliest age you can remember from?"
-    answer: "Most adults date their first memory to around age three, with a lot of variation. Memories people place in the first year or two are usually based on photos or family stories."
+    answer: "On average, adults date their first memory to about age three and a half, with a lot of variation. Memories people place in the first year or two are usually based on photos or family stories."
   - question: "Do early experiences matter if we can't remember them?"
     answer: "Yes. Babies learn language, faces and what to expect from the people who care for them, all without being able to recall those lessons later."
 sources:
+  - title: "Bauer, Tasdemir-Ozdes and Larkina (2014). Adults' reports of their earliest memories: Consistency in events, ages, and narrative characteristics over time. Consciousness and Cognition."
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4104227"
   - title: "Yale News (2025). Why don't we remember being a baby? New study provides clues. On Yates et al., Science."
     url: "https://news.yale.edu/2025/03/20/why-dont-we-remember-being-baby-new-study-provides-clues"
   - title: "Scientific American (2025). We make memories as babies, so why do we forget them?"

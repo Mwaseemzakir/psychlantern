@@ -67,7 +67,7 @@ As for the brain, the main theories are that areas handling different kinds of i
 
 ## Is it useful?
 
-It can be. An extra label makes some things easier to remember, so a phone number might be recalled as a pattern of colors. It can also annoy: a word printed in the wrong color may look plainly wrong, a bit like our article's demonstration of mismatched color words, only permanent.
+It can be. An extra label makes some things easier to remember, so a phone number might be recalled as a pattern of colors. It can also annoy: a word printed in the wrong color may look plainly wrong.
 
 Artists and musicians are often mentioned, and some have described such experiences. Be careful with lists of famous synesthetes, though, because many of those people died long before testing existed.
 

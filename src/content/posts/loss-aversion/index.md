@@ -10,9 +10,6 @@ glossary:
   - term: "Prospect theory"
     definition: "Daniel Kahneman and Amos Tversky's 1979 theory of how people make choices under risk: they judge outcomes as gains or losses from a reference point, and losses weigh more than gains."
     section: "where-the-idea-comes-from"
-  - term: "Endowment effect"
-    definition: "The tendency to value something more just because you own it. In a classic study, people given a mug asked roughly twice as much to sell it as others would pay to buy it."
-    section: "the-mug-experiment"
 faq:
   - question: "What is an example of loss aversion?"
     answer: "Holding on to a falling investment to avoid \"locking in\" the loss, turning down a fair bet because the chance of losing feels worse than the chance of winning, or valuing something you own more than you would pay to buy it."

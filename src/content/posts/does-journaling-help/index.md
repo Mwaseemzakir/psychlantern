@@ -6,13 +6,13 @@ tags: ["journaling", "well-being", "stress"]
 pubDate: 2026-12-25
 glossary:
   - term: "Expressive writing"
-    definition: "Writing freely about your deepest thoughts and feelings on a stressful experience, usually for 15 to 20 minutes on a few separate days."
+    definition: "Writing freely about your deepest thoughts and feelings on a stressful experience, usually for about 20 minutes on three or four occasions."
   - term: "Gratitude journaling"
     definition: "Regularly writing down things you are thankful for."
     section: "three-kinds-of-journaling"
 faq:
   - question: "How long should I journal each day?"
-    answer: "Expressive writing studies typically use sessions of about 15 to 20 minutes on three or four days, so daily writing is not required. A few minutes is enough for a gratitude list or a plan."
+    answer: "Expressive writing studies typically use three or four sessions of about 20 minutes, so daily writing is not required. A few minutes is enough for a gratitude list or a plan."
   - question: "Is it better to journal by hand or on a phone?"
     answer: "Use whichever you will keep doing and can keep private. The reviews cited here do not settle the question."
   - question: "Can journaling make you feel worse?"
@@ -45,7 +45,7 @@ So journaling belongs alongside sleep, exercise and time with friends as somethi
 
 ### Expressive writing
 
-This is the most studied kind. You write about something stressful, including how it felt and what it means to you, without worrying about grammar. Sessions tend to last 15 to 20 minutes, over three or four days. Nobody else has to read it.
+This is the most studied kind. You write about something stressful, including how it felt and what it means to you, without worrying about grammar. The usual plan is three or four sessions of about 20 minutes. Nobody else has to read it.
 
 People often feel a bit low straight afterward. Benefits, when they come, show up later.
 

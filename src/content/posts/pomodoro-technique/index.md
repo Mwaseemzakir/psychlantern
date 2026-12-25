@@ -61,7 +61,7 @@ It is a reasonable first choice if:
 - Your breaks tend to stretch.
 - The work is made of small pieces, such as email, revision cards or admin.
 
-It may get in the way if you write, code or design and need a long run-up before things click. An alarm in the middle of deep concentration can cost you more than it saves. Our article on [flow](post:flow-state) describes that state and what supports it.
+It may get in the way if you write, code or design and need a long run-up before things click. An alarm in the middle of deep concentration can cost you more than it saves.
 
 ## Alternatives worth trying
 

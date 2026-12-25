@@ -7,9 +7,6 @@ pubDate: 2026-12-09
 glossary:
   - term: "Mandela effect"
     definition: "When many people share the same specific false memory, such as remembering a monocle on the Monopoly mascot, who has never worn one. The name comes from a widespread false memory that Nelson Mandela died in prison in the 1980s."
-  - term: "Misinformation effect"
-    definition: "When information you receive after an event, such as the wording of a question, changes how you remember the event itself. Elizabeth Loftus's car crash studies are the classic demonstration."
-    section: "how-memories-get-rewritten"
 faq:
   - question: "Is the Mandela effect real?"
     answer: "Yes, in the sense that many people really do share the same specific false memories, and a 2022 study measured it under controlled conditions. There is no evidence for the popular theory that it comes from parallel universes or a changed timeline. It is a quirk of how human memory works."

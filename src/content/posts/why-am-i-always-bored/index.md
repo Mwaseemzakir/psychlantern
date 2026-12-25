@@ -61,7 +61,7 @@ Boredom can be sluggish or restless, and people often swing between the two. Whi
 - Wait five minutes before reaching for your phone. Boredom often passes into an idea if it is given room.
 - Keep a short list, made on a good day, of things you enjoy once you have started them. A bored brain is bad at remembering these.
 - Change the task before you abandon it. In a study of high school math lessons, students who linked the work to their own goals were less bored than those who avoided it by chatting.
-- Add skill. Doing something slightly beyond your ability is far more absorbing than easy entertainment, as our article on [flow](post:flow-state) explains.
+- Add skill. Doing something slightly beyond your ability is far more absorbing than easy entertainment.
 - Add a person. The same walk is different with company.
 
 ## When boredom means more

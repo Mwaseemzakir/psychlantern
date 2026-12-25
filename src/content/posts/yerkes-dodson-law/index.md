@@ -65,7 +65,7 @@ People differ. The pressure that wakes up one person overwhelms another, and you
 
 ## Adjusting the pressure
 
-To raise it: set a nearer deadline, tell someone your goal, work beside other people, or make the task a little harder. Our article on [flow](post:flow-state) looks at matching challenge to skill.
+To raise it: set a nearer deadline, tell someone your goal, work beside other people, or make the task a little harder.
 
 To lower it: break the job into small steps, prepare the first two minutes word for word, breathe out slowly, or do an easier piece first. Practicing under mild pressure, such as rehearsing before a friend, helps on the day.
 
